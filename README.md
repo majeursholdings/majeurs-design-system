@@ -101,6 +101,16 @@ To change a colour, edit `packages/tokens/tokens.json` and run `npm run tokens`.
 
 The components were ported from the hand-written reference renditions in the design-system artifact, with the unmodified product source as a fidelity check (kept private). They typecheck and have live demos and e2e coverage, but have not yet been dropped into the product apps and tested there. The docs site also keeps the original hand-written rendering of each component, folded under "Reference preview".
 
+## Live docs and hosted registry
+
+Docs: https://docs.majeursholdings.com. Install straight from the hosted registry, no clone needed:
+
+```bash
+node packages/cli/bin/majeurs-ds.mjs --registry https://docs.majeursholdings.com/r add mande Sheet
+```
+
+The hosted registry does not include the licensed font files, see "Hosting on Vercel" below.
+
 ## Licence
 
 Code: MIT, see [LICENSE](LICENSE). Fonts and brand assets are not covered, see [NOTICE.md](NOTICE.md). Changes: [CHANGELOG.md](CHANGELOG.md). Contributing: [CONTRIBUTING.md](CONTRIBUTING.md).
