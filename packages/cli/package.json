@@ -3,7 +3,6 @@
   "version": "1.0.0",
   "description": "Install Majeurs, Mande or Internal-tool design system components, one at a time.",
   "license": "MIT",
-  "private": true,
   "type": "module",
   "bin": {
     "majeurs-ds": "./bin/majeurs-ds.mjs"
@@ -16,5 +15,26 @@
     "type": "git",
     "url": "git+https://github.com/majeursholdings/majeurs-design-system.git",
     "directory": "packages/cli"
+  },
+  "files": [
+    "bin",
+    "README.md",
+    "LICENSE"
+  ],
+  "homepage": "https://docs.majeursholdings.com",
+  "bugs": {
+    "url": "https://github.com/majeursholdings/majeurs-design-system/issues"
+  },
+  "keywords": [
+    "design-system",
+    "cli",
+    "react",
+    "nextjs",
+    "components",
+    "majeurs",
+    "mande"
+  ],
+  "publishConfig": {
+    "access": "public"
   }
 }

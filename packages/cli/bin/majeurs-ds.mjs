@@ -5,7 +5,7 @@
 //   majeurs-ds add <system> <Component...>        component files (+ registry dependencies)
 //   majeurs-ds add <system> --all
 // Options: --dir <path>   install root (default: src/design-system or design-system)
-//          --registry <url|path>   default $MAJEURS_DS_REGISTRY or http://localhost:3000/r
+//          --registry <url|path>   default $MAJEURS_DS_REGISTRY or https://docs.majeursholdings.com/r
 //          --overwrite
 import { mkdir, writeFile, readFile } from "node:fs/promises";
 import { existsSync } from "node:fs";
@@ -20,7 +20,7 @@ for (let i = 0; i < argv.length; i++) {
   else pos.push(a);
 }
 const [cmd, system, ...names] = pos;
-const registry = (flags.registry || process.env.MAJEURS_DS_REGISTRY || "http://localhost:3000/r").replace(/\/$/, "");
+const registry = (flags.registry || process.env.MAJEURS_DS_REGISTRY || "https://docs.majeursholdings.com/r").replace(/\/$/, "");
 const SYSTEMS = ["majeurs", "mande", "internal"];
 
 const die = (m) => { console.error(`\n  ${m}\n`); process.exit(1); };
@@ -33,7 +33,7 @@ async function get(path, binary = false) {
     return binary ? buf : JSON.parse(buf.toString("utf8"));
   }
   let res;
-  try { res = await fetch(`${registry}/${path}`); } catch { die(`Cannot reach ${registry}. Start the docs site (npm run dev) or pass --registry <url|path>.`); }
+  try { res = await fetch(`${registry}/${path}`); } catch { die(`Cannot reach ${registry}. Check your connection, or pass --registry <url|path> (for a local checkout: npm run dev, then --registry http://localhost:3000/r).`); }
   if (!res.ok) die(`${res.status} for ${registry}/${path}`);
   return binary ? Buffer.from(await res.arrayBuffer()) : res.json();
 }
@@ -74,7 +74,7 @@ if (cmd === "init") {
   for (const f of init.files) await write(join(base, f.to), await get(`${system}/${f.from}`, true));
   if (init.fontsHosted === false && init.fontFiles?.length) {
     console.log(`
-  Fonts: this registry does not host the licensed font files. Copy these from the design-system repo (packages/tokens/fonts) into ${rel(join(base, "fonts"))}:
+  Fonts: this registry does not host the licensed font files. Add your own licensed copies of these files to ${rel(join(base, "fonts"))}:
 ${init.fontFiles.map((f) => "    " + f).join("\n")}
   then also import ${rel(base)}/tokens/${system}-fonts.css after the tokens css. Until then the system falls back to Helvetica/Arial.`);
   }
@@ -83,7 +83,7 @@ ${init.fontFiles.map((f) => "    " + f).join("\n")}
    1. Import the tokens once, in your root layout:    import "${rel(base)}/tokens/${system}.css";
    2. Set the theme on <html> or any wrapper:         <html data-theme="${init.theme}">
    3. Add components:                                 npx majeurs-ds add ${system} Button Input
-   Fonts (licensed; keep them private) live in ${rel(base)}/fonts.${system === "mande" ? "\n   Mande uses Inter: load it with next/font/google or a <link>." : ""}
+   ${system === "mande" ? "" : init.fontsHosted === false ? "Fonts: see the note above, they are not included." : `Fonts (licensed; keep them private) live in ${rel(base)}/fonts.`}${system === "mande" ? "\n   Mande uses Inter: load it with next/font/google or a <link>." : ""}
 `);
   process.exit(0);
 }
