@@ -1,0 +1,2 @@
+.mjs-radios{display:flex;flex-direction:column;gap:10px}
+.mjs-check input[type=radio]{width:16px;height:16px;accent-color:var(--primary)}

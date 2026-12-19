@@ -1,0 +1,17 @@
+{
+  "name": "InternalCard",
+  "group": "Internal tool",
+  "description": "Surface card with optional title and header actions; flush variant for tables.",
+  "registryDependencies": [],
+  "files": [
+    "InternalCard.tsx",
+    "InternalCard.css"
+  ],
+  "styles": [
+    "base.css"
+  ],
+  "lib": [
+    "cx.ts"
+  ],
+  "usage": "<InternalCard title=\"Recent quotes\" actions={<Button size=\"sm\">New</Button>}>...</InternalCard>"
+}

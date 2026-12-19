@@ -1,0 +1,25 @@
+{
+  "name": "InternalSidebar",
+  "group": "Internal tool",
+  "description": "Collapsible role-aware navigation sidebar with notifications, dark-mode switch and user block.",
+  "registryDependencies": [
+    "Logo"
+  ],
+  "files": [
+    "InternalSidebar.tsx",
+    "shell.tsx",
+    "InternalSidebar.css"
+  ],
+  "styles": [
+    "base.css"
+  ],
+  "lib": [
+    "cx.ts",
+    "icons.tsx",
+    "motion.ts"
+  ],
+  "usage": "<InternalSidebar role=\"sales\" active=\"quotes\" counts={{ quotes: 3 }} unread={2} onNavigate={go} />",
+  "dependencies": [
+    "framer-motion"
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "name": "Button",
+  "group": "Core",
+  "description": "Primary, secondary, ghost, danger and dangerSolid buttons (6px radius, bold, 40px or 32px tall); renders a link when given href.",
+  "registryDependencies": [],
+  "files": [
+    "Button.tsx",
+    "Button.css"
+  ],
+  "usage": "<Button variant=\"primary\">Save quote</Button>\n<Button variant=\"secondary\" size=\"sm\">Cancel</Button>\n<Button variant=\"danger\" href=\"/delete\">Remove</Button>"
+}

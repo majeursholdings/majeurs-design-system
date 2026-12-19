@@ -1,0 +1,17 @@
+{
+  "name": "Input",
+  "group": "Controls",
+  "description": "Single-line text input, 40px tall, optional leading icon and invalid state.",
+  "registryDependencies": [],
+  "files": [
+    "Input.tsx",
+    "Input.css"
+  ],
+  "styles": [
+    "base.css"
+  ],
+  "lib": [
+    "cx.ts"
+  ],
+  "usage": "<Input placeholder=\"Client name\" invalid={false} />"
+}

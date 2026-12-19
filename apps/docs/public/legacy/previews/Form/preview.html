@@ -1,0 +1,23 @@
+<!-- @dsCard group="Forms" height=700 -->
+<!doctype html><meta charset="utf-8">
+<style>body{margin:0;padding:24px;background:#f3f3f1;font-family:"Helvetica Neue",Helvetica,Arial,sans-serif}
+.grid{display:grid;gap:16px}.cell{padding:20px;border:1px solid rgba(0,0,0,.1)}.lab{font:700 11px/1 "Helvetica Neue",Helvetica,Arial,sans-serif;letter-spacing:.08em;text-transform:uppercase;opacity:.6;margin:0 0 14px}
+.row{display:flex;gap:10px;flex-wrap:wrap;align-items:center}.sw{width:36px;height:36px;border:1px solid rgba(0,0,0,.12)}.cap{font-size:11px;opacity:.7;margin-top:4px}
+.tabs{display:flex;gap:6px;margin-bottom:16px;flex-wrap:wrap}.tabs button{font:600 12px "Helvetica Neue",Arial,sans-serif;padding:6px 12px;border:1px solid #bbb;background:#fff;cursor:pointer}.tabs button.on{background:#111;color:#fff;border-color:#111}</style>
+<div id="root"></div>
+<script>
+var M=window.Majeurs,h=React.createElement;
+var THEMES=[["majeurs","Majeurs site"],["mande","Mande platform"],["internal","Internal tool"],["internal-dark","Internal dark"]];
+var fields=[
+{name:"first",type:"text",label:"First name",required:true,placeholder:"Adaeze"},
+{name:"last",type:"text",label:"Last name",required:true,placeholder:"Okonkwo"},
+{name:"email",type:"email",label:"Email",required:true,placeholder:"you@studio.com",description:"We reply within one working day."},
+{name:"interest",type:"select",label:"I am enquiring about",options:[{label:"Residential",value:"res"},{label:"Hospitality",value:"hos"},{label:"Trade programme",value:"trade"}]},
+{name:"message",type:"textarea",label:"Message",placeholder:"Tell us about your project"},
+{name:"consent",type:"checkbox",label:"I agree to be contacted about my enquiry",required:true}];
+function App(){var s=React.useState("majeurs"),t=s[0],set=s[1];
+ return h("div",null,h("div",{className:"tabs"},THEMES.map(function(x){return h("button",{key:x[0],className:t===x[0]?"on":"",onClick:function(){set(x[0])}},x[1])})),
+  h("div",{className:"mj-surface",style:{padding:20},"data-theme":t},h("div",{style:{maxWidth:520}},h(M.Form,{title:"Make an enquiry",description:"Submit empty to see validation states.",fields:fields,rowPairs:[["first","last"]],submitLabel:"Send enquiry"}))));}
+ReactDOM.createRoot(document.getElementById("root")).render(h(App));
+
+</script>

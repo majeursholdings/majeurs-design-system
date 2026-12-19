@@ -1,0 +1,13 @@
+<!-- @dsCard group="Internal tool" height=220 -->
+<!doctype html><meta charset="utf-8">
+<style>body{margin:0}.pv-top{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:16px}.pv-lab{margin:0 0 10px;font:700 11px/1.3 "Helvetica Now Text",Helvetica,Arial,sans-serif;letter-spacing:.06em;text-transform:uppercase;color:var(--foreground-tertiary)}.pv-row{display:flex;flex-wrap:wrap;gap:12px;align-items:center}.pv-col{display:flex;flex-direction:column;gap:16px}.pv-grid{display:grid;gap:20px}</style>
+<div id="root"></div>
+<script>
+var M=window.Majeurs,h=React.createElement;
+function Root(){var s=React.useState("light"),v=s[0];var t=v==="dark"?"internal-dark":"internal";
+ return h("div",{className:"mj-surface","data-theme":t,style:{padding:20,minHeight:"100vh",boxSizing:"border-box"}},
+  h("p",{className:"pv-lab"},"Settings, appearance"),
+  h(M.InternalThemeToggle,{value:v,onChange:s[1]}),
+  h("p",{style:{margin:"14px 0 0",color:"var(--muted-foreground)"}},"This preview follows the choice: "+(v==="system"?"System (shown light here)":v)+". The app stores it as light, dark or system."));}
+ReactDOM.createRoot(document.getElementById("root")).render(h(Root));
+</script>

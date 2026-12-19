@@ -1,0 +1,1 @@
+{"name":"Accordion","group":"Controls","description":"Expandable FAQ list; one item open at a time.","registryDependencies":[],"styles":["base.css"],"lib":["cx.ts","icons.tsx","motion.ts"],"files":["Accordion.tsx","Accordion.css"],"usage":"<Accordion items={[{ title: \"How do I pay?\", content: \"By card or transfer.\" }]} />","dependencies":["framer-motion"]}

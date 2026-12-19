@@ -1,0 +1,3 @@
+.mjm-frame{display:flex;min-height:100%;background:var(--mjm-mist-50)}
+.mjm-frame__col{position:relative;display:flex;flex-direction:column;flex:1;min-width:0;overflow-x:clip}
+.mjm-frame__main{flex:1;padding:32px}

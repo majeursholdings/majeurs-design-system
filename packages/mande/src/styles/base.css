@@ -1,0 +1,34 @@
+/* Mande base: palette, root scope, shared utilities and the field base. Prefix: mjm- */
+.mjm,[data-theme="mande"]{--mjm-p50:#ebf8f0;--mjm-p100:#d3f4df;--mjm-p500:#34a96c;--mjm-p600:#1f8f55;--mjm-p700:#08783e;--mjm-p800:#0d5e33;--mjm-p950:#042b16;
+--mjm-s50:#fbf2f2;--mjm-s300:#e0a6a6;--mjm-s500:#b35353;--mjm-s600:#8c3232;--mjm-s700:#752828;
+--mjm-e50:#fef2f2;--mjm-e100:#fee2e2;--mjm-e200:#fecaca;--mjm-e500:#ef4444;--mjm-e600:#dc2626;--mjm-e800:#991b1b;--mjm-e950:#450a0a;
+--mjm-mist-50:#f8faf9;--mjm-mist-100:#f0f4f2;--mjm-mist-200:#dde6e2;--mjm-mist-300:#c2d2cb;--mjm-mist-400:#9eb5ab;--mjm-mist-500:#7d978c;--mjm-mist-600:#627b71;--mjm-mist-700:#4f635c;--mjm-mist-800:#41514b;--mjm-mist-900:#384440;--mjm-mist-950:#1d2522;
+--mjm-font:var(--font-mande-sans,Inter,-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif)}
+.mjm{font-family:var(--mjm-font);font-size:14px;line-height:1.5;color:var(--mjm-mist-950);box-sizing:border-box}
+.mjm *,.mjm *::before,.mjm *::after{box-sizing:border-box}
+.mjm-sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap}
+.mjm-col{display:flex;flex-direction:column}
+.mjm-skel{display:block;background:#d1d5db;border-radius:6px;animation:mjm-pulse 2s cubic-bezier(.4,0,.6,1) infinite}
+@keyframes mjm-pulse{50%{opacity:.5}}
+@media (prefers-reduced-motion:reduce){.mjm-skel{animation:none}.mjm *{transition:none!important}}
+
+/* Field base: Input, Textarea, Select, Form (source ui/input.tsx: 32px, 8px radius, 3px ring) */
+.mjm-input{box-sizing:border-box;display:block;width:100%;min-width:0;height:32px;padding:4px 10px;border:1px solid var(--border);border-radius:8px;background:var(--surface,#fff);font:400 14px/1.4 var(--mjm-font);color:var(--foreground);outline:0;transition:border-color .15s,box-shadow .15s}
+textarea.mjm-input{height:auto;min-height:64px;padding:8px 10px;resize:vertical}
+.mjm-input::placeholder{color:var(--muted-foreground)}
+.mjm-input:focus-visible{border-color:var(--ring);box-shadow:0 0 0 3px rgba(8,120,62,.5)}
+.mjm-input.is-invalid,.mjm-input[aria-invalid=true]{border-color:var(--destructive)}
+.mjm-input.is-invalid:focus-visible,.mjm-input[aria-invalid=true]:focus-visible{box-shadow:0 0 0 3px rgba(220,38,38,.2)}
+.mjm-input:disabled{opacity:.5;cursor:not-allowed;background:var(--muted)}
+
+/* Checkbox / Radio label row */
+.mjm-check{display:flex;align-items:center;gap:8px;font:400 14px/1.4 var(--mjm-font);color:var(--foreground);cursor:pointer}
+.mjm-check input{width:16px;height:16px;margin:0;accent-color:var(--primary);cursor:pointer}
+.mjm-check input:focus-visible{outline:2px solid var(--ring);outline-offset:2px}
+.mjm-check.is-disabled{opacity:.5;cursor:not-allowed}
+.mjm-check.is-disabled input{cursor:not-allowed}
+
+/* Shop header icon links (AccountMenu, CartLink, ShopHeader) */
+.mjm-shopicon{position:relative;display:flex;align-items:center;justify-content:center;width:40px;height:40px;border-radius:8px;color:rgba(240,244,242,.8);text-decoration:none;outline:0;transition:background-color .3s,color .3s}
+.mjm-shopicon:hover{background:rgba(255,255,255,.1);color:#fff}
+.mjm-shopicon:focus-visible{box-shadow:0 0 0 2px #74d39f}

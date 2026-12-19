@@ -1,0 +1,16 @@
+node_modules
+.next
+out
+*.tsbuildinfo
+.DS_Store
+.env*
+apps/docs/public/r
+test-results
+playwright-report
+apps/docs/lib/previews.generated.json
+# licensed fonts and unmodified product source never go to the public repo
+packages/tokens/fonts/
+reference/
+apps/docs/public/fonts
+apps/docs/public/ds
+packages/tokens/css

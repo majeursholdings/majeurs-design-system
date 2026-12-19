@@ -1,0 +1,1 @@
+{"name":"MandeShopFooter","group":"Platform","description":"The shop footer: a one-line description and links on dark green.","registryDependencies":[],"styles":["base.css"],"lib":["cx.ts"],"files":["MandeShopFooter.tsx","MandeShopFooter.css"],"usage":"<MandeShopFooter />"}

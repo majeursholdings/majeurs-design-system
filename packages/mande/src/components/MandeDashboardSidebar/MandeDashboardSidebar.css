@@ -1,0 +1,20 @@
+.mjm-side{width:248px;flex-shrink:0;display:flex;flex-direction:column;justify-content:space-between;gap:32px;padding:24px 0;border-right:1px solid var(--border);background:#fff;min-height:100%}
+.mjm-side__top{display:flex;flex-direction:column;gap:32px}
+.mjm-side__logo{padding:0 24px}
+.mjm-side__logolink{display:block;max-width:120px;border-radius:2px;text-decoration:none;outline:0}
+.mjm-side__logolink:focus-visible{box-shadow:0 0 0 2px #fff,0 0 0 4px var(--mjm-s300)}
+.mjm-side__nav,.mjm-side__group,.mjm-side__kids{display:flex;flex-direction:column;gap:4px}
+.mjm-side__kids{position:relative}
+.mjm-side__guide{position:absolute;top:4px;bottom:4px;left:38px;width:1px;background:var(--mjm-mist-200);z-index:10;pointer-events:none}
+.mjm-side__row{position:relative;display:flex;align-items:center;gap:12px;width:100%;padding:10px 28px;font-size:14px;font-weight:500;line-height:20px;text-decoration:none;cursor:pointer;transition:background-color .2s,color .2s;background:none;border:0;font-family:inherit;outline:0}
+.mjm-side__row:focus-visible{box-shadow:inset 0 0 0 2px var(--mjm-s300)}
+.mjm-side__row--nested{padding:8px 28px 8px 56px;font-size:13px}
+.mjm-side__row--idle{color:var(--mjm-mist-600)}
+.mjm-side__row--idle:hover{background:var(--mjm-mist-50);color:var(--mjm-mist-900)}
+.mjm-side__row--active{background:var(--mjm-s50);color:var(--mjm-s700)}
+.mjm-side__row--active::before{content:"";position:absolute;top:0;bottom:0;left:0;width:2px;background:var(--mjm-s700)}
+.mjm-side__icon{flex-shrink:0}
+.mjm-side__badge{margin-left:auto;display:flex;align-items:center;justify-content:center;height:20px;min-width:20px;padding:0 6px;border-radius:999px;background:var(--mjm-s600);color:#fff;font-size:11px;font-weight:600;font-variant-numeric:tabular-nums}
+.mjm-side__bottom{display:flex;flex-direction:column;gap:16px}
+.mjm-side__standing{margin:0 24px}
+.mjm-side__platform{margin:0 24px;border-top:1px solid var(--border);padding-top:16px;font-size:12px;line-height:16px;font-weight:500;text-transform:uppercase;letter-spacing:.025em;color:var(--mjm-p700)}

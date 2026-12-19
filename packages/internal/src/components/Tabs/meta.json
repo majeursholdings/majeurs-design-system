@@ -1,0 +1,21 @@
+{
+  "name": "Tabs",
+  "group": "Controls",
+  "description": "Tab list with underline or pill style and arrow-key navigation.",
+  "registryDependencies": [],
+  "files": [
+    "Tabs.tsx",
+    "Tabs.css"
+  ],
+  "styles": [
+    "base.css"
+  ],
+  "lib": [
+    "cx.ts",
+    "motion.ts"
+  ],
+  "usage": "<Tabs tabs={[{ value: \"a\", label: \"Overview\", content: \"...\" }, { value: \"b\", label: \"Parts\", content: \"...\" }]} />",
+  "dependencies": [
+    "framer-motion"
+  ]
+}

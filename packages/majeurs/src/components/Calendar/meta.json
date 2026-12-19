@@ -1,0 +1,14 @@
+{
+  "name": "Calendar",
+  "group": "Controls",
+  "description": "Compact month grid date picker with keyboard navigation and sliding month change.",
+  "registryDependencies": [],
+  "files": [
+    "Calendar.css",
+    "Calendar.tsx"
+  ],
+  "usage": "<Calendar onChange={(d) => console.log(d)} min={new Date()} weekStartsOn={1} />",
+  "dependencies": [
+    "framer-motion"
+  ]
+}

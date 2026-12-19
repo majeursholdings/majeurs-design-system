@@ -1,0 +1,23 @@
+{
+  "name": "InternalProgressOverlay",
+  "group": "Internal tool",
+  "description": "Blocking progress dialog with percentage bar for bulk imports and exports.",
+  "registryDependencies": [
+    "InternalModal"
+  ],
+  "files": [
+    "InternalProgressOverlay.tsx",
+    "InternalProgressOverlay.css"
+  ],
+  "styles": [
+    "base.css"
+  ],
+  "lib": [
+    "cx.ts",
+    "motion.ts"
+  ],
+  "usage": "<InternalProgressOverlay title=\"Importing clients\" done={120} total={400} />",
+  "dependencies": [
+    "framer-motion"
+  ]
+}

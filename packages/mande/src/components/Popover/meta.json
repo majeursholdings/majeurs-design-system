@@ -1,0 +1,1 @@
+{"name":"Popover","group":"Controls","description":"Anchored panel opened from a trigger; closes on Escape and outside click.","registryDependencies":[],"styles":["base.css"],"lib":["cx.ts","motion.ts"],"files":["Popover.tsx","Popover.css"],"usage":"<Popover trigger={<Button variant=\"outline\">Options</Button>}>Panel content</Popover>","dependencies":["framer-motion"]}

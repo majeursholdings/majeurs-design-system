@@ -1,0 +1,23 @@
+{
+  "name": "Dialog",
+  "group": "Controls",
+  "description": "Modal dialog with title, description, close button and footer actions; Escape closes, focus is trapped.",
+  "registryDependencies": [],
+  "files": [
+    "Dialog.tsx",
+    "Dialog.css"
+  ],
+  "styles": [
+    "base.css"
+  ],
+  "lib": [
+    "cx.ts",
+    "icons.tsx",
+    "useModal.ts",
+    "motion.ts"
+  ],
+  "usage": "<Dialog open={open} onClose={() => setOpen(false)} title=\"Rename\" footer={<Button variant=\"primary\">Save</Button>}>\n  <Input />\n</Dialog>",
+  "dependencies": [
+    "framer-motion"
+  ]
+}

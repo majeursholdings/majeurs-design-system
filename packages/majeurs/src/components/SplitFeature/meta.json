@@ -1,0 +1,14 @@
+{
+  "name": "SplitFeature",
+  "group": "Site",
+  "description": "Two-column image and text block.",
+  "registryDependencies": [],
+  "files": [
+    "SplitFeature.css",
+    "SplitFeature.tsx"
+  ],
+  "styles": [
+    "base.css"
+  ],
+  "usage": "<SplitFeature eyebrow=\"Craft\" title=\"Built for scale\" imageSide=\"right\" actions={<CtaLink label=\"Learn more\" href=\"/about\" />}>\n  <p>Copy.</p>\n</SplitFeature>"
+}

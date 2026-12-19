@@ -1,0 +1,3 @@
+.mjm-ig{position:relative;display:block}
+.mjm-ig__icon{position:absolute;left:10px;top:50%;transform:translateY(-50%);display:flex;color:var(--muted-foreground);pointer-events:none}
+.mjm-input--icon{padding-left:34px}

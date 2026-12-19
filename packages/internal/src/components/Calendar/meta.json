@@ -1,0 +1,22 @@
+{
+  "name": "Calendar",
+  "group": "Controls",
+  "description": "Compact 19rem month calendar with prev/next, keyboard support, min/max and sliding month change.",
+  "registryDependencies": [],
+  "files": [
+    "Calendar.tsx",
+    "Calendar.css"
+  ],
+  "styles": [
+    "base.css"
+  ],
+  "lib": [
+    "cx.ts",
+    "icons.tsx",
+    "motion.ts"
+  ],
+  "usage": "<Calendar defaultValue={new Date()} min={new Date()} weekStartsOn={1} onChange={(d) => pick(d)} />",
+  "dependencies": [
+    "framer-motion"
+  ]
+}

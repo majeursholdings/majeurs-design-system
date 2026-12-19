@@ -1,0 +1,11 @@
+{
+  "name": "BlogCard",
+  "group": "Site",
+  "description": "Blog grid card with zooming 4:3 image and Read blog link.",
+  "registryDependencies": [],
+  "files": [
+    "BlogCard.css",
+    "BlogCard.tsx"
+  ],
+  "usage": "<BlogCard title=\"Caring for iroko\" categories={[\"Care\"]} href=\"/blog/iroko\" />"
+}

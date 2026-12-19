@@ -1,0 +1,16 @@
+{
+  "name": "PageHero",
+  "group": "Site",
+  "description": "Title banner with photo, 50% overlay and centred Nordique Pro title.",
+  "registryDependencies": [
+    "CtaLink"
+  ],
+  "files": [
+    "PageHero.css",
+    "PageHero.tsx"
+  ],
+  "styles": [
+    "base.css"
+  ],
+  "usage": "<PageHero title=\"About Majeurs\" image=\"url(/about.jpg) center/cover\" />"
+}

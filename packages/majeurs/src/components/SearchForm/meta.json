@@ -1,0 +1,11 @@
+{
+  "name": "SearchForm",
+  "group": "Site",
+  "description": "Site search bar with optional live suggestions.",
+  "registryDependencies": [],
+  "files": [
+    "SearchForm.css",
+    "SearchForm.tsx"
+  ],
+  "usage": "<SearchForm suggestions={[{ title: \"Okoro Dining Table\", eyebrow: \"Table\", meta: \"₦1,380,500.00\" }]} onSearch={(q) => {}} />"
+}

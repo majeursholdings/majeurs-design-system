@@ -1,0 +1,9 @@
+.mji-drawerwrap{position:fixed;inset:0;z-index:30;overflow:hidden}
+.mji-drawerwrap--contained{position:absolute}
+.mji-drawer__scrim{position:absolute;inset:0;background:rgb(33 29 26/.4)}
+.mji-drawer{position:absolute;top:0;bottom:0;right:0;display:flex;flex-direction:column;width:560px;max-width:100%;border-left:1px solid var(--border);background:var(--surface);color:var(--foreground);box-shadow:-8px 0 24px rgb(33 29 26/.08);outline:0}
+.mji-drawer__head{display:flex;align-items:flex-start;gap:12px;padding:20px 24px;border-bottom:1px solid var(--border)}
+.mji-drawer__titles{display:flex;flex-direction:column;gap:4px;flex:1;min-width:0}
+.mji-drawer__desc{margin:0;color:var(--muted-foreground)}
+.mji-drawer__body{display:flex;flex-direction:column;gap:16px;flex:1;min-height:0;overflow:auto;padding:20px 24px}
+.mji-drawer__foot{display:flex;flex-wrap:wrap;align-items:center;gap:12px;padding:16px 24px;border-top:1px solid var(--border)}

@@ -1,0 +1,7 @@
+.mji-card{display:flex;flex-direction:column;gap:12px;padding:20px;border:1px solid var(--border);border-radius:10px;background:var(--surface)}
+.mji-card--flush{gap:0;padding:0;overflow:hidden}
+.mji-card__head{display:flex;flex-wrap:wrap;align-items:center;gap:12px;padding:16px 20px;border-bottom:1px solid var(--border)}
+.mji-card:not(.mji-card--flush)>.mji-card__head{margin:-20px -20px 8px}
+.mji-card__head .mji-h3{flex:1}
+.mji-card__actions{display:flex;gap:8px;align-items:center}
+.mji-card__body{display:flex;flex-direction:column;gap:12px;padding:20px}

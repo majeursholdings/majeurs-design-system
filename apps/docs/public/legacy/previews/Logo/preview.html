@@ -1,0 +1,10 @@
+<!-- @dsCard group="Brand" height=150 -->
+<!doctype html><meta charset="utf-8">
+<style>body{margin:0;padding:24px;background:var(--white);font-family:"Helvetica Neue",Helvetica,Arial,sans-serif}.row{display:flex;gap:16px;flex-wrap:wrap;align-items:center}</style>
+<div id="root"></div>
+<script>
+var M=window.Majeurs,h=React.createElement;
+ReactDOM.createRoot(document.getElementById("root")).render(h("div",{className:"row",style:{gap:0}},
+ h("div",{style:{padding:24}},h(M.Logo,{width:200})),
+ h("div",{style:{padding:24,background:"var(--black)"}},h(M.Logo,{variant:"light",width:200}))));
+</script>

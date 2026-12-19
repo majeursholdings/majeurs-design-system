@@ -1,0 +1,25 @@
+{
+  "name": "InternalModal",
+  "group": "Internal tool",
+  "description": "Destructive confirm modal (Cancel / alternative / Delete) or free-form dialog.",
+  "registryDependencies": [
+    "Button"
+  ],
+  "files": [
+    "InternalModal.tsx",
+    "InternalModal.css"
+  ],
+  "styles": [
+    "base.css"
+  ],
+  "lib": [
+    "cx.ts",
+    "icons.tsx",
+    "useModal.ts",
+    "motion.ts"
+  ],
+  "usage": "<InternalModal title=\"Delete quote?\" onCancel={close} onConfirm={remove}>This cannot be undone.</InternalModal>",
+  "dependencies": [
+    "framer-motion"
+  ]
+}

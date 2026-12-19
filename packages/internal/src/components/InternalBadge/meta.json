@@ -1,0 +1,17 @@
+{
+  "name": "InternalBadge",
+  "group": "Internal tool",
+  "description": "Status badge (dot + label) in five tones, or a neutral chip.",
+  "registryDependencies": [],
+  "files": [
+    "InternalBadge.tsx",
+    "InternalBadge.css"
+  ],
+  "styles": [
+    "base.css"
+  ],
+  "lib": [
+    "cx.ts"
+  ],
+  "usage": "<InternalBadge variant=\"success\">Approved</InternalBadge>\n<InternalBadge chip>Draft</InternalBadge>"
+}

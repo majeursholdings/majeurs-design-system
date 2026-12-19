@@ -1,0 +1,1 @@
+{"name":"Calendar","group":"Controls","description":"Compact month calendar with keyboard navigation, min/max and a sliding month change.","registryDependencies":[],"styles":["base.css"],"lib":["cx.ts","icons.tsx","motion.ts"],"files":["Calendar.tsx","Calendar.css"],"usage":"<Calendar value={date} onChange={setDate} min={new Date()} />","dependencies":["framer-motion"]}

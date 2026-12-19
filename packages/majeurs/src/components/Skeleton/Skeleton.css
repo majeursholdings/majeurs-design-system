@@ -1,0 +1,2 @@
+.mjs-skeleton{display:inline-block;background:var(--sand-50);border-radius:var(--radius-none);animation:mjs-pulse 1.4s ease-in-out infinite}
+@media (prefers-reduced-motion:reduce){.mjs-skeleton{animation:none}}

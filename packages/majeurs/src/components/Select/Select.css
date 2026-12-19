@@ -1,0 +1,3 @@
+.mjs-select{position:relative;display:block}
+.mjs-select select{appearance:none;padding-right:36px;cursor:pointer}
+.mjs-select__chev{position:absolute;right:14px;top:50%;transform:translateY(-50%);pointer-events:none;color:var(--grey)}

@@ -1,0 +1,16 @@
+{
+  "name": "ShopNowBand",
+  "group": "Site",
+  "description": "Closing band with wood strip, framed Shop Now sign and button.",
+  "registryDependencies": [
+    "CtaLink"
+  ],
+  "files": [
+    "ShopNowBand.css",
+    "ShopNowBand.tsx"
+  ],
+  "styles": [
+    "base.css"
+  ],
+  "usage": "<ShopNowBand text=\"Visit the showroom.\" ctaLabel=\"Shop now\" href=\"/shop\" />"
+}

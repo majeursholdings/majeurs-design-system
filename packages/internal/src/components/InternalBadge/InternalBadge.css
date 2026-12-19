@@ -1,0 +1,8 @@
+.mji-badge{display:inline-flex;align-items:center;gap:4px;padding:2px 8px;border:1px solid;border-radius:9999px;font-size:13px;line-height:1.45;white-space:nowrap}
+.mji-badge__dot{width:6px;height:6px;border-radius:9999px;background:currentColor}
+.mji-badge--neutral{background:var(--muted);color:var(--muted-foreground);border-color:var(--border)}
+.mji-badge--info{background:var(--info-subtle);color:var(--info-fg);border-color:var(--info-line)}
+.mji-badge--success{background:var(--success-subtle);color:var(--success-fg);border-color:var(--success-line)}
+.mji-badge--warning{background:var(--warning-subtle);color:var(--warning-fg);border-color:var(--warning-line)}
+.mji-badge--danger{background:var(--danger-subtle);color:var(--danger-fg);border-color:var(--danger-line)}
+.mji-chip{display:inline-flex;align-items:center;padding:2px 8px;border-radius:4px;background:var(--muted);color:var(--muted-foreground);font-size:13px;line-height:1.45;white-space:nowrap}

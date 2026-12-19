@@ -1,0 +1,1 @@
+{"name":"Select","group":"Controls","description":"Native select with chevron and placeholder option.","registryDependencies":[],"styles":["base.css"],"lib":["cx.ts","icons.tsx"],"files":["Select.tsx","Select.css"],"usage":"<Select placeholder=\"Category\" options={[{ value: \"beds\", label: \"Beds\" }]} />"}

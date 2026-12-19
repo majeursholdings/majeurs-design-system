@@ -1,0 +1,17 @@
+.mji-btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;height:40px;padding:0 16px;border:1px solid transparent;border-radius:6px;font:700 14px/1.5 var(--font-internal-sans,"Helvetica Now Text",Helvetica,Arial,sans-serif);white-space:nowrap;text-decoration:none;user-select:none;cursor:pointer;transition:background-color .15s,color .15s,border-color .15s}
+.mji-btn svg{flex:none}
+.mji-btn--sm{height:32px;padding:0 12px}
+.mji-btn--icon{width:40px;padding:0}.mji-btn--icon.mji-btn--sm{width:32px}
+.mji-btn--primary{background:var(--primary);color:var(--primary-foreground)}
+.mji-btn--primary:hover{background:var(--primary-hover);color:var(--primary-foreground)}
+.mji-btn--secondary{background:var(--surface);border-color:var(--border-control);color:var(--foreground)}
+.mji-btn--secondary:hover{background:var(--muted);color:var(--foreground)}
+.mji-btn--ghost{background:transparent;color:var(--foreground)}
+.mji-btn--ghost:hover{background:var(--muted);color:var(--foreground)}
+.mji-btn--danger{background:var(--surface);border-color:var(--danger-line);color:var(--danger-fg)}
+.mji-btn--danger:hover{background:var(--danger-subtle);color:var(--danger-fg)}
+.mji-btn--danger-solid{background:var(--destructive);color:var(--primary-foreground)}
+.mji-btn--danger-solid:hover{filter:brightness(.92)}
+.mji-btn:disabled,.mji-btn[aria-disabled="true"]{cursor:not-allowed;background:var(--muted);border-color:var(--border);color:var(--foreground-tertiary);filter:none}
+.mji-btn:focus-visible{outline:2px solid var(--ring);outline-offset:2px}
+@media (prefers-reduced-motion:reduce){.mji-btn{transition:none}}

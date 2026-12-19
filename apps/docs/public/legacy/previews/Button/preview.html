@@ -1,0 +1,18 @@
+<!-- @dsCard group="Actions" height=520 -->
+<!doctype html><meta charset="utf-8">
+<style>body{margin:0;padding:24px;background:#f3f3f1;font-family:"Helvetica Neue",Helvetica,Arial,sans-serif}
+.grid{display:grid;gap:16px}.cell{padding:20px;border:1px solid rgba(0,0,0,.1)}.lab{font:700 11px/1 "Helvetica Neue",Helvetica,Arial,sans-serif;letter-spacing:.08em;text-transform:uppercase;opacity:.6;margin:0 0 14px}
+.row{display:flex;gap:10px;flex-wrap:wrap;align-items:center}.sw{width:36px;height:36px;border:1px solid rgba(0,0,0,.12)}.cap{font-size:11px;opacity:.7;margin-top:4px}
+.tabs{display:flex;gap:6px;margin-bottom:16px;flex-wrap:wrap}.tabs button{font:600 12px "Helvetica Neue",Arial,sans-serif;padding:6px 12px;border:1px solid #bbb;background:#fff;cursor:pointer}.tabs button.on{background:#111;color:#fff;border-color:#111}</style>
+<div id="root"></div>
+<script>
+var M=window.Majeurs,h=React.createElement;
+var THEMES=[["majeurs","Majeurs site"],["mande","Mande platform"],["internal","Internal tool"],["internal-dark","Internal dark"]];
+
+function Col(p){var t=p.t;return h("div",{className:"cell mj-surface","data-theme":t[0]},h("p",{className:"lab"},t[1]),
+ h("div",{className:"row"},h(M.Button,null,"Primary"),h(M.Button,{variant:"outline"},"Outline"),h(M.Button,{variant:"secondary"},"Secondary")),
+ h("div",{className:"row",style:{marginTop:12}},h(M.Button,{variant:"ghost"},"Ghost"),h(M.Button,{variant:"danger"},"Danger"),h(M.Button,{variant:"dangerSolid"},"Delete"),h(M.Button,{size:"sm"},"Small"),h(M.Button,{disabled:true},"Disabled")),
+ t[0]==="majeurs"?h("div",{className:"row",style:{marginTop:12}},h(M.Button,{variant:"brown"},"Trade"),h(M.Button,{variant:"whatsapp"},"WhatsApp"),h(M.Button,{arrow:true},"Explore")):null);}
+ReactDOM.createRoot(document.getElementById("root")).render(h("div",{className:"grid",style:{gridTemplateColumns:"1fr 1fr"}},THEMES.map(function(t){return h(Col,{key:t[0],t:t})})));
+
+</script>

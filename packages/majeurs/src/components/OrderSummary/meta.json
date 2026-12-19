@@ -1,0 +1,16 @@
+{
+  "name": "OrderSummary",
+  "group": "Site",
+  "description": "Checkout item list with quantity badges, coupon and totals.",
+  "registryDependencies": [
+    "CartSummary"
+  ],
+  "files": [
+    "OrderSummary.css",
+    "OrderSummary.tsx"
+  ],
+  "styles": [
+    "base.css"
+  ],
+  "usage": "<OrderSummary items={items} rows={[{ label: \"Subtotal\", value: \"₦3,372,178.93\" }]} total=\"₦3,711,142.30\" />"
+}

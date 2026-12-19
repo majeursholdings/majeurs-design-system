@@ -1,0 +1,14 @@
+{
+  "name": "Popover",
+  "group": "Controls",
+  "description": "Anchored panel opened from a trigger; fades and scales in.",
+  "registryDependencies": [],
+  "files": [
+    "Popover.css",
+    "Popover.tsx"
+  ],
+  "usage": "<Popover trigger=\"Details\">Made to order in Lagos.</Popover>",
+  "dependencies": [
+    "framer-motion"
+  ]
+}

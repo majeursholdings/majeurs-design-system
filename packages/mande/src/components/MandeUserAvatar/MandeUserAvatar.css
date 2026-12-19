@@ -1,0 +1,2 @@
+.mjm-avatar{position:relative;display:inline-flex;align-items:center;justify-content:center;flex-shrink:0;overflow:hidden;border-radius:999px;background:var(--mjm-p100);color:var(--mjm-p700);font-weight:500}
+.mjm-avatar__img{position:absolute;inset:0;background-size:cover;background-position:center}

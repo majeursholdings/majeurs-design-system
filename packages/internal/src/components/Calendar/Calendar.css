@@ -1,0 +1,18 @@
+.mji-cal{display:block;width:19rem;max-width:100%;align-self:flex-start;justify-self:start;flex:none;padding:12px;border:1px solid var(--border);border-radius:10px;background:var(--surface);color:var(--foreground);font-size:14px}
+.mji-cal__bar{display:flex;align-items:center;justify-content:space-between;gap:8px;padding-bottom:8px}
+.mji-cal__title{flex:1;text-align:center;font-weight:700}
+.mji-cal__grid{display:flex;flex-direction:column;gap:2px}
+.mji-cal__row{display:grid;grid-template-columns:repeat(7,1fr)}
+.mji-cal__dow{padding:4px 0;text-align:center;font-size:13px;line-height:1.45;color:var(--foreground-tertiary)}
+.mji-cal__months{position:relative;overflow:hidden}
+.mji-cal__weeks{display:flex;flex-direction:column;gap:2px}
+.mji-cal__cell{display:grid}
+.mji-cal__day{width:100%;aspect-ratio:1;padding:0;border:1px solid transparent;border-radius:6px;background:none;color:inherit;font:inherit;font-variant-numeric:tabular-nums;text-align:center;cursor:pointer}
+.mji-cal__day:hover{background:var(--muted)}
+.mji-cal__day:focus-visible{outline:2px solid var(--ring);outline-offset:-2px}
+.mji-cal__day.is-out{color:var(--foreground-tertiary)}
+.mji-cal__day.is-today{border-color:var(--foreground-tertiary);font-weight:700}
+.mji-cal__day.is-sel{background:var(--primary);border-color:var(--primary);color:var(--primary-foreground);font-weight:700}
+.mji-cal__day.is-sel:hover{background:var(--primary-hover)}
+.mji-cal__day.is-off{opacity:.35;text-decoration:line-through;cursor:not-allowed}
+.mji-cal__day.is-off:hover{background:none}

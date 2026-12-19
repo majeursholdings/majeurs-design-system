@@ -1,0 +1,1 @@
+{"name":"StatusBadge","group":"Core","description":"A status shown as a coloured dot with text or as a soft pill, in six tones.","registryDependencies":[],"styles":["base.css"],"lib":["cx.ts"],"files":["StatusBadge.tsx","StatusBadge.css"],"usage":"<StatusBadge label=\"Delivered\" tone=\"green\" />\n<StatusBadge label=\"In progress\" tone=\"amber\" variant=\"pill\" />"}

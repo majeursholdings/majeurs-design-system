@@ -1,0 +1,14 @@
+.mjs-footer{background:var(--black);color:var(--sand);font-family:var(--font-sans)}
+.mjs-footer__cols{display:grid;grid-template-columns:repeat(4,1fr);gap:40px 32px;padding-block:50px}
+.mjs-footer h2{margin:0 0 20px;font-size:14px;font-weight:700;letter-spacing:1px;text-transform:uppercase;color:var(--white)}
+.mjs-footer ul{list-style:none;margin:0;padding:0}
+.mjs-footer__cols li+li{margin-top:12px}
+.mjs-footer a{font-size:14px;letter-spacing:1px;color:var(--grey);text-decoration:none;transition:color .2s}
+.mjs-footer a:hover{color:var(--gold)}
+.mjs-footer a:focus-visible{outline:2px solid var(--ring);outline-offset:2px}
+.mjs-footer__bar{background:var(--night)}
+.mjs-footer__bar-in{display:flex;justify-content:space-between;align-items:center;gap:12px;padding-block:10px;flex-wrap:wrap}
+.mjs-footer__bar ul{display:flex;gap:20px}
+.mjs-footer__bar a,.mjs-footer__bar p{margin:0;font-size:10px;letter-spacing:1px;text-transform:uppercase;color:var(--sand)}
+@media (max-width:767px){.mjs-footer__cols{grid-template-columns:1fr}}
+@media (prefers-reduced-motion:reduce){.mjs-footer a{transition:none}}

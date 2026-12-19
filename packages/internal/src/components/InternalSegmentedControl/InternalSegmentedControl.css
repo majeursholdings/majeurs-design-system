@@ -1,0 +1,6 @@
+.mji-seg{display:inline-flex;flex-wrap:wrap;gap:2px;padding:2px;border-radius:6px;background:var(--muted)}
+.mji-seg__btn{position:relative;height:32px;padding:0 12px;border:1px solid transparent;border-radius:4px;background:transparent;color:var(--muted-foreground);font:inherit;white-space:nowrap;cursor:pointer}
+.mji-seg__btn:hover{color:var(--foreground)}
+.mji-seg__btn[aria-pressed="true"]{font-weight:700;color:var(--foreground)}
+.mji-seg__lbl{position:relative;z-index:1;display:inline-flex;align-items:center;gap:6px}
+.mji-seg__thumb{position:absolute;inset:-1px;border:1px solid var(--border);border-radius:4px;background:var(--surface)}

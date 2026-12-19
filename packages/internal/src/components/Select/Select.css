@@ -1,0 +1,4 @@
+.mji-select{position:relative;display:block}
+.mji-select select{appearance:none;-webkit-appearance:none;padding-right:36px;cursor:pointer}
+.mji-select select:disabled{cursor:not-allowed}
+.mji-select__chev{position:absolute;right:12px;top:50%;display:grid;transform:translateY(-50%);pointer-events:none;color:var(--foreground-tertiary)}

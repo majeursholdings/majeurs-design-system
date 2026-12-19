@@ -1,0 +1,17 @@
+{
+  "name": "InternalInput",
+  "group": "Internal tool",
+  "description": "Labelled input, select, textarea or search box with hint and error text.",
+  "registryDependencies": [],
+  "files": [
+    "InternalInput.tsx"
+  ],
+  "styles": [
+    "base.css"
+  ],
+  "lib": [
+    "cx.ts",
+    "icons.tsx"
+  ],
+  "usage": "<InternalInput label=\"Email\" type=\"email\" hint=\"Used for quotes\" error={err} />"
+}

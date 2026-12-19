@@ -1,0 +1,19 @@
+.mjs-card{border-bottom:2px solid var(--sand);padding-bottom:28px;font-family:var(--font-sans)}
+.mjs-card__media{position:relative;aspect-ratio:1;overflow:hidden;background:var(--sand-50)}
+.mjs-card__img{position:absolute;inset:0;background-size:cover;background-position:center;transition:opacity .7s ease-in-out,transform .7s ease-in-out}
+.mjs-card__img--b{opacity:0}
+.mjs-card:hover .mjs-card__img{transform:scale(1.03)}
+.mjs-card:hover .mjs-card__img--b{opacity:1}
+.mjs-card__wish{position:absolute;top:50%;left:50%;display:flex;align-items:center;justify-content:center;width:44px;height:44px;padding:0;transform:translate(-50%,-50%);border:0;border-radius:var(--radius-none);background:var(--white);color:var(--ink);opacity:0;cursor:pointer;transition:opacity .5s ease-in-out,background-color .5s,color .5s}
+.mjs-card:hover .mjs-card__wish,.mjs-card__wish:focus-visible{opacity:1}
+.mjs-card__wish:hover{background:var(--black);color:var(--white)}
+.mjs-card__wish:focus-visible,.mjs-card__bar:focus-visible{outline:2px solid var(--ring);outline-offset:2px}
+.mjs-card__bar{position:absolute;left:0;right:0;bottom:0;display:flex;justify-content:center;padding:10px 12px;background:var(--black);color:var(--white);font-size:14px;text-decoration:none;transform:translateY(100%);opacity:0;transition:transform .6s ease-in-out,opacity .6s ease-in-out,background-color .3s}
+.mjs-card:hover .mjs-card__bar,.mjs-card__bar:focus-visible{transform:none;opacity:1}
+.mjs-card__bar:hover{background:var(--gold)}
+.mjs-card__cat{margin:24px 0 0;font-size:12px;font-weight:700;color:var(--gold-muted)}
+.mjs-card__name{margin:8px 0 0;font-size:16px;font-weight:900;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.mjs-card__name a{color:var(--ink);text-decoration:none;transition:color .5s}
+.mjs-card__name a:hover{color:var(--gold)}
+.mjs-card__price{margin:16px 0 0;font-size:14px;font-weight:700;color:var(--black)}
+@media (prefers-reduced-motion:reduce){.mjs-card__img,.mjs-card__bar,.mjs-card__wish{transition:none}}

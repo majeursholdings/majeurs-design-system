@@ -1,0 +1,1 @@
+{"name":"MandeCartLink","group":"Platform","description":"The header's cart icon link with a count badge.","registryDependencies":[],"styles":["base.css"],"lib":["cx.ts","icons.tsx"],"files":["MandeCartLink.tsx","MandeCartLink.css"],"usage":"<MandeCartLink count={3} />"}

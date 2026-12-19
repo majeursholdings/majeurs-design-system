@@ -1,0 +1,10 @@
+.mjm-acc__item{border-bottom:1px solid var(--border)}
+.mjm-acc__item:last-child{border-bottom:0}
+.mjm-acc__h{margin:0;font-size:inherit}
+.mjm-acc__trigger{display:flex;width:100%;justify-content:space-between;align-items:center;gap:16px;padding:16px 0;border:0;background:none;text-align:left;font:500 14px/1.4 var(--mjm-font);color:var(--foreground);cursor:pointer;transition:color .2s}
+.mjm-acc__trigger:hover,.mjm-acc__trigger:focus-visible{color:var(--mjm-s700)}
+.mjm-acc__trigger:focus-visible{outline:2px solid var(--ring);outline-offset:2px}
+.mjm-acc__chev{display:inline-flex;color:var(--muted-foreground)}
+.mjm-acc__panel{overflow:hidden;font-size:14px;line-height:1.7;color:var(--muted-foreground)}
+.mjm-acc__inner{padding:0 0 16px}
+@media (prefers-reduced-motion:reduce){.mjm-acc__trigger{transition:none}}

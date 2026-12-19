@@ -1,0 +1,11 @@
+{
+  "name": "Logo",
+  "group": "Core",
+  "description": "Inline SVG brand logo: the square mark (internal favicon art) or the MAJEURS wordmark.",
+  "registryDependencies": [],
+  "files": [
+    "Logo.tsx",
+    "Logo.css"
+  ],
+  "usage": "<Logo variant=\"mark\" size={36} />\n<Logo variant=\"wordmark\" size={104} />"
+}

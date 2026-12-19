@@ -1,0 +1,11 @@
+{
+  "name": "Pagination",
+  "group": "Site",
+  "description": "Numbered 32px squares; current page filled gold.",
+  "registryDependencies": [],
+  "files": [
+    "Pagination.css",
+    "Pagination.tsx"
+  ],
+  "usage": "<Pagination totalPages={5} onChange={(p) => {}} />"
+}

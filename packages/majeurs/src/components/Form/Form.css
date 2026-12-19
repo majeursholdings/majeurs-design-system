@@ -1,0 +1,5 @@
+.mjs-form{display:flex;flex-direction:column;gap:16px;font-family:var(--font-sans)}
+.mjs-form__title{margin:0;font-size:18px;line-height:24px;font-weight:700;color:var(--foreground)}
+.mjs-form__desc{margin:-8px 0 0;font-size:14px;line-height:20px;color:var(--muted-foreground)}
+.mjs-form__pair{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+@media (max-width:767px){.mjs-form__pair{grid-template-columns:1fr}}

@@ -1,0 +1,9 @@
+<!-- @dsCard group="Mande platform" height=560 -->
+<!doctype html><meta charset="utf-8">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>body{margin:0;font-family:Inter,sans-serif}.w{height:480px;display:flex;border:1px solid #dde6e2}</style>
+<div id="root"></div>
+<script>
+var M=window.Majeurs,h=React.createElement;
+ReactDOM.createRoot(document.getElementById("root")).render(h("div",{className:"mj-surface","data-theme":"mande",style:{padding:20}},h("div",{className:"w"},h(M.MandeDashboardSidebar,{items:[{label:'Dashboard',icon:'dash',isActive:true},{label:'Jobs',icon:'brief',isActive:false,badge:3,children:[{label:'Open jobs',icon:'file',isActive:false},{label:'In progress',icon:'hammer',isActive:false}]},{label:'Payments',icon:'wallet',isActive:false},{label:'Team',icon:'users',isActive:false}],platformName:"Manufacturer platform",standing:h("span",{style:{fontSize:12,color:"#4f635c"}},"Project lead, rank 2")}))));
+</script>

@@ -1,0 +1,16 @@
+<!-- @dsCard group="Internal tool" height=620 -->
+<!doctype html><meta charset="utf-8">
+<style>body{margin:0}.pv-top{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:16px}.pv-lab{margin:0 0 10px;font:700 11px/1.3 "Helvetica Now Text",Helvetica,Arial,sans-serif;letter-spacing:.06em;text-transform:uppercase;color:var(--foreground-tertiary)}.pv-row{display:flex;flex-wrap:wrap;gap:12px;align-items:center}.pv-col{display:flex;flex-direction:column;gap:16px}.pv-grid{display:grid;gap:20px}.pv-dp{flex:1 1 220px;min-width:0}</style>
+<div id="root"></div>
+<script>
+var M=window.Majeurs,h=React.createElement;
+function Themed(p){var s=React.useState("internal"),t=s[0];
+ return h("div",{className:"mj-surface","data-theme":t,style:{padding:20,minHeight:"100vh",boxSizing:"border-box"}},
+  h("div",{className:"pv-top"},h("span",{className:"pv-lab",style:{margin:0}},p.title||""),h(M.InternalSegmentedControl,{label:"Preview theme",value:t==="internal"?"light":"dark",onChange:function(v){s[1](v==="light"?"internal":"internal-dark")},options:[{value:"light",label:"Light"},{value:"dark",label:"Dark"}]})),
+  p.render(t,function(dark){s[1](dark?"internal-dark":"internal")}));}
+function BODY(){
+ return h("div",{className:"pv-row",style:{alignItems:"flex-start"}},
+  h("div",{className:"pv-dp"},h(M.InternalDatePicker,{label:"Delivery date",defaultValue:"2026-12-22",defaultOpen:true,clearable:true,hint:"Pick a day for delivery."})),
+  h("div",{className:"pv-dp"},h(M.InternalDatePicker,{label:"Birthday",mode:"day-month",defaultValue:"05-21"}),h("div",{style:{height:12}}),h(M.InternalDatePicker,{label:"Quote valid until",min:"2026-12-01",max:"2027-01-31",placeholder:"Pick a date",hint:"Within the next 6 weeks."}),h("div",{style:{height:12}}),h(M.InternalDatePicker,{label:"Invoice date",invalid:true,defaultValue:"2026-13-01"}),h("div",{style:{height:12}}),h(M.InternalDatePicker,{label:"Locked",disabled:true,defaultValue:"2026-12-01"})));}
+ReactDOM.createRoot(document.getElementById("root")).render(h(Themed,{title:"Date picker",render:BODY}));
+</script>

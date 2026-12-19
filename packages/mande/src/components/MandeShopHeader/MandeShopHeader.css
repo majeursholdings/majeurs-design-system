@@ -1,0 +1,10 @@
+.mjm-shophead{position:sticky;top:0;z-index:50;width:100%;border-bottom:1px solid rgba(255,255,255,.1);background:var(--mjm-p950);padding:0 32px}
+.mjm-shophead__in{max-width:1280px;margin:0 auto;height:64px;display:flex;align-items:center;justify-content:space-between;gap:20px}
+.mjm-shophead__logo{display:flex;align-items:center;gap:8px;border-radius:2px;text-decoration:none;outline:0}
+.mjm-shophead__logo:focus-visible{box-shadow:0 0 0 2px #74d39f}
+.mjm-shophead__tag{border-radius:999px;background:var(--mjm-p500);padding:2px 8px;font-size:12px;line-height:16px;font-weight:500;color:var(--mjm-p950)}
+.mjm-shophead__nav{display:flex;align-items:center;gap:4px}
+.mjm-shophead__link{margin-right:4px;border-radius:8px;padding:8px 12px;font-size:14px;line-height:20px;font-weight:500;color:rgba(240,244,242,.8);text-decoration:none;transition:background-color .3s,color .3s}
+.mjm-shophead__link:hover{background:rgba(255,255,255,.1);color:#fff}
+.mjm-shophead__link:focus-visible{outline:0;box-shadow:0 0 0 2px #74d39f}
+@media (max-width:639px){.mjm-shophead__link{display:none}}

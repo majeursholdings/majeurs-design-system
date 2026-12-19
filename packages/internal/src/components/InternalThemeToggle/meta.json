@@ -1,0 +1,24 @@
+{
+  "name": "InternalThemeToggle",
+  "group": "Internal tool",
+  "description": "Light / Dark / System segmented control with a sliding thumb and an icon that swaps with the choice.",
+  "registryDependencies": [
+    "InternalSegmentedControl"
+  ],
+  "files": [
+    "InternalThemeToggle.tsx",
+    "InternalThemeToggle.css"
+  ],
+  "usage": "<InternalThemeToggle onChange={(t) => setTheme(t)} />",
+  "dependencies": [
+    "framer-motion"
+  ],
+  "styles": [
+    "base.css"
+  ],
+  "lib": [
+    "cx.ts",
+    "icons.tsx",
+    "motion.ts"
+  ]
+}

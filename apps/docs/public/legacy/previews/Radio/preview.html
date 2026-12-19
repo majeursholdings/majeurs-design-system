@@ -1,0 +1,11 @@
+<!-- @dsCard group="Controls" height=220 -->
+<!doctype html><meta charset="utf-8">
+<style>body{margin:0;padding:16px;background:#f3f3f1;font-family:"Helvetica Neue",Helvetica,Arial,sans-serif}.g{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}.c{padding:16px;border:1px solid rgba(0,0,0,.1);position:relative;min-height:150px}.l{font:700 11px/1 Arial,sans-serif;letter-spacing:.08em;text-transform:uppercase;opacity:.6;margin:0 0 12px}.s{display:flex;flex-direction:column;gap:12px}</style>
+<div id="root"></div>
+<script>
+var M=window.Majeurs,h=React.createElement;
+var T=[["majeurs","Majeurs"],["mande","Mande"],["internal","Internal"]];
+function Col(p){return h("div",{className:"c mj-surface","data-theme":p.t[0]},h("p",{className:"l"},p.t[1]),h("div",{className:"s"},p.children));}
+function Demo(){return h(M.Radio,{options:[{value:"d",label:"Home delivery"},{value:"p",label:"Showroom pickup"},{value:"w",label:"Warehouse"}],defaultValue:"d",name:"r"+Math.random()});}
+ReactDOM.createRoot(document.getElementById("root")).render(h("div",{className:"g"},T.map(function(t){return h(Col,{key:t[0],t:t},h(Demo,{theme:t[0]}))})));
+</script>

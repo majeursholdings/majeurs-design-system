@@ -1,0 +1,14 @@
+{
+  "name": "CtaLink",
+  "group": "Site",
+  "description": "Link styled as a Majeurs button, or a bronze text link with arrow.",
+  "registryDependencies": [],
+  "files": [
+    "CtaLink.css",
+    "CtaLink.tsx"
+  ],
+  "styles": [
+    "base.css"
+  ],
+  "usage": "<CtaLink variant=\"primary\" arrow href=\"/shop\" label=\"Shop now\" />\n<CtaLink variant=\"text\" href=\"/blog\" label=\"Read more\" />"
+}

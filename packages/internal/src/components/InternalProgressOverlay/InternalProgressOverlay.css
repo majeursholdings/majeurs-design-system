@@ -1,0 +1,4 @@
+.mji-progress__top{display:flex;align-items:baseline;justify-content:space-between;gap:12px}
+.mji-progress__track{height:8px;overflow:hidden;border-radius:9999px;background:var(--muted)}
+.mji-progress__bar{height:100%;border-radius:9999px;background:var(--primary)}
+.mji-progress__meta{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px;margin:0;font-size:13px;line-height:1.45;color:var(--muted-foreground)}

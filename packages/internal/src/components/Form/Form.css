@@ -1,0 +1,5 @@
+.mji-form{display:flex;flex-direction:column;gap:16px}
+.mji-form__desc{margin:-8px 0 0;color:var(--muted-foreground)}
+.mji-form__pair{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+@media (max-width:767px){.mji-form__pair{grid-template-columns:1fr}}
+.mji-form__submit{width:100%}

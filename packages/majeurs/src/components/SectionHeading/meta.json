@@ -1,0 +1,11 @@
+{
+  "name": "SectionHeading",
+  "group": "Core",
+  "description": "Nordique Pro section heading that scales across breakpoints.",
+  "registryDependencies": [],
+  "files": [
+    "SectionHeading.css",
+    "SectionHeading.tsx"
+  ],
+  "usage": "<SectionHeading as=\"h2\">New arrivals</SectionHeading>"
+}

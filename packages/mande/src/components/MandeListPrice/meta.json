@@ -1,0 +1,1 @@
+{"name":"MandeListPrice","group":"Platform","description":"The struck-through usual price shown beside the current price while an offer applies.","registryDependencies":[],"styles":["base.css"],"lib":["cx.ts","format.ts"],"files":["MandeListPrice.tsx","MandeListPrice.css"],"usage":"<MandeListPrice listPrice={25000} discountPercent={20} />"}

@@ -1,0 +1,1 @@
+{"name":"Skeleton","group":"Controls","description":"Loading placeholder block.","registryDependencies":[],"styles":["base.css"],"lib":["cx.ts"],"files":["Skeleton.tsx","Skeleton.css"],"usage":"<Skeleton width={120} height={16} />\n<Skeleton circle width={36} height={36} />"}

@@ -1,0 +1,11 @@
+{
+  "name": "ProductCard",
+  "group": "Core",
+  "description": "Product tile with hover image swap, wishlist button and Add to Cart bar.",
+  "registryDependencies": [],
+  "files": [
+    "ProductCard.css",
+    "ProductCard.tsx"
+  ],
+  "usage": "<ProductCard\n  name=\"Adaeze Lounge Chair\"\n  category=\"Armchair\"\n  price=\"₦611,178.93\"\n  images={[{ src: \"/a.jpg\" }, { src: \"/b.jpg\" }]}\n  purchasable\n/>"
+}

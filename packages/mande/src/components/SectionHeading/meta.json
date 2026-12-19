@@ -1,0 +1,1 @@
+{"name":"SectionHeading","group":"Core","description":"A section title set in Inter 600 that scales down on small screens.","registryDependencies":[],"styles":["base.css"],"lib":["cx.ts"],"files":["SectionHeading.tsx","SectionHeading.css"],"usage":"<SectionHeading as=\"h2\">Open jobs</SectionHeading>"}

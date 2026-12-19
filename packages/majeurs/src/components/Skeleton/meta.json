@@ -1,0 +1,11 @@
+{
+  "name": "Skeleton",
+  "group": "Controls",
+  "description": "Loading placeholder, sand at 50% and square.",
+  "registryDependencies": [],
+  "files": [
+    "Skeleton.css",
+    "Skeleton.tsx"
+  ],
+  "usage": "<Skeleton width={160} height={20} />"
+}

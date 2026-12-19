@@ -1,0 +1,20 @@
+.mjm-ov{display:flex;flex-direction:column;border-radius:18px;border:1px solid var(--mjm-mist-200);background:var(--mjm-mist-50)}
+.mjm-ov__top{display:flex;flex-direction:column;border-radius:18px;border-bottom:1px solid var(--mjm-mist-200);background:#fff;box-shadow:0 1px 2px rgba(16,24,40,.04)}
+.mjm-ov__main{display:flex;align-items:center;gap:16px;padding:20px}
+.mjm-ov__tile{display:flex;align-items:center;justify-content:center;width:48px;height:48px;flex-shrink:0;border-radius:14px;border:1px solid var(--mjm-mist-200);background:#fff;color:var(--mjm-mist-500);box-shadow:0 1px 3px rgba(16,24,40,.08)}
+.mjm-ov__txt{display:flex;flex-direction:column;gap:2px;flex:1;min-width:0}
+.mjm-ov__lab{display:flex;align-items:center;justify-content:space-between;gap:8px}
+.mjm-ov__lab h3{margin:0;font-size:14px;font-weight:400;color:var(--mjm-mist-600);overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.mjm-ov__val{margin:0;font-size:24px;line-height:32px;font-weight:600;font-variant-numeric:tabular-nums;color:var(--mjm-mist-950);overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.mjm-ov__detail{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:12px 20px;border-top:1px solid var(--mjm-mist-100);font-size:14px}
+.mjm-ov__dl{display:flex;align-items:center;gap:8px;min-width:0;color:var(--mjm-mist-600)}
+.mjm-ov__dl>span:last-child{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.mjm-ov__dot{width:8px;height:8px;flex-shrink:0;border-radius:999px}
+.mjm-ov__dot--green{background:#10b981}.mjm-ov__dot--blue{background:#38bdf8}.mjm-ov__dot--amber{background:#fbbf24}.mjm-ov__dot--red{background:var(--mjm-e500)}.mjm-ov__dot--gray{background:var(--mjm-mist-400)}
+.mjm-ov__dv{flex-shrink:0;font-weight:600;font-variant-numeric:tabular-nums}
+.mjm-ov__dv--green{color:#059669}.mjm-ov__dv--blue{color:#0284c7}.mjm-ov__dv--amber{color:#d97706}.mjm-ov__dv--red{color:var(--mjm-e600)}.mjm-ov__dv--gray{color:var(--mjm-mist-600)}
+.mjm-ov__link{display:flex;align-items:center;justify-content:space-between;padding:12px 20px;border-radius:0 0 18px 18px;color:var(--mjm-mist-600);text-decoration:none;outline:0;transition:color .2s}
+.mjm-ov__link:hover{color:var(--mjm-mist-950)}
+.mjm-ov__link:focus-visible{box-shadow:0 0 0 2px var(--mjm-s300)}
+.mjm-ov__arrow{transition:transform .2s}
+.mjm-ov__link:hover .mjm-ov__arrow{transform:translateX(2px)}

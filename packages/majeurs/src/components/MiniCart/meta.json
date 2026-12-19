@@ -1,0 +1,19 @@
+{
+  "name": "MiniCart",
+  "group": "Site",
+  "description": "Right-hand cart drawer that springs in, with quantity stepper, subtotal and empty state.",
+  "registryDependencies": [
+    "CtaLink"
+  ],
+  "files": [
+    "MiniCart.css",
+    "MiniCart.tsx"
+  ],
+  "styles": [
+    "base.css"
+  ],
+  "usage": "<MiniCart open={open} defaultItems={[{ key: \"a\", name: \"Lounge Chair\", quantity: 1, price: 611178.93 }]} onClose={() => setOpen(false)} />",
+  "dependencies": [
+    "framer-motion"
+  ]
+}

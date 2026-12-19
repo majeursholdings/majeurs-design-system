@@ -1,0 +1,16 @@
+{
+  "name": "Textarea",
+  "group": "Controls",
+  "description": "Multi-line text input with invalid state.",
+  "registryDependencies": [],
+  "files": [
+    "Textarea.tsx"
+  ],
+  "styles": [
+    "base.css"
+  ],
+  "lib": [
+    "cx.ts"
+  ],
+  "usage": "<Textarea rows={4} placeholder=\"Notes\" />"
+}

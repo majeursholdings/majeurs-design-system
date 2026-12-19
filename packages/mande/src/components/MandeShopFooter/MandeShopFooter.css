@@ -1,0 +1,8 @@
+.mjm-shopfoot{border-top:1px solid rgba(255,255,255,.1);background:var(--mjm-p950);padding:40px 32px;color:rgba(240,244,242,.8)}
+.mjm-shopfoot__in{max-width:1280px;margin:0 auto;display:flex;align-items:center;justify-content:space-between;gap:24px;font-size:14px}
+.mjm-shopfoot p{margin:0}
+.mjm-shopfoot nav{display:flex;flex-wrap:wrap;gap:8px 24px}
+.mjm-shopfoot a{color:inherit;text-decoration:none;transition:color .3s;border-radius:2px}
+.mjm-shopfoot a:hover{color:#fff}
+.mjm-shopfoot a:focus-visible{outline:2px solid #74d39f;outline-offset:2px}
+@media (max-width:639px){.mjm-shopfoot__in{flex-direction:column;align-items:flex-start}}

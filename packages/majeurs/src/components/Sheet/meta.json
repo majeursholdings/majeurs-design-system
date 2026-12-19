@@ -1,0 +1,19 @@
+{
+  "name": "Sheet",
+  "group": "Controls",
+  "description": "Side sheet (left, right, top or bottom) with spring slide-in, for filters, details and carts.",
+  "registryDependencies": [
+    "Dialog"
+  ],
+  "files": [
+    "Sheet.css",
+    "Sheet.tsx"
+  ],
+  "styles": [
+    "base.css"
+  ],
+  "usage": "<Sheet open={open} onClose={() => setOpen(false)} title=\"Filters\">...</Sheet>",
+  "dependencies": [
+    "framer-motion"
+  ]
+}

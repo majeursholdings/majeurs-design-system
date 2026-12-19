@@ -1,0 +1,13 @@
+{
+  "name": "Checkbox",
+  "group": "Controls",
+  "description": "Native checkbox with inline label and black accent.",
+  "registryDependencies": [],
+  "files": [
+    "Checkbox.tsx"
+  ],
+  "styles": [
+    "base.css"
+  ],
+  "usage": "<Checkbox label=\"Subscribe to updates\" defaultChecked />"
+}

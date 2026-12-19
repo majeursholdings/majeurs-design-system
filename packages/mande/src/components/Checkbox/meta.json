@@ -1,0 +1,1 @@
+{"name":"Checkbox","group":"Controls","description":"Checkbox with inline label.","registryDependencies":[],"styles":["base.css"],"lib":["cx.ts"],"files":["Checkbox.tsx","Checkbox.css"],"usage":"<Checkbox label=\"Remember me\" defaultChecked />"}

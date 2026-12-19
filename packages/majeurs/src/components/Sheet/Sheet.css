@@ -1,0 +1,12 @@
+.mjs-sheet{width:min(360px,90%);background:var(--surface);color:var(--foreground);box-shadow:0 10px 30px rgb(0 0 0/.2);display:flex;flex-direction:column;font-family:var(--font-sans)}
+.mjs-sheet:focus{outline:0}
+.mjs-overlay--left{justify-content:flex-start}
+.mjs-overlay--top,.mjs-overlay--bottom{flex-direction:column;align-items:stretch}
+.mjs-overlay--top{justify-content:flex-start}.mjs-overlay--bottom{justify-content:flex-end}
+.mjs-sheet--top,.mjs-sheet--bottom{width:100%;max-height:min(70%,480px)}
+.mjs-sheet__head{display:flex;justify-content:space-between;align-items:center;padding:16px 20px;border-bottom:1px solid var(--border)}
+.mjs-sheet__head h3{margin:0;font-size:16px;font-weight:700}
+.mjs-sheet__head button{display:flex;padding:4px;border:0;background:none;color:var(--muted-foreground);cursor:pointer}
+.mjs-sheet__head button:hover{color:var(--foreground)}
+.mjs-sheet__head button:focus-visible{outline:2px solid var(--ring);outline-offset:2px}
+.mjs-sheet__body{flex:1;overflow:auto;padding:20px;font-size:14px}

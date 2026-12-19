@@ -1,0 +1,11 @@
+{
+  "name": "Logo",
+  "group": "Core",
+  "description": "Majeurs wordmark as inline SVG, dark or light.",
+  "registryDependencies": [],
+  "files": [
+    "Logo.css",
+    "Logo.tsx"
+  ],
+  "usage": "<Logo width={151} />\n<Logo variant=\"light\" />"
+}

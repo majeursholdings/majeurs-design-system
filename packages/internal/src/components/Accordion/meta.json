@@ -1,0 +1,22 @@
+{
+  "name": "Accordion",
+  "group": "Controls",
+  "description": "Single-open accordion with accessible headings and regions.",
+  "registryDependencies": [],
+  "files": [
+    "Accordion.tsx",
+    "Accordion.css"
+  ],
+  "styles": [
+    "base.css"
+  ],
+  "lib": [
+    "cx.ts",
+    "icons.tsx",
+    "motion.ts"
+  ],
+  "usage": "<Accordion items={[{ title: \"Delivery\", content: \"3 to 5 days\" }]} />",
+  "dependencies": [
+    "framer-motion"
+  ]
+}

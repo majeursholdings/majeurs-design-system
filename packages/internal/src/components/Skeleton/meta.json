@@ -1,0 +1,14 @@
+{
+  "name": "Skeleton",
+  "group": "Controls",
+  "description": "Pulsing loading placeholder block.",
+  "registryDependencies": [],
+  "files": [
+    "Skeleton.tsx",
+    "Skeleton.css"
+  ],
+  "lib": [
+    "cx.ts"
+  ],
+  "usage": "<Skeleton width={160} height={16} />"
+}

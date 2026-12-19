@@ -1,0 +1,12 @@
+<!-- @dsCard group="Mande platform" height=340 -->
+<!doctype html><meta charset="utf-8">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>body{margin:0;font-family:Inter,sans-serif}.g{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.k{display:inline-flex;border-radius:999px;background:#fef3c7;color:#92400e;padding:1px 8px;font-size:11px;font-weight:600}</style>
+<div id="root"></div>
+<script>
+var M=window.Majeurs,h=React.createElement;
+ReactDOM.createRoot(document.getElementById("root")).render(h("div",{className:"mj-surface","data-theme":"mande",style:{padding:20,background:"#f0f4f2"}},h("div",{className:"g"},
+ h(M.MandeOverviewCard,{icon:"wallet",label:"Wallet balance",value:"₦611,178.93",detail:{label:"Pending payout",value:"₦120,000",tone:"amber"},href:"#"}),
+ h(M.MandeOverviewCard,{icon:"brief",label:"Completed jobs",value:"38",badge:h("span",{className:"k"},"Gold"),detail:{label:"This month",value:"+4",tone:"green"},href:"#",linkLabel:"See all jobs"}),
+ h(M.MandeOverviewCard,{icon:"users",label:"Active bids",loading:true,detail:{label:"Declined",value:"2",tone:"red"},href:"#"}))));
+</script>

@@ -1,0 +1,18 @@
+{
+  "name": "SiteHeader",
+  "group": "Site",
+  "description": "Top bar plus sticky header with logo, nav and account, search, cart, currency and menu icons.",
+  "registryDependencies": [
+    "CurrencySwitcher",
+    "Logo",
+    "MobileMenu"
+  ],
+  "files": [
+    "SiteHeader.css",
+    "SiteHeader.tsx"
+  ],
+  "usage": "<SiteHeader cartCount={2} currency=\"NGN\" onCart={() => setCartOpen(true)} />",
+  "dependencies": [
+    "framer-motion"
+  ]
+}

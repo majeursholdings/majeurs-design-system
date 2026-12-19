@@ -1,0 +1,11 @@
+.mjs-hero{position:relative;isolation:isolate;display:flex;justify-content:center;overflow:hidden;background:var(--ink);padding-inline:10px;text-align:center;font-family:var(--font-sans)}
+.mjs-hero--center{align-items:center}.mjs-hero--top{align-items:flex-start}.mjs-hero--bottom{align-items:flex-end}
+.mjs-hero--banner{min-height:180px}.mjs-hero--tall{min-height:420px}
+@media (min-width:768px){.mjs-hero--banner{min-height:248px}.mjs-hero--tall{min-height:560px}}
+.mjs-hero__img{position:absolute;inset:0;z-index:-2}.mjs-hero__overlay{position:absolute;inset:0;z-index:-1;background:rgb(0 0 0/.5)}
+.mjs-hero__body{max-width:650px;padding-block:40px}.mjs-hero__body>*+*{margin-top:12px}
+@media (min-width:1025px){.mjs-hero__body--tall{padding-block:100px}}
+.mjs-hero__title{margin:0;font:400 28px/1.2 var(--font-display);color:var(--sand)}
+@media (min-width:768px){.mjs-hero__title{font-size:32px}}@media (min-width:1025px){.mjs-hero__title{font-size:48px}}
+.mjs-hero__title--tall{font-size:36px;line-height:1.1}@media (min-width:768px){.mjs-hero__title--tall{font-size:48px}}@media (min-width:1025px){.mjs-hero__title--tall{font-size:64px}}
+.mjs-hero__desc{margin:0;font-size:16px;font-weight:700;color:var(--sand)}

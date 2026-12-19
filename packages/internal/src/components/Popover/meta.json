@@ -1,0 +1,21 @@
+{
+  "name": "Popover",
+  "group": "Controls",
+  "description": "Click-to-open floating panel anchored under its trigger; closes on outside click and Escape.",
+  "registryDependencies": [],
+  "files": [
+    "Popover.tsx",
+    "Popover.css"
+  ],
+  "styles": [
+    "base.css"
+  ],
+  "lib": [
+    "cx.ts",
+    "motion.ts"
+  ],
+  "usage": "<Popover trigger={<Button>Options</Button>}>Content</Popover>",
+  "dependencies": [
+    "framer-motion"
+  ]
+}

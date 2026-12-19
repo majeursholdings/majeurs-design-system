@@ -1,0 +1,1 @@
+{"name":"Input","group":"Controls","description":"Text field with optional leading icon and invalid state.","registryDependencies":[],"styles":["base.css"],"lib":["cx.ts"],"files":["Input.tsx","Input.css"],"usage":"<Input placeholder=\"Email\" type=\"email\" />\n<Input invalid aria-describedby=\"err\" />"}

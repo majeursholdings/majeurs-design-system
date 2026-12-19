@@ -1,0 +1,10 @@
+.mjm-form{display:flex;flex-direction:column;gap:16px;font-family:var(--mjm-font)}
+.mjm-form__title{margin:0;font-size:18px;line-height:24px;font-weight:600;color:var(--foreground)}
+.mjm-form__desc{margin:-8px 0 0;font-size:14px;line-height:20px;color:var(--muted-foreground)}
+.mjm-form__pair{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+@media (max-width:767px){.mjm-form__pair{grid-template-columns:1fr}}
+.mjm-field{display:flex;flex-direction:column;gap:6px;flex:1;min-width:0}
+.mjm-field__label{font-size:14px;font-weight:500;color:var(--foreground)}
+.mjm-field__req{margin-left:4px;color:var(--destructive)}
+.mjm-field__hint{font-size:12px;color:var(--muted-foreground)}
+.mjm-field__err{display:flex;gap:4px;align-items:center;font-size:12px;font-weight:500;color:var(--destructive)}

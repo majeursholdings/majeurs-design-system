@@ -1,0 +1,17 @@
+{
+  "name": "Radio",
+  "group": "Controls",
+  "description": "Radio group from an options list; controlled or uncontrolled.",
+  "registryDependencies": [],
+  "files": [
+    "Radio.tsx",
+    "Radio.css"
+  ],
+  "styles": [
+    "base.css"
+  ],
+  "lib": [
+    "cx.ts"
+  ],
+  "usage": "<Radio aria-label=\"Payment\" options={[{ value: \"bank\", label: \"Bank transfer\" }, { value: \"cash\", label: \"Cash\" }]} defaultValue=\"bank\" />"
+}

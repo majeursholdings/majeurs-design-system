@@ -1,0 +1,14 @@
+{
+  "name": "Textarea",
+  "group": "Controls",
+  "description": "Multi-line text field matching Input.",
+  "registryDependencies": [],
+  "files": [
+    "Textarea.css",
+    "Textarea.tsx"
+  ],
+  "styles": [
+    "base.css"
+  ],
+  "usage": "<Textarea rows={4} placeholder=\"Message\" />"
+}

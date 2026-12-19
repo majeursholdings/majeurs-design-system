@@ -1,0 +1,1 @@
+{"name":"Logo","group":"Core","description":"The Mande logo as inline SVG (black or white) or as the letter-spaced MANDE text wordmark.","registryDependencies":[],"styles":["base.css"],"lib":["cx.ts"],"files":["Logo.tsx","Logo.css"],"usage":"<Logo />\n<Logo variant=\"white\" width={160} />\n<Logo format=\"text\" size={18} variant=\"white\" />"}

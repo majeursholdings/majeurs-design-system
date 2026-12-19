@@ -1,0 +1,23 @@
+{
+  "name": "Form",
+  "group": "Core",
+  "description": "Field-driven form with required and email validation, paired rows and inline errors.",
+  "registryDependencies": [
+    "Button",
+    "Checkbox",
+    "Input",
+    "Select",
+    "Textarea"
+  ],
+  "files": [
+    "Form.tsx",
+    "Form.css"
+  ],
+  "styles": [
+    "base.css"
+  ],
+  "lib": [
+    "cx.ts"
+  ],
+  "usage": "<Form\n  title=\"New client\"\n  fields={[{ name: \"name\", label: \"Name\", required: true }, { name: \"email\", label: \"Email\", type: \"email\" }]}\n  onSubmit={(v) => save(v)}\n/>"
+}

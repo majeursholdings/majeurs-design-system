@@ -1,0 +1,18 @@
+{
+  "name": "CartSummary",
+  "group": "Site",
+  "description": "Cart page sidebar: totals, coupon, checkout, WhatsApp and order assurances.",
+  "registryDependencies": [
+    "CtaLink"
+  ],
+  "files": [
+    "CartSummary.css",
+    "CartSummary.tsx",
+    "CouponForm.css",
+    "CouponForm.tsx"
+  ],
+  "styles": [
+    "base.css"
+  ],
+  "usage": "<CartSummary cart={{ count: 3, subtotal: \"₦3,371,178.93\", total: \"₦3,371,178.93\" }} />"
+}

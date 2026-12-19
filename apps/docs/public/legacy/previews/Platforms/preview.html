@@ -1,0 +1,35 @@
+<!-- @dsCard group="Platforms" height=760 page -->
+<!doctype html><meta charset="utf-8">
+<style>body{margin:0;padding:24px;background:#f3f3f1;font-family:"Helvetica Neue",Helvetica,Arial,sans-serif}
+.grid{display:grid;gap:16px}.cell{padding:20px;border:1px solid rgba(0,0,0,.1)}.lab{font:700 11px/1 "Helvetica Neue",Helvetica,Arial,sans-serif;letter-spacing:.08em;text-transform:uppercase;opacity:.6;margin:0 0 14px}
+.row{display:flex;gap:10px;flex-wrap:wrap;align-items:center}.sw{width:36px;height:36px;border:1px solid rgba(0,0,0,.12)}.cap{font-size:11px;opacity:.7;margin-top:4px}
+.tabs{display:flex;gap:6px;margin-bottom:16px;flex-wrap:wrap}.tabs button{font:600 12px "Helvetica Neue",Arial,sans-serif;padding:6px 12px;border:1px solid #bbb;background:#fff;cursor:pointer}.tabs button.on{background:#111;color:#fff;border-color:#111}</style>
+<div id="root"></div>
+<script>
+var M=window.Majeurs,h=React.createElement;
+var THEMES=[["majeurs","Majeurs site"],["mande","Mande platform"],["internal","Internal tool"],["internal-dark","Internal dark"]];
+
+var B="/_blob/";
+var P=[
+ {t:"majeurs",name:"Customer platform: Majeurs site",who:"majeurs.com, public storefront and trade programme",font:"Helvetica Neue + Nordique Pro",shape:"Square buttons, uppercase, 1px tracking, black fill that turns gold",
+  fav:[["a63b5fc04922a290904d03ef52f2877c",48],["f9c95d077d422aa003a6d9712328c474",96],["83ff8ef63e31774aa8f6ab0fd2e2318a",90]],favNote:"Black M on white. 16/32/48 ico, 200 icon, 180 apple.",
+  chips:[["primary","Black"],["accent","Gold"],["secondary","Sand"],["foreground","Ink"]]},
+ {t:"mande",name:"Customer platform: Mande",who:"Mande marketplace, shop and dashboards",font:"Inter",shape:"Rounded 8px, sentence case, 500 weight, 32px tall, green fill",
+  fav:[["79037ff613d10bcf5222b42bbb022171",32],["4302695d2edf41ff39a64a18cc141f0b",84]],favNote:"Green and red marks (#0ea255, #c83b38). SVG source.",
+  chips:[["primary","Green"],["secondary","Red"],["accent","Green 50"],["foreground","Neutral 900"]]},
+ {t:"internal",name:"Internal tool: Sales and Production",who:"Quote generator and production orders (staff only, noindex)",font:"Helvetica Now Text + Display",shape:"Rounded 6px, bold, 40px tall, warm brown fill, light and dark",
+  fav:[["84b16d0bc639351b2ddff6a2ec7c89dc",64],["456c0273fc779b65153126db0fd94854",64]],favNote:"Charcoal shield with grey M (#201e1e, #848688).",
+  chips:[["primary","Brown"],["accent","Tint"],["muted","Subtle"],["foreground","Ink"]]}];
+function Plat(p){var dark=p.t==="internal"?[true,false]:[false];
+ return h("div",{className:"cell mj-surface","data-theme":p.t,style:{background:"var(--background)"}},
+  h("p",{className:"lab"},p.name),h("p",{style:{margin:"0 0 14px",fontSize:13}},p.who),
+  h("div",{className:"row",style:{marginBottom:14}},p.fav.map(function(f,i){return h("div",{key:i},h("img",{src:B+f[0],width:f[1],height:f[1],style:{display:"block",background:"#fff",border:"1px solid rgba(0,0,0,.1)",imageRendering:f[1]<40?"pixelated":"auto"},alt:"favicon"}))})),
+  h("p",{className:"cap",style:{margin:"0 0 14px"}},p.favNote),
+  h("div",{className:"row",style:{marginBottom:14}},p.chips.map(function(c){return h("div",{key:c[1]},h("div",{className:"sw",style:{background:"var(--"+c[0]+")"}}),h("div",{className:"cap"},c[1]))})),
+  h("div",{className:"row",style:{marginBottom:14}},h(M.Button,null,"Primary"),h(M.Button,{variant:"outline"},"Outline"),h(M.Button,{variant:"ghost"},"Ghost")),
+  h("input",{className:"mj-input",placeholder:"Input",style:{marginBottom:14}}),
+  h("div",{className:"row",style:{marginBottom:14}},h(M.StatusBadge,{label:"Delivered",tone:"green"}),h(M.StatusBadge,{label:"In progress",tone:"amber",variant:"pill"})),
+  h("p",{className:"cap"},"Type: "+p.font),h("p",{className:"cap"},p.shape));}
+ReactDOM.createRoot(document.getElementById("root")).render(h("div",{className:"grid",style:{gridTemplateColumns:"repeat(3,1fr)"}},P.map(function(p){return h(Plat,{key:p.t,p:p})})));
+
+</script>

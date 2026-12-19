@@ -1,0 +1,4 @@
+.mjs-pop{position:relative;display:inline-block;font-family:var(--font-sans)}
+.mjs-pop__trigger{padding:0;border:0;background:none;font:inherit;color:inherit;cursor:pointer}
+.mjs-pop__trigger:focus-visible{outline:2px solid var(--ring);outline-offset:2px}
+.mjs-pop__box{position:absolute;z-index:10;top:calc(100% + 6px);left:0;min-width:220px;box-sizing:border-box;padding:12px;background:var(--surface);border:1px solid var(--border);box-shadow:0 8px 24px rgb(0 0 0/.15);font-size:14px;color:var(--foreground)}

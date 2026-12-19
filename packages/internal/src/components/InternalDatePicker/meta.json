@@ -1,0 +1,18 @@
+{
+  "name": "InternalDatePicker",
+  "group": "Internal tool",
+  "description": "Popover date field with day, month and year views, min/max, clear and a day-month mode.",
+  "registryDependencies": [],
+  "files": [
+    "InternalDatePicker.tsx",
+    "InternalDatePicker.css"
+  ],
+  "styles": [
+    "base.css"
+  ],
+  "lib": [
+    "cx.ts",
+    "icons.tsx"
+  ],
+  "usage": "<InternalDatePicker label=\"Due date\" min=\"2026-01-01\" clearable onChange={(v) => setDue(v)} />"
+}

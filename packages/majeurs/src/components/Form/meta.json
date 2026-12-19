@@ -1,0 +1,16 @@
+{
+  "name": "Form",
+  "group": "Core",
+  "description": "Config-driven form with required and email validation.",
+  "registryDependencies": [
+    "Button"
+  ],
+  "files": [
+    "Form.css",
+    "Form.tsx"
+  ],
+  "styles": [
+    "base.css"
+  ],
+  "usage": "<Form\n  title=\"Contact us\"\n  fields={[{ name: \"email\", type: \"email\", label: \"Email\", required: true }]}\n  onSubmit={(v) => console.log(v)}\n/>"
+}

@@ -1,0 +1,23 @@
+{
+  "name": "Sheet",
+  "group": "Controls",
+  "description": "Side panel (left or right) with title and close button.",
+  "registryDependencies": [],
+  "files": [
+    "Sheet.tsx",
+    "Sheet.css"
+  ],
+  "styles": [
+    "base.css"
+  ],
+  "lib": [
+    "cx.ts",
+    "icons.tsx",
+    "useModal.ts",
+    "motion.ts"
+  ],
+  "usage": "<Sheet open={open} onClose={() => setOpen(false)} title=\"Filters\">...</Sheet>",
+  "dependencies": [
+    "framer-motion"
+  ]
+}

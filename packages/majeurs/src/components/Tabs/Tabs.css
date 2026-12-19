@@ -1,0 +1,14 @@
+.mjs-tabs{font-family:var(--font-sans)}
+.mjs-tabs__list{display:flex;gap:4px;border-bottom:1px solid var(--border)}
+.mjs-tabs__tab{position:relative;padding:12px 16px;border:0;background:none;font:500 14px var(--font-sans);color:var(--muted-foreground);cursor:pointer;transition:background-color .2s,color .2s}
+.mjs-tabs__tab:hover{background:var(--muted);color:var(--gold)}
+.mjs-tabs__tab:focus-visible,.mjs-tabs__panel:focus-visible{outline:2px solid var(--ring);outline-offset:-2px}
+.mjs-tabs__tab.is-active{font-weight:700;color:var(--foreground)}
+.mjs-tabs__ind{position:absolute;left:0;right:0;bottom:-1px;height:2px;background:var(--black)}
+.mjs-tabs__label{position:relative;z-index:1}
+.mjs-tabs--pill .mjs-tabs__list{display:inline-flex;border:0;padding:4px;background:var(--muted);border-radius:var(--radius-none)}
+.mjs-tabs--pill .mjs-tabs__tab{padding:8px 20px}
+.mjs-tabs--pill .mjs-tabs__tab.is-active{color:var(--black)}
+.mjs-tabs--pill .mjs-tabs__ind{inset:0;height:auto;background:var(--surface);box-shadow:0 1px 2px rgb(0 0 0/.13)}
+.mjs-tabs__panel{padding:16px 0;font-size:14px;color:var(--foreground)}
+@media (prefers-reduced-motion:reduce){.mjs-tabs__tab{transition:none}}

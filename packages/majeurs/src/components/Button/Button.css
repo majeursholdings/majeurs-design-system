@@ -1,0 +1,22 @@
+.mjs-btn{display:inline-flex;align-items:center;justify-content:center;gap:.5rem;box-sizing:border-box;padding:var(--button-pad-y,10px) var(--button-pad-x,26px);border:1px solid transparent;border-radius:var(--radius-none);font:700 14px/1.4 var(--font-sans);letter-spacing:1px;text-transform:uppercase;text-decoration:none;cursor:pointer;transition:background-color .3s cubic-bezier(.22,1,.36,1),color .3s cubic-bezier(.22,1,.36,1),border-color .35s cubic-bezier(.22,1,.36,1)}
+.mjs-btn:disabled{opacity:.5;pointer-events:none}
+.mjs-btn--sm{padding:8px 16px;font-size:12px}
+.mjs-btn--block{display:flex;width:100%}
+.mjs-btn--primary{background:var(--black);border-color:var(--black);color:var(--white)}
+.mjs-btn--primary:hover{background:var(--gold);border-color:var(--gold)}
+.mjs-btn--outline{border-color:var(--ink);color:var(--ink);background:transparent}
+.mjs-btn--outline:hover{background:var(--ink);color:var(--sand)}
+.mjs-btn--secondary{background:transparent;border-color:var(--border);color:var(--foreground)}
+.mjs-btn--secondary:hover{background:var(--muted)}
+.mjs-btn--ghost{background:transparent;border-color:transparent;color:var(--foreground)}
+.mjs-btn--ghost:hover{background:var(--muted)}
+.mjs-btn--on-dark{border-color:var(--sand);color:var(--sand);background:transparent}
+.mjs-btn--on-dark:hover{background:var(--sand);color:var(--ink);border-color:var(--ink)}
+.mjs-btn--brown{background:var(--brown);border-color:var(--brown);color:var(--white)}
+.mjs-btn--brown:hover{background:var(--bronze);border-color:var(--bronze)}
+.mjs-btn--whatsapp{background:var(--whatsapp);border-color:var(--whatsapp);color:var(--white)}
+.mjs-btn--whatsapp:hover{background:color-mix(in srgb,var(--whatsapp) 90%,#000);border-color:color-mix(in srgb,var(--whatsapp) 90%,#000)}
+.mjs-btn__arrow{display:inline-block;font-size:20px;line-height:1;transition:transform .3s cubic-bezier(.22,1,.36,1)}
+.mjs-btn:hover .mjs-btn__arrow{transform:translateX(4px)}
+.mjs-btn:focus-visible{outline:2px solid var(--ring);outline-offset:2px}
+@media (prefers-reduced-motion:reduce){.mjs-btn,.mjs-btn__arrow{transition:none}}

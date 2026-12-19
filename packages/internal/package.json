@@ -1,0 +1,21 @@
+{
+  "name": "@majeurs/internal",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "peerDependencies": {
+    "react": ">=18",
+    "framer-motion": ">=11"
+  },
+  "exports": {
+    ".": "./src/index.ts",
+    "./styles.css": "./src/styles/all.css"
+  },
+  "license": "MIT",
+  "author": "Majeurs Holdings",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/majeursholdings/majeurs-design-system.git",
+    "directory": "packages/internal"
+  }
+}

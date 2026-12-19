@@ -1,0 +1,11 @@
+{
+  "name": "StatusBadge",
+  "group": "Core",
+  "description": "Status label with a dot or a sand pill.",
+  "registryDependencies": [],
+  "files": [
+    "StatusBadge.css",
+    "StatusBadge.tsx"
+  ],
+  "usage": "<StatusBadge label=\"In production\" tone=\"green\" />\n<StatusBadge label=\"Draft\" variant=\"pill\" />"
+}

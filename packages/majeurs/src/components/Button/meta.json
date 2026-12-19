@@ -1,0 +1,11 @@
+{
+  "name": "Button",
+  "group": "Core",
+  "description": "Square uppercase Majeurs button in seven variants, renders a link when href is set.",
+  "registryDependencies": [],
+  "files": [
+    "Button.css",
+    "Button.tsx"
+  ],
+  "usage": "<Button variant=\"primary\" arrow>Shop now</Button>\n<Button variant=\"outline\" size=\"sm\">Learn more</Button>\n<Button variant=\"whatsapp\" href=\"https://wa.me/...\">Buy on WhatsApp</Button>"
+}

@@ -1,0 +1,1 @@
+{"name":"Radio","group":"Controls","description":"Radio group for exclusive choices, controlled or uncontrolled.","registryDependencies":[],"styles":["base.css"],"lib":["cx.ts"],"files":["Radio.tsx","Radio.css"],"usage":"<Radio aria-label=\"Delivery\" defaultValue=\"ship\" options={[{ value: \"ship\", label: \"Ship\" }, { value: \"pickup\", label: \"Pick up\" }]} />"}

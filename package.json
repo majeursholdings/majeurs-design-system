@@ -1,0 +1,51 @@
+{
+  "name": "majeurs-design-system",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Majeurs Design System v1.0: three systems (Majeurs, Mande, Internal tool) installable one component at a time.",
+  "license": "MIT",
+  "packageManager": "npm@12.2.3",
+  "workspaces": [
+    "packages/*",
+    "apps/*"
+  ],
+  "scripts": {
+    "tokens": "npm run build -w @majeurs/tokens",
+    "registry": "node scripts/build-registry.mjs",
+    "typecheck": "tsc -p packages/majeurs && tsc -p packages/mande && tsc -p packages/internal",
+    "dev": "npm run registry && npm run dev -w docs",
+    "build": "npm run tokens && npm run registry && npm run build -w docs && node scripts/check-no-fonts.mjs",
+    "ds": "node packages/cli/bin/majeurs-ds.mjs --registry apps/docs/public/r",
+    "test:e2e": "playwright test",
+    "test:e2e:ui": "playwright test --ui",
+    "test:install": "./scripts/test-install.sh",
+    "build:public": "PUBLIC_BUILD=1 npm run build"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.66.1",
+    "@types/node": "^22.0.0",
+    "@types/react": "^19.0.0",
+    "@types/react-dom": "^19.0.0",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "typescript": "^5.6.0"
+  },
+  "author": "Majeurs Holdings",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/majeursholdings/majeurs-design-system.git"
+  },
+  "bugs": {
+    "url": "https://github.com/majeursholdings/majeurs-design-system/issues"
+  },
+  "homepage": "https://github.com/majeursholdings/majeurs-design-system#readme",
+  "keywords": [
+    "design-system",
+    "react",
+    "nextjs",
+    "components",
+    "tokens",
+    "majeurs",
+    "mande"
+  ]
+}

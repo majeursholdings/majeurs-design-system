@@ -1,0 +1,7 @@
+.mjs-cur{position:relative;font-family:var(--font-sans)}
+.mjs-cur__btn{display:inline-flex;align-items:center;gap:6px;height:36px;padding:0 4px;border:0;background:none;font:400 14px/1 var(--font-sans);color:var(--black);cursor:pointer}.mjs-cur__btn:hover{color:var(--gold)}
+.mjs-cur__btn:focus-visible,.mjs-cur__opt:focus-visible{outline:2px solid var(--ring);outline-offset:2px}
+.mjs-cur__flag{font-size:16px;line-height:1}
+.mjs-cur__code{display:none}@media (min-width:768px){.mjs-cur__code{display:inline}}
+.mjs-cur__list{position:absolute;right:0;top:100%;z-index:50;min-width:110px;margin:0;padding:4px 0;list-style:none;border:1px solid var(--sand);background:var(--white);box-shadow:0 8px 20px rgb(0 0 0/.08)}
+.mjs-cur__opt{display:flex;align-items:center;gap:8px;padding:8px 12px;font-size:14px;color:inherit;text-decoration:none}.mjs-cur__opt:hover{background:var(--sand-50)}.mjs-cur__opt.is-current{color:var(--gold)}

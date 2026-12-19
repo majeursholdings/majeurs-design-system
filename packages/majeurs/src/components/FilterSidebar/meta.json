@@ -1,0 +1,17 @@
+{
+  "name": "FilterSidebar",
+  "group": "Site",
+  "description": "Shop archive sidebar with search and category, price and material accordions.",
+  "registryDependencies": [
+    "CtaLink",
+    "SearchForm"
+  ],
+  "files": [
+    "FilterSidebar.css",
+    "FilterSidebar.tsx"
+  ],
+  "styles": [
+    "base.css"
+  ],
+  "usage": "<FilterSidebar activeCategory=\"Sofa\" materials={[{ label: \"Iroko\", count: 14 }]} />"
+}

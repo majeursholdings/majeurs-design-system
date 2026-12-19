@@ -1,0 +1,12 @@
+<!-- @dsCard group="Mande platform" height=420 -->
+<!doctype html><meta charset="utf-8">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>body{margin:0;font-family:Inter,sans-serif}.g{display:flex;flex-direction:column;gap:32px}.p{padding:4px 0;font-size:14px;color:#41514b}</style>
+<div id="root"></div>
+<script>
+var M=window.Majeurs,h=React.createElement;
+ReactDOM.createRoot(document.getElementById("root")).render(h("div",{className:"mj-surface","data-theme":"mande",style:{padding:20}},h("div",{className:"g"},
+ h(M.MandeResponsiveTabs,{label:"Job sections",defaultValue:"open",tabs:[{value:"open",label:"Open jobs",panel:h("p",{className:"p"},"12 jobs are open for bids.")},{value:"progress",label:"In progress",panel:h("p",{className:"p"},"4 jobs are being built.")},{value:"done",label:"Completed",panel:h("p",{className:"p"},"38 jobs completed.")}]}),
+ h(M.MandeResponsiveTabs,{label:"Payment sections",variant:"segmented",defaultValue:"wallet",tabs:[{value:"wallet",label:"Wallet",panel:h("p",{className:"p"},"Balance and payouts.")},{value:"history",label:"History",panel:h("p",{className:"p"},"All transactions.")}]}),
+ h("div",{style:{maxWidth:300}},h(M.MandeResponsiveTabs,{label:"Narrow view",forceMobile:true,defaultValue:"a",tabs:[{value:"a",label:"Phone: dropdown",panel:h("p",{className:"p"},"Below md the row becomes a dropdown.")},{value:"b",label:"Second section",panel:h("p",{className:"p"},"Second panel.")}]})))));
+</script>

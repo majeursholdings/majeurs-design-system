@@ -1,0 +1,1 @@
+{"name":"MandeAccountMenu","group":"Platform","description":"The header's account link: customer initials in a circle, or a Sign in icon.","registryDependencies":[],"styles":["base.css"],"lib":["cx.ts","icons.tsx"],"files":["MandeAccountMenu.tsx","MandeAccountMenu.css"],"usage":"<MandeAccountMenu customer={{ firstName: \"Ada\", lastName: \"Obi\" }} />"}

@@ -1,0 +1,44 @@
+/* @majeurs/internal base: shared primitives. Tokens come from @majeurs/tokens (data-theme="internal" | "internal-dark"). */
+.mji,.mji *,.mji *::before,.mji *::after{box-sizing:border-box}
+.mji{font:400 14px/1.5 var(--font-internal-sans,"Helvetica Now Text",Helvetica,Arial,sans-serif);color:var(--foreground);-webkit-font-smoothing:antialiased}
+.mji :focus-visible{outline:2px solid var(--ring);outline-offset:2px}
+.mji-tab{font-variant-numeric:tabular-nums}
+.mji-sr{position:absolute!important;width:1px;height:1px;margin:-1px;padding:0;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
+.mji-ic{flex:none;display:block}
+.mji-h1{margin:0;font:700 28px/1.15 var(--font-internal-display,"Helvetica Now Display",Helvetica,Arial,sans-serif);letter-spacing:-.01em;color:var(--foreground)}
+.mji-h2{margin:0;font:700 20px/1.25 var(--font-internal-display,"Helvetica Now Display",Helvetica,Arial,sans-serif);letter-spacing:-.005em}
+.mji-h3{margin:0;font:700 16px/1.3 var(--font-internal-sans,"Helvetica Now Text",Helvetica,Arial,sans-serif)}
+.mji-link{color:var(--accent-text);text-decoration:underline}
+.mji-link:hover{color:var(--primary-hover)}
+
+/* Icon buttons */
+.mji-iconbtn{position:relative;display:inline-grid;place-items:center;flex:none;padding:0;border:0;border-radius:6px;background:transparent;color:var(--muted-foreground);font:inherit;cursor:pointer;text-decoration:none}
+.mji-iconbtn:hover{background:var(--muted);color:var(--foreground)}
+.mji-iconbtn--md{width:32px;height:32px}.mji-iconbtn--lg{width:36px;height:36px}.mji-iconbtn--xl{width:44px;height:44px}
+.mji-iconbtn--dangerhover:hover{background:var(--danger-subtle);color:var(--danger-fg)}
+.mji-iconbtn:disabled{opacity:.5;cursor:not-allowed}
+
+/* Field + control (Input, Textarea, Select, InternalInput, InternalDatePicker, Form) */
+.mji-field{display:flex;flex-direction:column;gap:8px;min-width:0}
+.mji-field__label{font-weight:700}
+.mji-field__req{margin-left:4px;color:var(--danger-fg)}
+.mji-field__msg{font-size:13px;line-height:1.45;color:var(--foreground-tertiary)}
+.mji-field__msg--err{color:var(--danger-fg)}
+.mji-control{width:100%;padding:0 12px;border:1px solid var(--border-control);border-radius:6px;background:var(--surface);color:var(--foreground);font:inherit;outline:0}
+.mji-control--h{height:40px}
+.mji-control--ta{min-height:120px;padding:8px 12px;resize:vertical}
+.mji-control::placeholder{color:var(--foreground-tertiary)}
+.mji-control:focus{border-color:var(--ring);box-shadow:0 0 0 1px var(--ring)}
+.mji-control:disabled{cursor:not-allowed;border-color:var(--border);background:var(--muted);color:var(--foreground-tertiary)}
+.mji-control[aria-invalid="true"],.mji-control.is-invalid{border-color:var(--danger-fg)}
+.mji-control[aria-invalid="true"]:focus,.mji-control.is-invalid:focus{box-shadow:0 0 0 1px var(--danger-fg)}
+.mji-search{display:flex;align-items:center;gap:8px;width:280px;max-width:100%;height:40px;padding:0 12px;border:1px solid var(--border-control);border-radius:6px;background:var(--surface);color:var(--foreground);font:inherit}
+.mji-search:focus-within{border-color:var(--ring);box-shadow:0 0 0 1px var(--ring)}
+.mji-search svg{color:var(--foreground-tertiary)}
+.mji-search input{flex:1;min-width:0;border:0;outline:0;background:transparent;color:var(--foreground);font:inherit}
+.mji-search input::placeholder{color:var(--foreground-tertiary)}
+
+/* Checkbox / Radio label row */
+.mji-check{display:flex;align-items:center;gap:8px;color:var(--foreground);cursor:pointer}
+.mji-check input{width:16px;height:16px;margin:0;accent-color:var(--primary)}
+.mji-check.is-disabled{opacity:.5;cursor:not-allowed}

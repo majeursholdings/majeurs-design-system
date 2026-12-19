@@ -1,0 +1,11 @@
+<!-- @dsCard group="Commerce" height=430 -->
+<!doctype html><meta charset="utf-8">
+<style>body{margin:0;padding:24px;background:var(--white);font-family:"Helvetica Neue",Helvetica,Arial,sans-serif}.row{display:flex;gap:16px;flex-wrap:wrap;align-items:center}</style>
+<div id="root"></div>
+<script>
+var M=window.Majeurs,h=React.createElement;
+ReactDOM.createRoot(document.getElementById("root")).render(h("div",{style:{display:"grid",gridTemplateColumns:"repeat(3,240px)",gap:24}},
+ h(M.ProductCard,{name:"Ayo Lounge Chair",category:"Seating",price:"From \u20a6611,178.93",purchasable:true,images:[{color:"#cfc6bd"},{color:"#b2902f"}]}),
+ h(M.ProductCard,{name:"Oba Dining Table",category:"Tables",price:"\u20a62,450,000.00",images:[{color:"#e2dddb"},{color:"#7a6a3f"}]}),
+ h(M.ProductCard,{name:"Ire Sideboard",category:"Storage",price:"\u20a61,120,500.00",images:[{color:"#d8cdbd"}]})));
+</script>

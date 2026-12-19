@@ -1,0 +1,14 @@
+{
+  "name": "CurrencySwitcher",
+  "group": "Site",
+  "description": "Header currency dropdown with animated chevron and panel; the current currency is gold in the list.",
+  "registryDependencies": [],
+  "files": [
+    "CurrencySwitcher.css",
+    "CurrencySwitcher.tsx"
+  ],
+  "usage": "<CurrencySwitcher currency=\"NGN\" onChange={(c) => {}} />",
+  "dependencies": [
+    "framer-motion"
+  ]
+}

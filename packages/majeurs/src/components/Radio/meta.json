@@ -1,0 +1,14 @@
+{
+  "name": "Radio",
+  "group": "Controls",
+  "description": "Radio group for exclusive choices.",
+  "registryDependencies": [],
+  "files": [
+    "Radio.css",
+    "Radio.tsx"
+  ],
+  "styles": [
+    "base.css"
+  ],
+  "usage": "<Radio\n  aria-label=\"Delivery\"\n  options={[{ value: \"ship\", label: \"Ship\" }, { value: \"pickup\", label: \"Pickup\" }]}\n  defaultValue=\"ship\"\n/>"
+}

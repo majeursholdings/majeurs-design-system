@@ -1,0 +1,12 @@
+<!-- @dsCard group="Mande platform" height=200 -->
+<!doctype html><meta charset="utf-8">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>body{margin:0;font-family:Inter,sans-serif}.r{display:flex;gap:10px;align-items:baseline;font-size:18px;font-weight:600}.r s{font-size:14px;color:#627b71}</style>
+<div id="root"></div>
+<script>
+var M=window.Majeurs,h=React.createElement;
+ReactDOM.createRoot(document.getElementById("root")).render(h("div",{className:"mj-surface","data-theme":"mande",style:{padding:20}},
+ h("div",{className:"r"},h(M.MandeListPrice,{listPrice:45000,discountPercent:20}),h("span",null,"₦36,000")),
+ h("p",{style:{fontSize:12,color:"#627b71",margin:"14px 0 4px"}},"With no offer (discountPercent 0) it renders nothing:"),
+ h("div",{className:"r"},h(M.MandeListPrice,{listPrice:45000,discountPercent:0}),h("span",null,"₦45,000"))));
+</script>

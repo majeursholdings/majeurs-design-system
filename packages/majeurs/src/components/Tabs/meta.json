@@ -1,0 +1,14 @@
+{
+  "name": "Tabs",
+  "group": "Controls",
+  "description": "Underline or pill tabs with a sliding active indicator and keyboard navigation.",
+  "registryDependencies": [],
+  "files": [
+    "Tabs.css",
+    "Tabs.tsx"
+  ],
+  "usage": "<Tabs tabs={[{ value: \"a\", label: \"Details\", content: \"...\" }, { value: \"b\", label: \"Care\", content: \"...\" }]} />",
+  "dependencies": [
+    "framer-motion"
+  ]
+}

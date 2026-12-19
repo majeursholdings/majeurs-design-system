@@ -1,0 +1,17 @@
+{
+  "name": "MobileMenu",
+  "group": "Site",
+  "description": "Full-screen mobile menu: fades in, links stagger, Shop expands inline, plus More from Majeurs tiles.",
+  "registryDependencies": [],
+  "files": [
+    "MobileMenu.css",
+    "MobileMenu.tsx"
+  ],
+  "styles": [
+    "base.css"
+  ],
+  "usage": "<MobileMenu open={open} shopOpen />",
+  "dependencies": [
+    "framer-motion"
+  ]
+}

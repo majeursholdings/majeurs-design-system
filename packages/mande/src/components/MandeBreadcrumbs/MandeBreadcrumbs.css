@@ -1,0 +1,6 @@
+.mjm-crumbs{margin:0;padding:0;list-style:none;display:flex;flex-wrap:wrap;align-items:center;gap:4px;font-size:14px;line-height:20px;color:var(--muted-foreground)}
+.mjm-crumbs li{display:flex;align-items:center;gap:4px}
+.mjm-crumbs a{color:inherit;text-decoration:none;transition:color .3s;border-radius:2px}
+.mjm-crumbs a:hover{color:var(--mjm-p700)}
+.mjm-crumbs a:focus-visible{outline:2px solid var(--ring);outline-offset:2px}
+.mjm-crumbs span[aria-current]{color:#262626}

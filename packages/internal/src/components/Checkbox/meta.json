@@ -1,0 +1,16 @@
+{
+  "name": "Checkbox",
+  "group": "Controls",
+  "description": "Checkbox with label.",
+  "registryDependencies": [],
+  "files": [
+    "Checkbox.tsx"
+  ],
+  "styles": [
+    "base.css"
+  ],
+  "lib": [
+    "cx.ts"
+  ],
+  "usage": "<Checkbox label=\"Send a copy to the client\" defaultChecked />"
+}

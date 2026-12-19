@@ -1,0 +1,26 @@
+{
+  "name": "InternalMobileNav",
+  "group": "Internal tool",
+  "description": "Phone layout: header, role tabs and a More bottom sheet.",
+  "registryDependencies": [
+    "InternalSidebar",
+    "Logo"
+  ],
+  "files": [
+    "InternalMobileNav.tsx",
+    "InternalMobileNav.css"
+  ],
+  "styles": [
+    "base.css"
+  ],
+  "lib": [
+    "cx.ts",
+    "icons.tsx",
+    "useModal.ts",
+    "motion.ts"
+  ],
+  "usage": "<InternalMobileNav role=\"sales\" active=\"quotes\" onNavigate={go}>{page}</InternalMobileNav>",
+  "dependencies": [
+    "framer-motion"
+  ]
+}

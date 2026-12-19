@@ -1,0 +1,7 @@
+.mji-pt{display:flex;flex-wrap:wrap;align-items:flex-end;gap:16px}
+.mji-pt__main{display:flex;flex-direction:column;gap:4px;flex:1 1 320px;min-width:0}
+.mji-pt__crumbs{display:flex;flex-wrap:wrap;align-items:center;gap:0 8px;margin:0;padding:0;list-style:none;font-size:13px;line-height:1.45;color:var(--foreground-tertiary)}
+.mji-pt__crumbs li{display:flex;align-items:center;gap:8px}
+.mji-pt__row{display:flex;flex-wrap:wrap;align-items:center;gap:4px 12px}
+.mji-pt__desc{margin:0;font-size:13px;line-height:1.45;color:var(--foreground-tertiary)}
+.mji-pt__actions{display:flex;flex-wrap:wrap;align-items:center;gap:12px}

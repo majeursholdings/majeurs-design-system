@@ -1,0 +1,8 @@
+.mjs-dialog{position:relative;width:min(480px,calc(100% - 32px));max-height:calc(100% - 32px);overflow:auto;box-sizing:border-box;display:flex;flex-direction:column;gap:16px;padding:24px;background:var(--surface);color:var(--foreground);box-shadow:0 20px 40px rgb(0 0 0/.15);font:14px var(--font-sans);border-radius:var(--radius-none)}
+.mjs-dialog:focus{outline:0}
+.mjs-dialog__x{position:absolute;top:16px;right:16px;display:flex;align-items:center;justify-content:center;width:32px;height:32px;padding:0;border:0;border-radius:var(--radius-full);background:none;color:var(--muted-foreground);cursor:pointer}
+.mjs-dialog__x:hover{background:var(--muted)}
+.mjs-dialog__x:focus-visible{outline:2px solid var(--ring);outline-offset:2px}
+.mjs-dialog__title{margin:0;padding-right:40px;font:400 24px/1.25 var(--font-display);color:var(--foreground)}
+.mjs-dialog__desc{margin:-8px 0 0;color:var(--muted-foreground)}
+.mjs-dialog__foot{display:flex;justify-content:flex-end;gap:8px}

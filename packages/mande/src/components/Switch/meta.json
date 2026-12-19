@@ -1,0 +1,1 @@
+{"name":"Switch","group":"Controls","description":"On/off toggle; the on state is red per the Mande source.","registryDependencies":[],"styles":["base.css"],"lib":["cx.ts","motion.ts"],"files":["Switch.tsx","Switch.css"],"usage":"<Switch label=\"Email notifications\" defaultChecked onChange={(on) => save(on)} />","dependencies":["framer-motion"]}

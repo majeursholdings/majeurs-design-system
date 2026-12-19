@@ -1,0 +1,14 @@
+{
+  "name": "TrustStrip",
+  "group": "Site",
+  "description": "Heading over four icon, title and one-line columns.",
+  "registryDependencies": [],
+  "files": [
+    "TrustStrip.css",
+    "TrustStrip.tsx"
+  ],
+  "styles": [
+    "base.css"
+  ],
+  "usage": "<TrustStrip title=\"Why Majeurs\" items={[{ title: \"Trusted\", text: \"Thousands of customers.\" }]} />"
+}

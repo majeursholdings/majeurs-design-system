@@ -1,0 +1,1 @@
+{"name":"Tabs","group":"Controls","description":"Underlined or pill tabs with arrow-key navigation.","registryDependencies":[],"styles":["base.css"],"lib":["cx.ts","motion.ts"],"files":["Tabs.tsx","Tabs.css"],"usage":"<Tabs tabs={[{ value: \"a\", label: \"Overview\", content: \"...\" }, { value: \"b\", label: \"Orders\", content: \"...\" }]} />","dependencies":["framer-motion"]}

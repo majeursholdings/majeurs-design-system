@@ -1,0 +1,13 @@
+{
+  "name": "CustomizeCta",
+  "group": "Site",
+  "description": "Photo band with overlay, eyebrow, display line and arrow button.",
+  "registryDependencies": [
+    "CtaLink"
+  ],
+  "files": [
+    "CustomizeCta.css",
+    "CustomizeCta.tsx"
+  ],
+  "usage": "<CustomizeCta href=\"/custom\" />"
+}

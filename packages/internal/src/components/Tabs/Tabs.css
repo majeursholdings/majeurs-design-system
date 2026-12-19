@@ -1,0 +1,12 @@
+.mji-tabs__list{display:flex;gap:4px;border-bottom:1px solid var(--border)}
+.mji-tabs__tab{position:relative;padding:12px 16px;border:0;background:none;font:500 14px/1.5 inherit;font-family:inherit;color:var(--muted-foreground);cursor:pointer}
+.mji-tabs__tab:hover:not(:disabled){background:var(--muted);color:var(--foreground)}
+.mji-tabs__tab:disabled{opacity:.5;cursor:not-allowed}
+.mji-tabs__tab.is-active{font-weight:700;color:var(--foreground)}
+.mji-tabs__lbl{position:relative;z-index:1}
+.mji-tabs__ind{position:absolute;left:0;right:0;bottom:-1px;height:2px;background:var(--primary)}
+.mji-tabs--pill .mji-tabs__list{display:inline-flex;gap:2px;padding:2px;border:0;border-radius:6px;background:var(--muted)}
+.mji-tabs--pill .mji-tabs__tab{height:32px;padding:0 12px;border-radius:4px}
+.mji-tabs--pill .mji-tabs__tab.is-active{color:var(--foreground)}
+.mji-tabs--pill .mji-tabs__ind{inset:0;height:auto;border-radius:4px;background:var(--surface);box-shadow:0 0 0 1px var(--border)}
+.mji-tabs__panel{padding:16px 0;font-size:14px;color:var(--foreground)}

@@ -1,0 +1,23 @@
+.mjm-rtabs{display:flex;flex-direction:column;gap:24px}
+.mjm-rtabs__select{display:none}
+.mjm-rtabs__sel{width:100%;height:44px;border-radius:10px;padding:0 14px;font:500 14px/1 var(--mjm-font);color:var(--mjm-mist-950);border:1px solid var(--border);background:#fff}
+.mjm-rtabs__sel--segmented{border-color:transparent;background:var(--mjm-mist-100)}
+.mjm-rtabs__sel:focus-visible{outline:0;box-shadow:0 0 0 2px var(--mjm-s300)}
+.mjm-rtabs__list{display:flex;overflow-x:auto;scrollbar-width:none}
+.mjm-rtabs__list::-webkit-scrollbar{display:none}
+.mjm-rtabs__list--underline{border-bottom:1px solid var(--border)}
+.mjm-rtabs__list--segmented{width:fit-content;gap:4px;border-radius:10px;background:var(--mjm-mist-100);padding:4px}
+.mjm-rtabs__tab{flex-shrink:0;white-space:nowrap;border:0;background:none;font-family:inherit;outline:0;cursor:pointer;transition:background-color .2s,color .2s}
+.mjm-rtabs__tab--underline{position:relative;padding:16px;font-size:15px;line-height:22px;font-weight:500;color:var(--mjm-mist-500)}
+.mjm-rtabs__tab--underline:hover,.mjm-rtabs__tab--underline:focus-visible{background:rgba(240,244,242,.7)}
+.mjm-rtabs__tab--underline[data-active]{font-weight:700;color:var(--mjm-mist-950)}
+.mjm-rtabs__lab{position:relative;z-index:1}
+.mjm-rtabs__ind--underline{position:absolute;bottom:0;left:calc(50% - 28px);width:56px;height:4px;border-radius:999px;background:var(--mjm-s700)}
+.mjm-rtabs__ind--segmented{position:absolute;inset:0;border-radius:8px;background:#fff;box-shadow:0 1px 2px rgba(0,0,0,.1)}
+.mjm-rtabs__tab--segmented{position:relative;border-radius:8px;padding:8px 20px;font-size:14px;line-height:20px;font-weight:500;color:var(--mjm-mist-600)}
+.mjm-rtabs__tab--segmented:focus-visible{box-shadow:0 0 0 2px var(--mjm-s300)}
+.mjm-rtabs__tab--segmented[data-active]{color:var(--mjm-s700)}
+.mjm-rtabs__panel[hidden]{display:none}
+@media (max-width:767px){.mjm-rtabs__select{display:block}.mjm-rtabs__list{display:none}}
+.mjm-rtabs--mobile .mjm-rtabs__select{display:block}
+.mjm-rtabs--mobile .mjm-rtabs__list{display:none}

@@ -1,0 +1,14 @@
+{
+  "name": "Switch",
+  "group": "Controls",
+  "description": "On/off toggle, black when on; the thumb springs between positions.",
+  "registryDependencies": [],
+  "files": [
+    "Switch.css",
+    "Switch.tsx"
+  ],
+  "usage": "<Switch label=\"Email alerts\" defaultChecked onChange={(on) => {}} />",
+  "dependencies": [
+    "framer-motion"
+  ]
+}

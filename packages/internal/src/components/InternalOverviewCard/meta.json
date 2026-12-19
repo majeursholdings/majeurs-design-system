@@ -1,0 +1,18 @@
+{
+  "name": "InternalOverviewCard",
+  "group": "Internal tool",
+  "description": "Strip of headline figures with optional trend note and warning/danger tint.",
+  "registryDependencies": [],
+  "files": [
+    "InternalOverviewCard.tsx",
+    "InternalOverviewCard.css"
+  ],
+  "styles": [
+    "base.css"
+  ],
+  "lib": [
+    "cx.ts",
+    "icons.tsx"
+  ],
+  "usage": "<InternalOverviewCard items={[{ label: \"Open quotes\", value: \"24\", note: \"+3 this week\", trend: { direction: \"up\", good: true } }]} />"
+}

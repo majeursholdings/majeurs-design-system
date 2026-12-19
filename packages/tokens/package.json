@@ -1,0 +1,32 @@
+{
+  "name": "@majeurs/tokens",
+  "version": "1.0.0",
+  "description": "Design tokens, themes, fonts and favicons for Majeurs, Mande and the internal tool.",
+  "license": "MIT",
+  "private": true,
+  "type": "module",
+  "files": [
+    "css",
+    "fonts",
+    "assets",
+    "tokens.json"
+  ],
+  "exports": {
+    "./majeurs.css": "./css/majeurs.css",
+    "./mande.css": "./css/mande.css",
+    "./internal.css": "./css/internal.css",
+    "./tokens.json": "./tokens.json",
+    "./majeurs-fonts.css": "./css/majeurs-fonts.css",
+    "./mande-fonts.css": "./css/mande-fonts.css",
+    "./internal-fonts.css": "./css/internal-fonts.css"
+  },
+  "scripts": {
+    "build": "node build.mjs"
+  },
+  "author": "Majeurs Holdings",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/majeursholdings/majeurs-design-system.git",
+    "directory": "packages/tokens"
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "name": "Table",
+  "group": "Core",
+  "description": "Data table card with toolbar search, filters, actions, row action icons, skeleton/error/empty states and pagination.",
+  "registryDependencies": [],
+  "files": [
+    "Table.tsx",
+    "Table.css"
+  ],
+  "styles": [
+    "base.css"
+  ],
+  "lib": [
+    "cx.ts",
+    "icons.tsx"
+  ],
+  "usage": "<Table\n  columns={[{ key: \"id\", header: \"Quote\" }, { key: \"total\", header: \"Total\", align: \"end\" }]}\n  rows={rows}\n  filters={[{ field: \"status\", label: \"Status\", options: [\"Draft\", \"Sent\"] }]}\n  onView={(r) => open(r.id)}\n/>"
+}

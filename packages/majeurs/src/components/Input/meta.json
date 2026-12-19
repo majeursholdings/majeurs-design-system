@@ -1,0 +1,14 @@
+{
+  "name": "Input",
+  "group": "Controls",
+  "description": "Single-line text field with optional leading icon and invalid state.",
+  "registryDependencies": [],
+  "files": [
+    "Input.css",
+    "Input.tsx"
+  ],
+  "styles": [
+    "base.css"
+  ],
+  "usage": "<Input placeholder=\"Email\" type=\"email\" invalid={false} />"
+}

@@ -1,0 +1,24 @@
+{
+  "name": "InternalFollowUpMenu",
+  "group": "Internal tool",
+  "description": "Follow up button with a keyboard-navigable menu: email, WhatsApp, call and an open action.",
+  "registryDependencies": [
+    "Button"
+  ],
+  "files": [
+    "InternalFollowUpMenu.tsx",
+    "InternalFollowUpMenu.css"
+  ],
+  "styles": [
+    "base.css"
+  ],
+  "lib": [
+    "cx.ts",
+    "icons.tsx",
+    "motion.ts"
+  ],
+  "usage": "<InternalFollowUpMenu client=\"Obi Interiors\" email whatsapp phone phoneLabel=\"0803 000 0000\" />",
+  "dependencies": [
+    "framer-motion"
+  ]
+}

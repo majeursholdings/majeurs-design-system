@@ -1,0 +1,6 @@
+.mjs-status{display:inline-flex;align-items:center;gap:6px;font:500 12px var(--font-sans);white-space:nowrap}
+.mjs-status__dot{width:6px;height:6px;border-radius:var(--radius-full);background:currentColor}
+.mjs-status--pill{padding:4px 10px;border-radius:var(--radius-full);background:var(--sand-50)}
+.mjs-status--gold{color:var(--gold)}.mjs-status--black{color:var(--black)}.mjs-status--charcoal{color:var(--charcoal)}
+/* Outside the brand palette (Tailwind amber/blue/indigo in the source). */
+.mjs-status--amber{color:#d97706}.mjs-status--blue{color:#1d4ed8}.mjs-status--indigo{color:#4338ca}

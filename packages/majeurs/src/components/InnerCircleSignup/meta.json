@@ -1,0 +1,16 @@
+{
+  "name": "InnerCircleSignup",
+  "group": "Site",
+  "description": "Newsletter block with four-field sign-up form.",
+  "registryDependencies": [
+    "Button"
+  ],
+  "files": [
+    "InnerCircleSignup.css",
+    "InnerCircleSignup.tsx"
+  ],
+  "styles": [
+    "base.css"
+  ],
+  "usage": "<InnerCircleSignup onSubmit={(v) => console.log(v)} />"
+}

@@ -1,0 +1,6 @@
+.mjs-switch{display:inline-flex;align-items:center;width:36px;height:20px;padding:2px;border:0;border-radius:var(--radius-full);background:var(--sand);cursor:pointer;transition:background-color .2s;box-sizing:border-box}
+.mjs-switch.is-on{background:var(--black)}
+.mjs-switch__thumb{display:block;width:16px;height:16px;border-radius:var(--radius-full);background:var(--white);box-shadow:0 1px 2px rgb(0 0 0/.2)}
+.mjs-switch:focus-visible{outline:2px solid var(--ring);outline-offset:2px}
+.mjs-switch:disabled{opacity:.5;cursor:not-allowed}
+@media (prefers-reduced-motion:reduce){.mjs-switch{transition:none}}

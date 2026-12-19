@@ -1,0 +1,20 @@
+{
+  "name": "InternalQuoteLineItem",
+  "group": "Internal tool",
+  "description": "Quote line item card: quantity stepper, price and cost breakdown, expandable parts table.",
+  "registryDependencies": [
+    "InternalCard"
+  ],
+  "files": [
+    "InternalQuoteLineItem.tsx",
+    "InternalQuoteLineItem.css"
+  ],
+  "styles": [
+    "base.css"
+  ],
+  "lib": [
+    "cx.ts",
+    "icons.tsx"
+  ],
+  "usage": "<InternalQuoteLineItem name=\"Lounge chair\" unitPrice={450000} unitCost={310000} parts={parts} onRemove={remove} />"
+}

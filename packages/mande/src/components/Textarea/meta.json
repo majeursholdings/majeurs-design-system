@@ -1,0 +1,1 @@
+{"name":"Textarea","group":"Controls","description":"Multi-line text field with the same border, focus and invalid treatment as Input.","registryDependencies":[],"styles":["base.css"],"lib":["cx.ts"],"files":["Textarea.tsx","Textarea.css"],"usage":"<Textarea rows={5} placeholder=\"Tell us more\" />"}

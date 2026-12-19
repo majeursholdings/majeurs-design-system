@@ -1,0 +1,5 @@
+.mji-stock{display:inline-flex;flex-direction:column;align-items:flex-end}
+.mji-stock--start{align-items:flex-start}
+.mji-stock__main{display:inline-flex;align-items:center;gap:8px}
+.mji-stock__main strong{color:var(--foreground)}
+.mji-stock__sub{font-size:13px;line-height:1.45;white-space:nowrap;color:var(--foreground-tertiary)}

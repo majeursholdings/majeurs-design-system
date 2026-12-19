@@ -1,0 +1,14 @@
+{
+  "name": "Select",
+  "group": "Controls",
+  "description": "Native select styled like Input, with chevron.",
+  "registryDependencies": [],
+  "files": [
+    "Select.css",
+    "Select.tsx"
+  ],
+  "styles": [
+    "base.css"
+  ],
+  "usage": "<Select placeholder=\"Country\" options={[{ value: \"ng\", label: \"Nigeria\" }]} />"
+}

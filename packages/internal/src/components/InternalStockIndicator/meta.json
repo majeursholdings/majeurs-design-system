@@ -1,0 +1,19 @@
+{
+  "name": "InternalStockIndicator",
+  "group": "Internal tool",
+  "description": "Available stock with Low / Out badge and in-stock / reserved breakdown.",
+  "registryDependencies": [
+    "InternalBadge"
+  ],
+  "files": [
+    "InternalStockIndicator.tsx",
+    "InternalStockIndicator.css"
+  ],
+  "styles": [
+    "base.css"
+  ],
+  "lib": [
+    "cx.ts"
+  ],
+  "usage": "<InternalStockIndicator inStock={12} reserved={4} reorderLevel={10} />"
+}

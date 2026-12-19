@@ -1,0 +1,21 @@
+{
+  "name": "Switch",
+  "group": "Controls",
+  "description": "On/off switch button with role=switch.",
+  "registryDependencies": [],
+  "files": [
+    "Switch.tsx",
+    "Switch.css"
+  ],
+  "styles": [
+    "base.css"
+  ],
+  "lib": [
+    "cx.ts",
+    "motion.ts"
+  ],
+  "usage": "<Switch label=\"Email alerts\" defaultChecked onChange={(on) => save(on)} />",
+  "dependencies": [
+    "framer-motion"
+  ]
+}

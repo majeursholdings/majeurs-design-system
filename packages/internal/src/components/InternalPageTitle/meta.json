@@ -1,0 +1,19 @@
+{
+  "name": "InternalPageTitle",
+  "group": "Internal tool",
+  "description": "Page heading with breadcrumbs, badge, description and actions.",
+  "registryDependencies": [
+    "InternalBadge"
+  ],
+  "files": [
+    "InternalPageTitle.tsx",
+    "InternalPageTitle.css"
+  ],
+  "styles": [
+    "base.css"
+  ],
+  "lib": [
+    "cx.ts"
+  ],
+  "usage": "<InternalPageTitle pageTitle=\"Quotes\" pageDescription=\"Create and track quotes\" actions={<Button variant=\"primary\">New quote</Button>} />"
+}

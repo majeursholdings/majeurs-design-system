@@ -1,0 +1,29 @@
+<!-- @dsCard group="Data" height=640 -->
+<!doctype html><meta charset="utf-8">
+<style>body{margin:0;padding:24px;background:#f3f3f1;font-family:"Helvetica Neue",Helvetica,Arial,sans-serif}
+.grid{display:grid;gap:16px}.cell{padding:20px;border:1px solid rgba(0,0,0,.1)}.lab{font:700 11px/1 "Helvetica Neue",Helvetica,Arial,sans-serif;letter-spacing:.08em;text-transform:uppercase;opacity:.6;margin:0 0 14px}
+.row{display:flex;gap:10px;flex-wrap:wrap;align-items:center}.sw{width:36px;height:36px;border:1px solid rgba(0,0,0,.12)}.cap{font-size:11px;opacity:.7;margin-top:4px}
+.tabs{display:flex;gap:6px;margin-bottom:16px;flex-wrap:wrap}.tabs button{font:600 12px "Helvetica Neue",Arial,sans-serif;padding:6px 12px;border:1px solid #bbb;background:#fff;cursor:pointer}.tabs button.on{background:#111;color:#fff;border-color:#111}</style>
+<div id="root"></div>
+<script>
+var M=window.Majeurs,h=React.createElement;
+var THEMES=[["majeurs","Majeurs site"],["mande","Mande platform"],["internal","Internal tool"],["internal-dark","Internal dark"]];
+var rows=[
+{id:"MJ-1042",customer:"Adaeze Okonkwo",status:"Delivered",total:"\u20a62,450,000"},
+{id:"MJ-1041",customer:"Tunde Balogun",status:"In progress",total:"\u20a6611,179"},
+{id:"MJ-1040",customer:"Studio Ife",status:"Shipped",total:"\u20a61,120,500"},
+{id:"MJ-1039",customer:"Kemi Adeyemi",status:"Cancelled",total:"\u20a6380,000"},
+{id:"MJ-1038",customer:"Obi Interiors",status:"Delivered",total:"\u20a64,980,000"},
+{id:"MJ-1037",customer:"Zainab Musa",status:"In progress",total:"\u20a6735,250"},
+{id:"MJ-1036",customer:"Lagos Living",status:"Delivered",total:"\u20a63,210,000"}];
+var tone={Delivered:"green","In progress":"amber",Shipped:"blue",Cancelled:"red"};
+var cols=[{key:"id",header:"Order"},{key:"customer",header:"Customer"},
+{key:"status",header:"Status",cell:function(r){return h(M.StatusBadge,{label:r.status,tone:tone[r.status]})}},
+{key:"total",header:"Total"}];
+
+function App(){var s=React.useState("majeurs"),t=s[0],set=s[1];
+ return h("div",null,h("div",{className:"tabs"},THEMES.map(function(x){return h("button",{key:x[0],className:t===x[0]?"on":"",onClick:function(){set(x[0])}},x[1])})),
+  h("div",{className:"mj-surface",style:{padding:20},"data-theme":t},h(M.Table,{columns:cols,rows:rows,rowsPerPage:4,searchPlaceholder:"Search orders",filter:{label:"Status",field:"status",options:["Delivered","In progress","Shipped","Cancelled"]},toolbarAction:h(M.Button,null,"Export")})));}
+ReactDOM.createRoot(document.getElementById("root")).render(h(App));
+
+</script>

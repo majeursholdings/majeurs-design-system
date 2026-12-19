@@ -1,0 +1,21 @@
+{
+  "name": "InternalSegmentedControl",
+  "group": "Internal tool",
+  "description": "Pill group of mutually exclusive options.",
+  "registryDependencies": [],
+  "files": [
+    "InternalSegmentedControl.tsx",
+    "InternalSegmentedControl.css"
+  ],
+  "styles": [
+    "base.css"
+  ],
+  "lib": [
+    "cx.ts",
+    "motion.ts"
+  ],
+  "usage": "<InternalSegmentedControl label=\"View\" options={[{ value: \"list\", label: \"List\" }, { value: \"board\", label: \"Board\" }]} />",
+  "dependencies": [
+    "framer-motion"
+  ]
+}

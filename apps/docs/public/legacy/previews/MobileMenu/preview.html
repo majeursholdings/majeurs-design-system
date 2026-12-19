@@ -1,0 +1,8 @@
+<!-- @dsCard group="Majeurs site" height=660 -->
+<!doctype html><meta charset="utf-8">
+<style>body{margin:0;background:#f3f3f1;font-family:"Helvetica Neue",Helvetica,Arial,sans-serif}.mjs-hero.mjs-demo-tall{min-height:300px}</style>
+<div id="root"></div>
+<script>
+var M=window.Majeurs,h=React.createElement;
+ReactDOM.createRoot(document.getElementById("root")).render(h("div",{className:"mj-surface","data-theme":"majeurs",style:{padding:"20px"}},h("div",{style:{display:"grid",gridTemplateColumns:"1fr 1fr",gap:20}},h("div",null,h("p",{style:{margin:"24px 0 8px",font:"700 11px/1 Helvetica,Arial,sans-serif",letterSpacing:".08em",textTransform:"uppercase",opacity:.6}},"Shop collapsed"),h("div",{style:{border:"1px solid var(--sand)"}},h(M.MobileMenu,null))),h("div",null,h("p",{style:{margin:"24px 0 8px",font:"700 11px/1 Helvetica,Arial,sans-serif",letterSpacing:".08em",textTransform:"uppercase",opacity:.6}},"Shop expanded"),h("div",{style:{border:"1px solid var(--sand)"}},h(M.MobileMenu,{shopOpen:true}))))));
+</script>

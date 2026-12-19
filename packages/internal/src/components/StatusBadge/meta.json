@@ -1,0 +1,12 @@
+{
+  "name": "StatusBadge",
+  "group": "Core",
+  "description": "Status pill for table cells with neutral, info, success, warning and danger tones.",
+  "registryDependencies": [
+    "InternalBadge"
+  ],
+  "files": [
+    "StatusBadge.tsx"
+  ],
+  "usage": "<StatusBadge tone=\"success\">Paid</StatusBadge>"
+}

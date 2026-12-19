@@ -1,0 +1,1 @@
+{"name":"MandeJobCardSkeleton","group":"Platform","description":"A job card's loading state with grey blocks in the same frame.","registryDependencies":["MandeJobCard"],"styles":["base.css"],"lib":["cx.ts"],"files":["MandeJobCardSkeleton.tsx","MandeJobCardSkeleton.css"],"usage":"<MandeJobCardSkeleton />"}

@@ -1,0 +1,4 @@
+.mji-skeleton{display:inline-block;max-width:100%;border-radius:4px;background:var(--muted);animation:mji-pulse 1.4s ease-in-out infinite}
+.mji-skeleton--circle{border-radius:9999px}
+@keyframes mji-pulse{50%{opacity:.4}}
+@media (prefers-reduced-motion:reduce){.mji-skeleton{animation:none}}

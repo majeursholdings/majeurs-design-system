@@ -1,0 +1,1 @@
+{"name":"MandeUserAvatar","group":"Platform","description":"A circular avatar showing a user's photo or their initials.","registryDependencies":[],"styles":["base.css"],"lib":["cx.ts","icons.tsx"],"files":["MandeUserAvatar.tsx","MandeUserAvatar.css"],"usage":"<MandeUserAvatar name=\"Ada Obi\" size={40} />"}

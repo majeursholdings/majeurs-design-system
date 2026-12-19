@@ -1,0 +1,9 @@
+.mjm-status{display:inline-flex;align-items:center;gap:6px;font:500 12px/1.33 var(--mjm-font);white-space:nowrap;color:var(--st-text)}
+.mjm-status__dot{width:6px;height:6px;flex-shrink:0;border-radius:9999px;background:var(--st-dot)}
+.mjm-status--pill{padding:4px 10px;border-radius:9999px;background:var(--st-bg);color:var(--st-pill-text)}
+.mjm-status--green{--st-dot:#34a96c;--st-text:#08783e;--st-bg:#ebf8f0;--st-pill-text:#08783e}
+.mjm-status--amber{--st-dot:#f59e0b;--st-text:#d97706;--st-bg:#fffbeb;--st-pill-text:#d97706}
+.mjm-status--red{--st-dot:#b35353;--st-text:#752828;--st-bg:#fbf2f2;--st-pill-text:#752828}
+.mjm-status--gray{--st-dot:#9ca3af;--st-text:#6b7280;--st-bg:#f3f4f6;--st-pill-text:#4b5563}
+.mjm-status--blue{--st-dot:#3b82f6;--st-text:#1d4ed8;--st-bg:#eff6ff;--st-pill-text:#1d4ed8}
+.mjm-status--indigo{--st-dot:#6366f1;--st-text:#4338ca;--st-bg:#eef2ff;--st-pill-text:#4338ca}

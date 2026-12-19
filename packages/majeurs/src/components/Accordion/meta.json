@@ -1,0 +1,14 @@
+{
+  "name": "Accordion",
+  "group": "Controls",
+  "description": "Expandable list, one panel open at a time; panels animate height and the chevron rotates.",
+  "registryDependencies": [],
+  "files": [
+    "Accordion.css",
+    "Accordion.tsx"
+  ],
+  "usage": "<Accordion items={[{ title: \"Delivery\", content: \"4 to 6 weeks.\" }]} />",
+  "dependencies": [
+    "framer-motion"
+  ]
+}

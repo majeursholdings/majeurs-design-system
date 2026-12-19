@@ -1,0 +1,8 @@
+.mji-acc__item{border-bottom:1px solid var(--border)}
+.mji-acc__item:last-child{border-bottom:0}
+.mji-acc__h{margin:0;font:inherit}
+.mji-acc__trigger{display:flex;width:100%;justify-content:space-between;align-items:center;gap:16px;padding:16px 0;border:0;background:none;text-align:left;font:500 14px/1.4 inherit;font-family:inherit;color:var(--foreground);cursor:pointer}
+.mji-acc__trigger:hover,.mji-acc__trigger:focus-visible{color:var(--accent-text)}
+.mji-acc__chev{display:grid;color:var(--muted-foreground)}
+.mji-acc__panel{overflow:hidden;font-size:14px;line-height:1.7;color:var(--muted-foreground)}
+.mji-acc__inner{padding:0 0 16px}

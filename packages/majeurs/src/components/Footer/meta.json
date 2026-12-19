@@ -1,0 +1,14 @@
+{
+  "name": "Footer",
+  "group": "Core",
+  "description": "Black footer with link columns and a night bottom bar.",
+  "registryDependencies": [],
+  "files": [
+    "Footer.css",
+    "Footer.tsx"
+  ],
+  "styles": [
+    "base.css"
+  ],
+  "usage": "<Footer\n  columns={[{ title: \"Shop\", links: [{ label: \"Sofas\", href: \"/sofas\" }] }]}\n  socials={[\"Instagram\", \"Facebook\"]}\n/>"
+}

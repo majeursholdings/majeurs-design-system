@@ -1,0 +1,11 @@
+{
+  "name": "Table",
+  "group": "Core",
+  "description": "Searchable, filterable, paged data table with loading, error and empty states.",
+  "registryDependencies": [],
+  "files": [
+    "Table.css",
+    "Table.tsx"
+  ],
+  "usage": "<Table\n  columns={[{ key: \"name\", header: \"Name\" }, { key: \"status\", header: \"Status\" }]}\n  rows={orders}\n  filter={{ field: \"status\", label: \"Status\", options: [\"Paid\", \"Pending\"] }}\n/>"
+}

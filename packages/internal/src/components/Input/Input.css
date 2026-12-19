@@ -1,0 +1,3 @@
+.mji-ig{position:relative;display:block}
+.mji-ig__icon{position:absolute;left:12px;top:50%;display:grid;transform:translateY(-50%);color:var(--foreground-tertiary);pointer-events:none}
+.mji-control.mji-input--icon{padding-left:38px}

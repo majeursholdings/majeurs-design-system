@@ -1,0 +1,17 @@
+{
+  "name": "InternalPageWrapper",
+  "group": "Internal tool",
+  "description": "24px vertical stack that lays out a page.",
+  "registryDependencies": [],
+  "files": [
+    "InternalPageWrapper.tsx",
+    "InternalPageWrapper.css"
+  ],
+  "styles": [
+    "base.css"
+  ],
+  "lib": [
+    "cx.ts"
+  ],
+  "usage": "<InternalPageWrapper><InternalPageTitle pageTitle=\"Quotes\" /></InternalPageWrapper>"
+}

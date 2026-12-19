@@ -1,0 +1,10 @@
+.mji-scrim{position:fixed;inset:0;z-index:40;display:grid;place-items:center;padding:24px;background:rgb(33 29 26/.45)}
+.mji-scrim--contained{position:absolute}
+.mji-scrim--blur{background:rgb(33 29 26/.35);-webkit-backdrop-filter:blur(12px);backdrop-filter:blur(12px)}
+.mji-modal{display:flex;flex-direction:column;gap:16px;width:440px;max-width:100%;max-height:100%;overflow:auto;padding:24px;border:1px solid var(--border);border-radius:10px;background:var(--surface);color:var(--foreground);box-shadow:0 16px 48px rgb(33 29 26/.2);outline:0}
+.mji-modal__icon{display:grid;place-items:center;width:40px;height:40px;border-radius:9999px;background:var(--danger-subtle);color:var(--danger-fg)}
+.mji-modal__titles{display:flex;flex-direction:column;gap:4px}
+.mji-modal__title{margin:0;font:700 18px/1.375 var(--font-internal-display,"Helvetica Now Display",Helvetica,Arial,sans-serif);letter-spacing:-.005em}
+.mji-modal__desc{margin:0;color:var(--muted-foreground)}
+.mji-modal__body{color:var(--muted-foreground)}
+.mji-modal__actions{display:flex;flex-wrap:wrap;justify-content:flex-end;gap:12px}
