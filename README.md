@@ -24,7 +24,7 @@ packages/
 apps/docs/    Next.js docs site (static content, no database). Also serves the registry at /r
 docs/         one document per system, plus the combined document
 scripts/      build-registry.mjs turns the packages into installable JSON
-reference/    unmodified source of every component in the four product repos (read-only reference)
+reference/    (not in the public repo) unmodified product source used as a fidelity check while porting
 ```
 
 ## Run the docs site
@@ -99,7 +99,7 @@ To change a colour, edit `packages/tokens/tokens.json` and run `npm run tokens`.
 
 ## Status of v1.0
 
-The components were ported from the hand-written reference renditions in the design-system artifact, with the unmodified product source in `reference/source` as a fidelity check. They typecheck, but have not yet been dropped into the product apps and tested there. The docs site shows the artifact's rendering next to each component's TSX until live demos replace it.
+The components were ported from the hand-written reference renditions in the design-system artifact, with the unmodified product source as a fidelity check (kept private). They typecheck and have live demos and e2e coverage, but have not yet been dropped into the product apps and tested there. The docs site also keeps the original hand-written rendering of each component, folded under "Reference preview".
 
 ## Licence
 
