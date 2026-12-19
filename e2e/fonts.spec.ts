@@ -1,12 +1,13 @@
 import { test, expect } from "@playwright/test";
-import { readdirSync } from "node:fs";
+import { readFileSync } from "node:fs";
 import { join } from "node:path";
 
 // The licensed fonts (Helvetica Neue, Helvetica Now, Nordique Pro) must never be downloadable from a public deployment.
 // Runs against the public build: PUBLIC_BUILD=1 npx playwright test e2e/fonts.spec.ts  (Vercel sets VERCEL, which does the same).
 test.skip(process.env.PUBLIC_BUILD !== "1", "only meaningful on a public build");
 
-const fontFiles = readdirSync(join(__dirname, "../packages/tokens/fonts"));
+// names only: the font files themselves are never in the repo (see NOTICE.md)
+const fontFiles: string[] = JSON.parse(readFileSync(join(__dirname, "../packages/tokens/fonts-manifest.json"), "utf8"));
 
 test("every font file in the repo returns 404 from /fonts", async ({ request }) => {
   expect(fontFiles.length).toBeGreaterThan(5);
