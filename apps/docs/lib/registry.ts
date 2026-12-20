@@ -31,5 +31,11 @@ export function readDoc(file: string): string {
 
 // Renders a system document inside a page that already has its own <h1>: headings move down one level.
 import { Marked } from "marked";
-const demoted = new Marked({ renderer: { heading({ tokens, depth }) { const d = Math.min(depth + 1, 6); return `<h${d}>${this.parser.parseInline(tokens)}</h${d}>\n`; } } });
+// A hex value in inline code (`#08783e`) gets a small colour swatch in front of it.
+const HEX = /^#(?:[0-9a-f]{6}|[0-9a-f]{8})$/i;
+const esc = (t: string) => t.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
+const chip = { codespan({ text }: { text: string }) { return HEX.test(text) ? `<code class="hex"><i class="chip" style="background:${text}"></i>${text}</code>` : `<code>${esc(text)}</code>`; } };
+const demoted = new Marked({ renderer: { ...chip, heading({ tokens, depth }) { const d = Math.min(depth + 1, 6); return `<h${d}>${this.parser.parseInline(tokens)}</h${d}>\n`; } } });
 export const renderDoc = (md: string) => demoted.parse(md) as string;
+const plain = new Marked({ renderer: chip });
+export const renderPlainDoc = (md: string) => plain.parse(md) as string;

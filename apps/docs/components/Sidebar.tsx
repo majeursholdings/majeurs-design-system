@@ -25,6 +25,7 @@ export default function Sidebar({ system, title, surface, theme, groups }: { sys
           <div className="side-group">
             {link(`/${system}`, "Overview")}
             {link(`/${system}`, "System document", "#document")}
+            {link(`/${system}/brand`, "Brand guide")}
           </div>
           {groups.map((g) => (
             <div key={g.group} className="side-group">

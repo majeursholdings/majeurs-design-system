@@ -11,6 +11,7 @@ export default function SiteShell({ children }: { children: ReactNode }) {
           <Link href="/majeurs">Majeurs</Link>
           <Link href="/mande">Mande</Link>
           <Link href="/internal">Internal tool</Link>
+          <Link href="/brand">Brand guide</Link>
           <Link href="/about">All three</Link>
         </nav>
       </header>

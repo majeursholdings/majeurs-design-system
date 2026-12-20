@@ -16,3 +16,6 @@ pre{background:#14130f;color:#eee;padding:16px;overflow:auto;border-radius:8px;f
 .side[data-sys="mande"] .side-group a.on{background:#08783e}.side[data-sys="internal"] .side-group a.on{background:#6e4022}
 @media (max-width:860px){.shell{grid-template-columns:1fr}.side{position:static;height:auto;border-right:0;border-bottom:1px solid #e4e2dc}.side-body{border:0;background:none;padding:0;margin:0}.side-body summary{display:block}.side-body:not([open]) nav{display:none}}
 .foot{text-align:center;padding:30px;color:#77776f;border-top:1px solid #e4e2dc}
+
+.doc code.hex{white-space:nowrap}
+.chip{display:inline-block;width:.95em;height:.95em;margin-right:.4em;border:1px solid rgba(0,0,0,.28);border-radius:3px;vertical-align:-.12em}

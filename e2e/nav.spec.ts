@@ -81,3 +81,45 @@ for (const s of SYSTEMS) {
     }
   });
 }
+
+// ---- brand guides ----
+const GUIDE_FACTS: Record<string, { h1: string; mustHave: string[] }> = {
+  majeurs: { h1: "Majeurs brand guide", mustHave: ["Nordique Pro", "#b2902f", "Don't"] },
+  mande: { h1: "Mande brand guide", mustHave: ["Inter", "#08783e", "Don't"] },
+  internal: { h1: "Internal tool brand guide", mustHave: ["Helvetica Now", "#6e4022", "Don't"] },
+};
+for (const s of SYSTEMS) {
+  test(`${s.id}: brand guide has dos and don'ts and mentions only this system`, async ({ page }) => {
+    await page.goto(`/${s.id}/brand`);
+    const f = GUIDE_FACTS[s.id];
+    await expect(page.getByRole("heading", { level: 1 })).toHaveText(f.h1);
+    for (const t of f.mustHave) await expect(page.locator(".doc")).toContainText(t);
+    await expect(page.locator(".doc table").filter({ hasText: "Do" }).filter({ hasText: "Don't" }).first()).toBeVisible();
+    expect(await page.locator(".doc table").filter({ hasText: "Don't" }).count()).toBeGreaterThanOrEqual(5);
+    await expect(page.locator(".doc")).toContainText("We build for scale.");
+    // sidebar: Brand guide is current, header bar with other systems is absent
+    await expect(page.locator("aside.side nav a[aria-current=page]")).toHaveText("Brand guide");
+    await expect(page.locator("header.top")).toHaveCount(0);
+    const text = (await page.locator("main").innerText()) + (await page.locator("aside.side").innerText());
+    // "Majeurs" is also the company name, so isolation is checked on names and values that belong to one system only
+    const markers: Record<string, string[]> = { majeurs: ["Nordique Pro", "mjs-", "#b2902f"], mande: ["Mande", "mjm-", "#08783e"], internal: ["Internal tool", "mji-", "#6e4022"] };
+    for (const other of SYSTEMS.filter((o) => o.id !== s.id)) for (const m of markers[other.id]) expect(text, `${s.id} guide contains ${m}`).not.toContain(m);
+  });
+}
+
+test("combined brand guide links to all three guides and compares them", async ({ page }) => {
+  await page.goto("/brand");
+  for (const s of SYSTEMS) await expect(page.locator(`a[href="/${s.id}/brand"]`).first()).toBeVisible();
+  await expect(page.locator(".doc")).toContainText("Choosing the right system");
+  await expect(page.locator(".doc")).toContainText("Known gaps");
+  await page.locator('a[href="/mande/brand"]').first().click();
+  await expect(page.getByRole("heading", { level: 1 })).toHaveText("Mande brand guide");
+});
+
+test("brand guide code samples keep their angle brackets, and hex values get swatches", async ({ page }) => {
+  await page.goto("/mande/brand");
+  await expect(page.locator(".doc code", { hasText: '<Logo variant="white" />' })).toBeVisible();
+  const chips = page.locator(".doc code.hex i.chip");
+  expect(await chips.count()).toBeGreaterThan(10);
+  expect(await chips.first().evaluate((el) => getComputedStyle(el).backgroundColor)).not.toBe("rgba(0, 0, 0, 0)");
+});
