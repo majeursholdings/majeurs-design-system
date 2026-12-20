@@ -171,7 +171,7 @@ Buttons are 32 px tall with 8 px corners, in sentence case. The main button is g
 
 ## 7. Motion (product, video and animation)
 
-Mande moves lightly: fades and small slides, a springy entrance for side panels and dialogs, and a sliding underline for tabs. Everything is short.
+Mande moves lightly: fades and small slides, an ease-in, ease-out slide for side panels and dialogs, and a sliding underline for tabs. Everything is short.
 
 | Moment | Duration |
 | --- | --- |

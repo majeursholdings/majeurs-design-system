@@ -62,7 +62,7 @@ export function Tabs({ tabs, defaultValue, value, onChange, variant = "underline
               onClick={() => select(i)}
               onKeyDown={(e) => onKey(e, i)}
             >
-              {active ? <motion.span layoutId={`${uid}-ind`} className="mjs-tabs__ind" transition={{ type: "spring", stiffness: 380, damping: 32 }} /> : null}
+              {active ? <motion.span layoutId={`${uid}-ind`} className="mjs-tabs__ind" transition={{ duration: 0.28, ease: "easeInOut" }} /> : null}
               <span className="mjs-tabs__label">{t.label}</span>
             </button>
           );

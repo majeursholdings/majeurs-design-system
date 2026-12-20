@@ -34,7 +34,7 @@ export function Switch({ checked, defaultChecked = false, onChange, disabled, la
         onChange?.(!on);
       }}
     >
-      <motion.span className="mjs-switch__thumb" initial={false} animate={{ x: on ? 16 : 0 }} transition={{ type: "spring", stiffness: 380, damping: 32 }} />
+      <motion.span className="mjs-switch__thumb" initial={false} animate={{ x: on ? 16 : 0 }} transition={{ duration: 0.28, ease: "easeInOut" }} />
     </button>
     </MotionConfig>
   );

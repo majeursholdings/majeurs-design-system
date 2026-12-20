@@ -19,7 +19,7 @@ export interface SheetProps {
   className?: string;
 }
 
-/** Side panel for secondary tasks: slides in from its side on a spring, the scrim fades. For a form drawer with a footer, see InternalDrawer. */
+/** Side panel for secondary tasks: slides in from its side with ease in, ease out; the scrim fades. For a form drawer with a footer, see InternalDrawer. */
 export function Sheet(props: SheetProps) {
   return <AnimatePresence>{props.open ? <SheetPanel key="sheet" {...props} /> : null}</AnimatePresence>;
 }

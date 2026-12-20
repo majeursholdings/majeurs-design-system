@@ -27,7 +27,7 @@ const OFFSET = {
 } as const;
 const REST = { x: "0%", y: "0%" };
 
-/** Side sheet for filters, details and carts. Slides in from its edge with a spring; Escape and overlay click close it; Tab is trapped. */
+/** Side sheet for filters, details and carts. Slides in from its edge with ease in, ease out; Escape and overlay click close it; Tab is trapped. */
 export function Sheet({ open, onClose, title, side = "right", children, className }: SheetProps) {
   const ref = useModal(open, onClose);
   const titleId = useId();

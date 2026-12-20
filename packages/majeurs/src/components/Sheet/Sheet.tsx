@@ -42,7 +42,7 @@ function SheetPanel({ onClose, title, side, children, className }: Omit<SheetPro
         className={["mjs-sheet", `mjs-sheet--${side}`, className].filter(Boolean).join(" ")}
         onClick={(e) => e.stopPropagation()}
         initial={reduce ? false : from(side)}
-        animate={{ ...rest, transition: { type: "spring", stiffness: 380, damping: 32 } }}
+        animate={{ ...rest, transition: { duration: 0.28, ease: "easeInOut" } }}
         exit={{ ...from(side), transition: { duration: 0.22, ease: "easeInOut" } }}
       >
         <div className="mjs-sheet__head">
@@ -60,7 +60,7 @@ function SheetPanel({ onClose, title, side, children, className }: Omit<SheetPro
   );
 }
 
-/** Side sheet for filters, details and carts. Slides in from `side` with a spring; the scrim fades. */
+/** Side sheet for filters, details and carts. Slides in from `side` with ease in, ease out; the scrim fades. */
 export function Sheet({ open, onClose, title, side = "right", children, className }: SheetProps) {
   return (
     <MotionConfig reducedMotion="user">

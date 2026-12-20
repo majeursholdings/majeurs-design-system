@@ -2,8 +2,8 @@
 
 import { useReducedMotion, type Transition } from "framer-motion";
 
-/** Physical spring used for panels and thumbs. */
-export const SPRING: Transition = { type: "spring", stiffness: 380, damping: 32 };
+/** Ease in, ease out used for panels and thumbs (kept under the name SPRING for existing imports). */
+export const SPRING: Transition = { duration: 0.28, ease: "easeInOut" };
 const INSTANT: Transition = { duration: 0 };
 
 /** Shared motion settings. When the user asks for reduced motion every transition is instant and movement is dropped. */

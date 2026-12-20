@@ -2,7 +2,7 @@
 import { useReducedMotion } from "framer-motion";
 
 const INSTANT = { duration: 0 } as const;
-const SPRING = { type: "spring", stiffness: 380, damping: 32 } as const;
+const SPRING = { duration: 0.28, ease: "easeInOut" } as const;
 const FADE = { duration: 0.18, ease: "easeInOut" } as const;
 const OUT = { duration: 0.22, ease: "easeInOut" } as const;
 const QUICK = { duration: 0.15, ease: "easeInOut" } as const;

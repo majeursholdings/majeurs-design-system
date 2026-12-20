@@ -1,7 +1,7 @@
 {
   "name": "MiniCart",
   "group": "Site",
-  "description": "Right-hand cart drawer that springs in, with quantity stepper, subtotal and empty state.",
+  "description": "Right-hand cart drawer that slides in, with quantity stepper, subtotal and empty state.",
   "registryDependencies": [
     "CtaLink"
   ],

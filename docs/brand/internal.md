@@ -201,7 +201,7 @@ A disabled button looks muted. Keyboard focus is a 2 px ring.
 
 ## 7. Motion (product, training video and animation)
 
-The tool moves quietly and quickly: fades and small slides for menus and popovers, a springy slide for side panels and dialogs, a sliding highlight for segmented switches, and a smooth collapse for the sidebar.
+The tool moves quietly and quickly: fades and small slides for menus and popovers, an ease-in, ease-out slide for side panels and dialogs, a sliding highlight for segmented switches, and a smooth collapse for the sidebar.
 
 | Moment | Duration |
 | --- | --- |

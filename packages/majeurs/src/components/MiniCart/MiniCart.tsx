@@ -53,7 +53,7 @@ export function MiniCart({ open = true, items, defaultItems = [], onItemsChange,
       aria-label="Your cart"
       onKeyDown={(e) => e.key === "Escape" && onClose?.()}
       initial={reduce ? false : { x: "100%", opacity: 0 }}
-      animate={{ x: "0%", opacity: 1, transition: { type: "spring", stiffness: 380, damping: 32 } }}
+      animate={{ x: "0%", opacity: 1, transition: { duration: 0.28, ease: "easeInOut" } }}
       exit={{ x: "100%", opacity: 0, transition: { duration: 0.2, ease: "easeInOut" } }}
     >
       <div className="mjs-mc__head">
