@@ -15,7 +15,7 @@ export type SystemId = (typeof SYSTEM_IDS)[number];
 export const META: Record<SystemId, { title: string; surface: string; tagline: string; theme: string; swatches: string[] }> = {
   majeurs: { title: "Majeurs", surface: "Customer site", tagline: "Square, uppercase, black and gold. The Majeurs storefront.", theme: "majeurs", swatches: ["#000000", "#ffffff", "#f1ece1", "#7a6a3f"] },
   mande: { title: "Mande", surface: "Customer platform", tagline: "Rounded 8px buttons, green and red. The Mande marketplace and dashboards.", theme: "mande", swatches: ["#08783e", "#8c3232", "#f3f5f4", "#171717"] },
-  internal: { title: "Internal tool", surface: "Sales and production workflow", tagline: "Warm brown, dense, with dark mode. The staff workflow tool.", theme: "internal", swatches: ["#6e4022", "#faf9f8", "#211d1a", "#c9a24b"] },
+  internal: { title: "Internal tool", surface: "Quote automation tool", tagline: "Warm brown, dense, with dark mode. The staff quote automation tool.", theme: "internal", swatches: ["#6e4022", "#faf9f8", "#211d1a", "#c9a24b"] },
 };
 
 export function readJson<T>(...p: string[]): T | null {

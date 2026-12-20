@@ -15,7 +15,7 @@ const out = join(root, "apps/docs/public/r");
 const SYSTEMS = {
   majeurs: { title: "Majeurs", surface: "Customer site", theme: "majeurs", fonts: /^(helvetica-neue|nordique)/i, favicons: /^majeurs-/ },
   mande: { title: "Mande", surface: "Customer platform", theme: "mande", fonts: /^$/, favicons: /^mande-/ },
-  internal: { title: "Internal tool", surface: "Sales and production workflow", theme: "internal", fonts: /^HelveticaNow/i, favicons: /^internal-/ },
+  internal: { title: "Internal tool", surface: "Quote automation tool", theme: "internal", fonts: /^HelveticaNow/i, favicons: /^internal-/ },
 };
 
 rmSync(out, { recursive: true, force: true });

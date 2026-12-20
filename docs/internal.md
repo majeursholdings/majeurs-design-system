@@ -4,7 +4,7 @@ We build for scale.
 
 ## Purpose and where it is used
 
-The Internal tool system styles the Majeurs staff-only **Sales and Production workflow tool**: quotes, clients, job cards, inventory, purchasing, pricing and team access. It is used by sales, production and administration staff on desktop and on phones. It is not customer-facing. This document is standalone: everything needed to build with the system is here.
+The Internal tool system styles the Majeurs staff-only **Quote automation tool**: quotes, clients, job cards, inventory, purchasing, pricing and team access. It is used by sales, production and administration staff on desktop and on phones. It is not customer-facing. This document is standalone: everything needed to build with the system is here.
 
 Class prefix: `mji-`. Themes: `data-theme="internal"` (light) and `data-theme="internal-dark"` (dark). Stack: React 18/19 and Next.js App Router, no Tailwind, no CSS-in-JS, no runtime dependencies, no database.
 

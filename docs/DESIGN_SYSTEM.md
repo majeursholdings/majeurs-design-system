@@ -8,7 +8,7 @@ Majeurs Holdings runs three product surfaces that share one family but not one s
 | --- | --- | --- | --- |
 | `majeurs` | Customer platform: Majeurs site and shop | `majeurs-frontend` | Black, white, sand, gold. Square, uppercase buttons. Helvetica Neue and Nordique Pro. |
 | `mande` | Customer platform: Mande marketplace, shop and dashboards | `mande-frontend`, `mande-shop` | Green primary, red secondary, cool greys. Rounded 8px buttons, sentence case. Inter. |
-| `internal`, `internal-dark` | Internal tool: Sales and Production workflow (staff only) | `Sales-Production-Workflow-Tool` | Warm brown accent on warm off-white, with a dark mode. Rounded 6px bold buttons. Helvetica Now. |
+| `internal`, `internal-dark` | Internal tool: Quote automation tool (staff only) | `Sales-Production-Workflow-Tool` | Warm brown accent on warm off-white, with a dark mode. Rounded 6px bold buttons. Helvetica Now. |
 
 See the **Platforms** card for all three side by side, and the Button, Table and Form cards for a theme switcher.
 
