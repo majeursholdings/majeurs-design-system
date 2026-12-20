@@ -28,7 +28,7 @@ export type MobileMenuProps = {
 };
 
 const list: Variants = { hidden: {}, show: { transition: { staggerChildren: 0.04, delayChildren: 0.05 } } };
-const row: Variants = { hidden: { opacity: 0, y: 8 }, show: { opacity: 1, y: 0, transition: { duration: 0.2, ease: "easeOut" } } };
+const row: Variants = { hidden: { opacity: 0, y: 8 }, show: { opacity: 1, y: 0, transition: { duration: 0.2, ease: "easeInOut" } } };
 
 const Arrow = ({ size }: { size: number }) => (
   <svg width={size} height={size} viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
@@ -52,9 +52,9 @@ export function MobileMenu({ open = true, shopOpen = false, categories = default
             variants={list}
             initial="hidden"
             animate="show"
-            exit={{ opacity: 0, y: -8, transition: { duration: 0.15, ease: "easeIn" } }}
+            exit={{ opacity: 0, y: -8, transition: { duration: 0.15, ease: "easeInOut" } }}
           >
-            <motion.div className="mjs-mm__in" variants={{ hidden: { opacity: 0, y: -8 }, show: { opacity: 1, y: 0, transition: { duration: 0.2, ease: "easeOut", staggerChildren: 0.04, delayChildren: 0.05 } } }}>
+            <motion.div className="mjs-mm__in" variants={{ hidden: { opacity: 0, y: -8 }, show: { opacity: 1, y: 0, transition: { duration: 0.2, ease: "easeInOut", staggerChildren: 0.04, delayChildren: 0.05 } } }}>
               <motion.button variants={row} type="button" className="mjs-mm__item" aria-expanded={shop} onClick={() => setShop(!shop)}>
                 Shop
                 <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" aria-hidden="true">
@@ -68,8 +68,8 @@ export function MobileMenu({ open = true, shopOpen = false, categories = default
                     key="sub"
                     className="mjs-mm__sub"
                     initial={{ height: 0, opacity: 0 }}
-                    animate={{ height: "auto", opacity: 1, transition: { duration: 0.2, ease: "easeOut" } }}
-                    exit={{ height: 0, opacity: 0, transition: { duration: 0.15, ease: "easeIn" } }}
+                    animate={{ height: "auto", opacity: 1, transition: { duration: 0.2, ease: "easeInOut" } }}
+                    exit={{ height: 0, opacity: 0, transition: { duration: 0.15, ease: "easeInOut" } }}
                   >
                     <li>
                       <a href="#">All products</a>

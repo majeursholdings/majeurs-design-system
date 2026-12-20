@@ -80,8 +80,8 @@ export function Tabs({ tabs, defaultValue, value, onChange, variant = "underline
               tabIndex={0}
               className="mjs-tabs__panel"
               initial={{ opacity: 0 }}
-              animate={{ opacity: 1, transition: { duration: 0.16, ease: "easeOut" } }}
-              exit={{ opacity: 0, transition: { duration: 0.1, ease: "easeIn" } }}
+              animate={{ opacity: 1, transition: { duration: 0.16, ease: "easeInOut" } }}
+              exit={{ opacity: 0, transition: { duration: 0.1, ease: "easeInOut" } }}
             >
               {t.content}
             </motion.div>

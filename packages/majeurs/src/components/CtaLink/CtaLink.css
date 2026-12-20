@@ -1,4 +1,4 @@
-.mjs-cta{display:inline-flex;align-items:center;justify-content:center;gap:8px;box-sizing:border-box;padding:var(--button-pad-y,10px) var(--button-pad-x,26px);border:1px solid transparent;border-radius:var(--radius-none);font:700 14px/1.4 var(--font-sans);letter-spacing:1px;text-transform:uppercase;text-decoration:none;cursor:pointer;transition:background-color .3s cubic-bezier(.22,1,.36,1),color .3s cubic-bezier(.22,1,.36,1),border-color .35s cubic-bezier(.22,1,.36,1)}
+.mjs-cta{display:inline-flex;align-items:center;justify-content:center;gap:8px;box-sizing:border-box;padding:var(--button-pad-y,10px) var(--button-pad-x,26px);border:1px solid transparent;border-radius:var(--radius-none);font:700 14px/1.4 var(--font-sans);letter-spacing:1px;text-transform:uppercase;text-decoration:none;cursor:pointer;transition:background-color .3s ease-in-out,color .3s ease-in-out,border-color .35s ease-in-out}
 .mjs-cta:focus-visible{outline:2px solid var(--ring);outline-offset:2px}
 .mjs-cta--block{display:flex;width:100%}
 .mjs-cta--primary{border-color:var(--black);background:var(--black);color:var(--white)}.mjs-cta--primary:hover{border-color:var(--gold);background:var(--gold)}
@@ -10,9 +10,9 @@
 .mjs-cta--outline-ink{border-color:var(--ink);color:var(--ink);background:transparent}.mjs-cta--outline-ink:hover{background:var(--ink);color:var(--sand)}
 .mjs-cta--dark{border-color:var(--black);background:var(--black);color:var(--white)}.mjs-cta--dark:hover{background:var(--ink)}
 .mjs-cta--whatsapp{border-color:var(--whatsapp);background:var(--whatsapp);color:var(--white)}.mjs-cta--whatsapp:hover{border-color:color-mix(in srgb,var(--whatsapp) 90%,#000);background:color-mix(in srgb,var(--whatsapp) 90%,#000)}
-.mjs-cta__arrow{transition:transform .15s ease-out}.mjs-cta:hover .mjs-cta__arrow{transform:translateX(4px)}
-.mjs-cta--hero .mjs-cta__arrow{transition:transform .3s cubic-bezier(.22,1,.36,1)}
+.mjs-cta__arrow{transition:transform .15s ease-in-out}.mjs-cta:hover .mjs-cta__arrow{transform:translateX(4px)}
+.mjs-cta--hero .mjs-cta__arrow{transition:transform .3s ease-in-out}
 .mjs-textlink{display:inline-flex;align-items:center;gap:8px;font:400 14px/1.5 var(--font-sans);color:var(--bronze);text-underline-offset:4px;text-decoration:none}
 .mjs-textlink:hover{text-decoration:underline}.mjs-textlink:focus-visible{outline:2px solid var(--ring);outline-offset:2px}
-.mjs-textlink__ic{transition:transform .15s ease-out}.mjs-textlink:hover .mjs-textlink__ic{transform:translateX(2px)}
+.mjs-textlink__ic{transition:transform .15s ease-in-out}.mjs-textlink:hover .mjs-textlink__ic{transform:translateX(2px)}
 @media (prefers-reduced-motion:reduce){.mjs-cta,.mjs-cta__arrow,.mjs-textlink__ic{transition:none}}

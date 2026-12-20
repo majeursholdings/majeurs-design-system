@@ -62,8 +62,8 @@ export function Popover({ trigger, children, defaultOpen = false, open, onOpenCh
             className="mjs-pop__box"
             style={{ transformOrigin: "top left" }}
             initial={{ opacity: 0, scale: 0.97, y: -4 }}
-            animate={{ opacity: 1, scale: 1, y: 0, transition: { duration: 0.16, ease: "easeOut" } }}
-            exit={{ opacity: 0, scale: 0.97, y: -4, transition: { duration: 0.12, ease: "easeIn" } }}
+            animate={{ opacity: 1, scale: 1, y: 0, transition: { duration: 0.16, ease: "easeInOut" } }}
+            exit={{ opacity: 0, scale: 0.97, y: -4, transition: { duration: 0.12, ease: "easeInOut" } }}
           >
             {children}
           </motion.div>

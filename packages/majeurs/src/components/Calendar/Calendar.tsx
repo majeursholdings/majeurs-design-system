@@ -137,8 +137,8 @@ export function Calendar({ value, defaultValue = null, onChange, month, defaultM
                 custom={dir}
                 variants={{
                   enter: (d: number) => ({ x: d * 28, opacity: 0 }),
-                  center: { x: 0, opacity: 1, transition: { duration: 0.18, ease: "easeOut" } },
-                  exit: (d: number) => ({ x: d * -28, opacity: 0, transition: { duration: 0.12, ease: "easeIn" } }),
+                  center: { x: 0, opacity: 1, transition: { duration: 0.18, ease: "easeInOut" } },
+                  exit: (d: number) => ({ x: d * -28, opacity: 0, transition: { duration: 0.12, ease: "easeInOut" } }),
                 }}
                 initial="enter"
                 animate="center"

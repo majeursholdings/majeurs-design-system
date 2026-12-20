@@ -15,6 +15,13 @@ const lum = (hex: string) => {
 export const contrast = (a: string, b: string) => { const [x, y] = [lum(a), lum(b)].sort((m, n) => n - m); return (x + 0.05) / (y + 0.05); };
 const textOn = (bg: string) => (contrast("#000000", bg) >= contrast("#ffffff", bg) ? "#000000" : "#ffffff");
 const rgbLabel = (hex: string) => rgb(hex).join(", ");
+// Plain RGB to CMYK conversion: a starting point for print. A printed proof decides the final values.
+const cmykLabel = (hex: string) => {
+  const [r, g, b] = rgb(hex).map((v) => v / 255);
+  const k = 1 - Math.max(r, g, b);
+  if (k >= 1) return "0, 0, 0, 100";
+  return [(1 - r - k) / (1 - k), (1 - g - k) / (1 - k), (1 - b - k) / (1 - k), k].map((v) => Math.round(v * 100)).join(", ");
+};
 const esc = (t: string) => t.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
 
 // ---------- logo artwork per system ----------
@@ -52,6 +59,7 @@ const CONFIG: Record<string, Config> = {
       { label: "Logo, black lettering (for light backgrounds)", file: "/brand/mande/logo-black.svg", kind: "SVG" },
       { label: "Logo, white lettering (for dark backgrounds)", file: "/brand/mande/logo-white.svg", kind: "SVG" },
       { label: "Favicon (green and red marks)", file: "/brand/mande/favicon.svg", kind: "SVG" },
+      { label: "Favicon, multi-size (.ico)", file: "/brand/mande/favicon.ico", kind: "ICO" },
       { label: "Favicon 84 px", file: "/brand/mande/favicon-84.png", kind: "PNG" },
       { label: "Shop favicon 16 px", file: "/brand/mande/shop-favicon-16.png", kind: "PNG" },
     ],
@@ -126,13 +134,15 @@ function logoMisuse(system: string) {
     tile("Don't put it on a dark colour in black", "background:#3d3a38", img("")),
     tile("Don't put it on a busy photo or pattern", `background:${busy}`, img("")),
     tile("Don't retype it in another font", "background:#fff", `<span class="bf-fake" style="font-size:${Math.round(w / 6.2)}px">${esc(system === "mande" ? "MANDE" : "MAJEURS")}</span>`),
+    tile("Don't put a border, ring or frame around it", "background:#fff", `<div style="border:3px solid #000;border-radius:50%;padding:18px 14px">${img("", f.light, w - 70)}</div>`),
+    tile("Don't put it in a circle or badge", "background:#fff", `<div style="width:120px;height:120px;border-radius:50%;background:#e2dddb;display:flex;align-items:center;justify-content:center">${img("", f.light, 84)}</div>`),
     tile("Don't crop it or crowd it", "background:#fff;overflow:hidden;position:relative", `<div style="position:absolute;left:-14%;top:50%;transform:translateY(-50%)">${img("", f.light, w + 60)}</div>`),
   ].join("");
   return `<div class="bf"><div class="bf-grid bf-grid-4">${tiles}</div></div>`;
 }
 
 function palette(system: string) {
-  return `<div class="bf">${DATA[system].palettes.map((p) => `<h4>${esc(p.title)}</h4><div class="bf-swatches">${p.swatches.map((s) => `<figure class="bf-swwrap"><div class="bf-sw" style="background:${s.hex};color:${textOn(s.hex)}"><b>${esc(s.name)}</b><span>HEX ${s.hex.toUpperCase()}</span><span>RGB ${rgbLabel(s.hex)}</span></div><figcaption>${esc(s.role)}</figcaption></figure>`).join("")}</div>`).join("")}</div>`;
+  return `<div class="bf">${DATA[system].palettes.map((p) => `<h4>${esc(p.title)}</h4><div class="bf-swatches">${p.swatches.map((s) => `<figure class="bf-swwrap"><div class="bf-sw" style="background:${s.hex};color:${textOn(s.hex)}"><b>${esc(s.name)}</b><span>HEX ${s.hex.toUpperCase()}</span><span>RGB ${rgbLabel(s.hex)}</span><span>CMYK ${cmykLabel(s.hex)}</span></div><figcaption>${esc(s.role)}</figcaption></figure>`).join("")}</div>`).join("")}</div>`;
 }
 
 function pairings(system: string) {

@@ -15,7 +15,7 @@ The look of the Majeurs Holdings customer website and shop (the `majeurs-fronten
 - **Two fonts.** Nordique Pro for headings, Helvetica Neue for everything else.
 - **Flat.** Hierarchy comes from sand bands, 1px sand borders and whitespace. Shadows appear only on floating layers (dialog, drawer, dropdowns).
 - **Layout.** Boxed at `container-site` (1440px), 10px mobile and 20px desktop gutters. Breakpoints: tablet 768px, desktop 1025px.
-- **Motion.** One easing, `cubic-bezier(0.22, 1, 0.36, 1)`; colour transitions 300 to 350ms, image zoom 700ms. All motion is disabled under `prefers-reduced-motion`.
+- **Motion.** One easing, ease in and out (`ease-in-out`); colour transitions 300 to 350ms, image zoom 700ms. All motion is disabled under `prefers-reduced-motion`.
 - **Voice.** Confident, restrained, built for volume and repeatability. Buttons and eyebrows are UPPERCASE with letter-spacing. Prices arrive preformatted in the shopper's currency, naira first ("From ₦611,178.93").
 
 ## Theme tokens

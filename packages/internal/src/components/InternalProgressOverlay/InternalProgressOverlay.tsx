@@ -52,7 +52,7 @@ function ProgressPanel({ title, done, total, unit = "row", note, contained = tru
           aria-valuetext={`${done} of ${total} ${u}`}
           className="mji-progress__track"
         >
-          <motion.div className="mji-progress__bar" initial={false} animate={{ width: pct + "%" }} transition={m.reduce ? m.out : { duration: 0.3, ease: [0, 0, 0.2, 1] }} />
+          <motion.div className="mji-progress__bar" initial={false} animate={{ width: pct + "%" }} transition={m.reduce ? m.out : { duration: 0.3, ease: "easeInOut" }} />
         </div>
         <p className="mji-progress__meta">
           <span className="mji-tab">

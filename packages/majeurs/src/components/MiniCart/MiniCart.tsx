@@ -54,7 +54,7 @@ export function MiniCart({ open = true, items, defaultItems = [], onItemsChange,
       onKeyDown={(e) => e.key === "Escape" && onClose?.()}
       initial={reduce ? false : { x: "100%", opacity: 0 }}
       animate={{ x: "0%", opacity: 1, transition: { type: "spring", stiffness: 380, damping: 32 } }}
-      exit={{ x: "100%", opacity: 0, transition: { duration: 0.2, ease: "easeIn" } }}
+      exit={{ x: "100%", opacity: 0, transition: { duration: 0.2, ease: "easeInOut" } }}
     >
       <div className="mjs-mc__head">
         <h2>Your cart</h2>
@@ -73,7 +73,7 @@ export function MiniCart({ open = true, items, defaultItems = [], onItemsChange,
           <ul aria-label="Items in your cart" className="mjs-mc__list">
             <AnimatePresence initial={false}>
             {list.map((it) => (
-              <motion.li key={it.key} className="mjs-mc__line" layout="position" initial={{ opacity: 0, y: 6 }} animate={{ opacity: 1, y: 0, transition: { duration: 0.2, ease: "easeOut" } }} exit={{ opacity: 0, height: 0, paddingTop: 0, paddingBottom: 0, transition: { duration: 0.18, ease: "easeIn" } }}>
+              <motion.li key={it.key} className="mjs-mc__line" layout="position" initial={{ opacity: 0, y: 6 }} animate={{ opacity: 1, y: 0, transition: { duration: 0.2, ease: "easeInOut" } }} exit={{ opacity: 0, height: 0, paddingTop: 0, paddingBottom: 0, transition: { duration: 0.18, ease: "easeInOut" } }}>
                 <span className="mjs-mc__thumb" aria-hidden="true" style={it.image ? { background: it.image } : undefined} />
                 <div className="mjs-mc__info">
                   <div className="mjs-mc__row">

@@ -41,7 +41,7 @@ export function Accordion({ items, defaultOpen = 0, open, onChange, className }:
                 }}
               >
                 {it.title}
-                <motion.svg className="mjs-acc__chev" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true" initial={false} animate={{ rotate: isOpen ? 180 : 0 }} transition={{ duration: 0.2, ease: "easeOut" }}>
+                <motion.svg className="mjs-acc__chev" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true" initial={false} animate={{ rotate: isOpen ? 180 : 0 }} transition={{ duration: 0.2, ease: "easeInOut" }}>
                   <path d="m6 9 6 6 6-6" />
                 </motion.svg>
               </button>
@@ -55,8 +55,8 @@ export function Accordion({ items, defaultOpen = 0, open, onChange, className }:
                   aria-labelledby={`${uid}-t${i}`}
                   className="mjs-acc__panel"
                   initial={{ height: 0, opacity: 0 }}
-                  animate={{ height: "auto", opacity: 1, transition: { duration: 0.22, ease: "easeOut" } }}
-                  exit={{ height: 0, opacity: 0, transition: { duration: 0.18, ease: "easeIn" } }}
+                  animate={{ height: "auto", opacity: 1, transition: { duration: 0.22, ease: "easeInOut" } }}
+                  exit={{ height: 0, opacity: 0, transition: { duration: 0.18, ease: "easeInOut" } }}
                 >
                   <div className="mjs-acc__body">{it.content}</div>
                 </motion.div>

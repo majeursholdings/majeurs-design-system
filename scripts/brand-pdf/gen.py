@@ -37,6 +37,11 @@ def lum(h):
     return .2126*r + .7152*g + .0722*b
 def contrast(a, b):
     x, y = sorted([lum(a), lum(b)], reverse=True); return (x+.05)/(y+.05)
+def cmyk(h):
+    r, g, b = [v/255 for v in rgb(h)]
+    k = 1 - max(r, g, b)
+    if k >= 1: return "0, 0, 0, 100"
+    return ", ".join(str(round(v*100)) for v in ((1-r-k)/(1-k), (1-g-k)/(1-k), (1-b-k)/(1-k), k))
 def text_on(bg): return "#000000" if contrast("#000000", bg) >= contrast("#ffffff", bg) else "#ffffff"
 e = html.escape
 
@@ -112,7 +117,7 @@ def grid(items, cols, gap=16, rowgap=18):
     return f'<div style="display:grid;grid-template-columns:repeat({cols}, minmax(0, 1fr));gap:{rowgap}px {gap}px">{"".join(items)}</div>'
 
 def pairs_grid(pairs, T, cols=2, h=120):
-    if len(pairs) >= 6: h = min(h, 94)
+    if len(pairs) >= 6: h = min(h, 94)  # six pairs fit one page
     else: h = max(h, 132)
     items = []
     for (dv, dt, xv, xt, *opt) in pairs:
@@ -268,7 +273,7 @@ def welcome(T):
 {h2("Three ideas that hold it together", T)}{grid([idea], 1) if False else f'<div style="display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px">{idea}</div>'}
 {h2("How to use this guide", T)}<div style="display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px">{how}</div>
 {h2("What the marks mean", T)}
-<div style="display:flex;gap:18px;font-size:11.5px;line-height:1.5;color:#333"><div style="flex:1"><div style="display:flex;gap:8px;align-items:center;margin-bottom:4px">{badge(True)}<b>Do</b></div>Green-topped cards show the approved way.</div><div style="flex:1"><div style="display:flex;gap:8px;align-items:center;margin-bottom:4px">{badge(False)}<b>Don't</b></div>Red-topped cards show a common mistake.</div><div style="flex:1"><b style="font-size:14px">&#9671;</b> <b>Proposed rule</b><br>Written for this guide, not taken from the live product. The brand owner confirms it.</div></div>'''
+<div style="display:flex;gap:18px;font-size:11.5px;line-height:1.5;color:#333"><div style="flex:1"><div style="display:flex;gap:8px;align-items:center;margin-bottom:4px">{badge(True)}<b>Do</b></div>Green-topped cards show the approved way.</div><div style="flex:1"><div style="display:flex;gap:8px;align-items:center;margin-bottom:4px">{badge(False)}<b>Don't</b></div>Red-topped cards show a common mistake.</div><div style="flex:1"><b style="font-size:14px">&#9671;</b> <b>Proposed rule</b><br>Written for this guide, not taken from the live product. The marketing team lead confirms it.</div></div>'''
 
 def logo_main(T):
     k = T["id"]
@@ -280,7 +285,7 @@ def logo_main(T):
     elif k == "mande":
         hero = stage(img("md_black", 400), "#fff", 170, edge="#0002") + '<div style="height:12px"></div>' + stage(img("md_white", 400), "#1d2522", 170, edge="#1d2522")
         desc = "The Mande logo has two parts: a green and red mark, and the MANDE lettering. The lettering comes in black (light backgrounds) or off-white (dark backgrounds). The green and red marks never change."
-        files = [("Logo, black lettering", "SVG", "Light backgrounds"), ("Logo, white lettering", "SVG", "Dark backgrounds"), ("Favicon (green and red marks)", "SVG", "Browser tab, app icon"), ("Favicon 84 px", "PNG", "Raster favicon"), ("Shop favicon 16 px", "PNG", "Shop tab")]
+        files = [("Logo, black lettering", "SVG", "Light backgrounds"), ("Logo, white lettering", "SVG", "Dark backgrounds"), ("Favicon (green and red marks)", "SVG", "Browser tab, app icon"), ("Favicon, multi-size", "ICO", "Browsers, Windows"), ("Favicon 84 px", "PNG", "Raster favicon"), ("Shop favicon 16 px", "PNG", "Shop tab")]
         extra = f'<div style="display:flex;gap:14px;align-items:center;margin-top:14px">{img("md_fav", 56, "border:1px solid #0002;border-radius:8px;background:#fff")}<span style="font-size:11.5px;line-height:1.5;color:#333">In very tight spaces (dashboard sidebar, phone top bar) the product uses a plain MANDE text wordmark in letter-spaced Inter ExtraBold. Use it there only, never in marketing.</span></div>'
     else:
         hero = f'<div style="display:grid;grid-template-columns:1fr 1.7fr;gap:12px">{stage(img("in_mark", 110), "#faf9f8", 170, edge="#0002")}{stage(img("in_word_b", 260), "#faf9f8", 170, edge="#0002")}</div><div style="height:12px"></div><div style="display:grid;grid-template-columns:1fr 1.7fr;gap:12px">{stage(img("in_mark_w", 110), "#14110e", 170, edge="#14110e")}{stage(img("in_word_w", 260), "#14110e", 170, edge="#14110e")}</div>'
@@ -291,7 +296,7 @@ def logo_main(T):
     return f'''{title("The logo", desc, T)}
 <div style="margin-top:22px">{hero}</div>
 {h2("Logo files", T, 24)}{frows}{extra}
-{small("Files are in the shared brand folder under Logos. If you cannot find one, ask the brand owner. Do not screenshot or redraw it.", 12)}'''
+{small("Files are in the shared brand folder under Logos. If you cannot find one, ask the marketing team lead. Do not screenshot or redraw it.", 12)}'''
 
 def logo_bg(T):
     k = T["id"]
@@ -342,18 +347,18 @@ def logo_space(T):
     else:
         diagram = '<div style="display:flex;gap:30px;align-items:flex-start"><div>' + clear("in_mark", 120, 0.25, "Mark: x = a quarter of its width.") + '</div><div>' + clear("in_word_b", 280, 1.0, "Wordmark: x = the height of the wordmark.") + '</div></div>'
     sizes = {"majeurs": [(90, "Smallest allowed"), (104, "Mobile header"), (130, "Desktop header"), (151, "Large desktop")],
-             "mande": [(101, "Smallest allowed"), (120, "Sidebar and header"), (180, "Large"), (260, "Hero and print")],
+             "mande": [(101, "Smallest allowed"), (120, "Sidebar and header"), (180, "Large"), (260, "Hero")],
              "internal": [(80, "Smallest wordmark"), (104, "Sidebar header"), (150, "Large")]}[k]
     lg = {"majeurs": "mj_black", "mande": "md_black", "internal": "in_word_b"}[k]
     srow = "".join(f'<div style="display:flex;flex-direction:column;gap:8px;font-size:11px;line-height:1.4">{img(lg, w)}<span><b>{w} px wide</b><br>{lab}</span></div>' for w, lab in sizes)
     mark = ""
     if k == "internal":
         mark = '<div style="margin-top:16px;display:flex;gap:28px;align-items:flex-end">' + "".join(f'<div style="font-size:11px;line-height:1.4">{img("in_mark", w)}<div style="margin-top:8px"><b>{w} px</b><br>{lab}</div></div>' for w, lab in [(24, "Smallest mark"), (36, "Collapsed sidebar"), (64, "Login and splash"), (120, "Large")]) + '</div>'
-    minw = {"majeurs": "90 px (about 24 mm in print, to be confirmed)", "mande": "101 px", "internal": "24 px (mark) and 80 px (wordmark)"}[k]
+    minw = {"majeurs": "90 px", "mande": "101 px", "internal": "24 px (mark) and 80 px (wordmark)"}[k]
     return f'''{title("Clear space and size", "Keep a margin of clear space around the logo. Nothing else (text, page edges, other logos, photos) enters the dashed area. Sizes are shown at actual size on a standard screen.", T)}
 <div style="margin-top:26px">{diagram}</div>
 {h2("Sizes", T, 30)}<div style="display:flex;gap:30px;align-items:flex-end;flex-wrap:wrap;padding:20px;border:1px solid #0002;border-radius:4px;background:#fff">{srow}</div>{mark}
-{small("Minimum size: " + minw + ". &#9671; The clear-space rule and the minimum for print are proposals for the brand owner to confirm; screen sizes come from the live product.", 12)}'''
+{small("Minimum size on screen: " + minw + ". &#9671; The clear-space rule is a proposal for the marketing team lead to confirm; screen sizes come from the live product. Never draw a border, ring, circle or box around the logo: the clear space is its only protection.", 12)}'''
 
 def logo_misuse(T):
     k = T["id"]
@@ -361,7 +366,7 @@ def logo_misuse(T):
     wdt = 170
     base = f'width:{wdt}px;display:block;'
     def t(label, stage_bg, inner, extra=""):
-        return f'<div>{stage(inner, stage_bg, 112, extra=extra)}<div style="display:flex;gap:7px;align-items:flex-start;margin-top:7px;font-size:11px;line-height:1.4">{badge(False)}<span><b style="color:{BAD}">Don\'t</b> {label}</span></div></div>'
+        return f'<div>{stage(inner, stage_bg, 84, extra=extra)}<div style="display:flex;gap:7px;align-items:flex-start;margin-top:7px;font-size:11px;line-height:1.4">{badge(False)}<span><b style="color:{BAD}">Don\'t</b> {label}</span></div></div>'
     busy = "repeating-linear-gradient(45deg,#d9a441 0 10px,#2b6cb0 10px 20px,#e8e1d5 20px 30px)"
     name = {"majeurs": "MAJEURS", "mande": "MANDE", "internal": "MAJEURS"}[k]
     tiles = [
@@ -371,16 +376,18 @@ def logo_misuse(T):
       t("add shadows, glows or effects.", "#fff", f'<img src="{U(lg)}" alt="" style="{base}filter:drop-shadow(5px 6px 3px rgba(0,0,0,.55)) drop-shadow(0 0 8px #f59e0b)">'),
       t("use the wrong colour for the ground.", "#3d3a38", f'<img src="{U(lg)}" alt="" style="{base}">'),
       t("place it on a busy photo or pattern.", busy, f'<img src="{U(lg)}" alt="" style="{base}">'),
+      t("put a border, ring, outline or frame around it.", "#fff", f'<div style="border:3px solid #000;border-radius:50%;padding:12px 10px"><img src="{U(lg)}" alt="" style="width:110px;display:block"></div>'),
+      t("put it in a circle, box or badge.", "#fff", f'<div style="width:84px;height:84px;border-radius:42px;background:#e2dddb;display:flex;align-items:center;justify-content:center"><img src="{U(lg)}" alt="" style="width:62px;display:block"></div>'),
       t("retype it in another font.", "#fff", f'<span style="font-family:Georgia,serif;font-style:italic;font-weight:700;font-size:26px;color:#000">{name}</span>'),
       t("crop it or crowd it.", "#fff", f'<div style="position:absolute;left:-30px;top:44px"><img src="{U(lg)}" alt="" style="width:230px;display:block"></div><div style="position:absolute;right:6px;top:8px;font:700 11px Arial,sans-serif;background:#000;color:#fff;padding:3px 6px">NEW</div>'),
     ]
     good = [
       (f'<img src="{U(lg)}" alt="" style="{base}">', "#fff", "Use it as supplied, on its approved ground."),
       (f'<img src="{U(lg.replace("black","white").replace("_b","_w") if k!="internal" else "in_word_w")}" alt="" style="{base}">', {"majeurs": "#000", "mande": "#0c4d2b", "internal": "#14110e"}[k], "Switch to the white logo on dark grounds."),
-      (f'<div style="padding:18px;border:1px dashed #2563eb">{img(lg, 120)}</div>', "#fff", "Leave the full clear space."),
+      (f'<div style="padding:18px;border:1px dashed #2563eb">{img(lg, 120)}</div>', "#fff", "Leave the full clear space, with no border or ring."),
     ]
     gt = "".join(f'<div>{stage(v, bg, 96)}<div style="display:flex;gap:7px;align-items:flex-start;margin-top:7px;font-size:11px;line-height:1.4">{badge(True)}<span><b style="color:{OK}">Do</b> {tx}</span></div></div>' for v, bg, tx in good)
-    return f'''{title("Logo: do and don't", "Eight mistakes we see most often, and the right way.", T)}
+    return f'''{title("Logo: do and don't", "Ten mistakes we see most often, and the right way. The logo never wears a border or ring: the clear space is its protection.", T)}
 {h2("Do", T, 20)}<div style="display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px">{gt}</div>
 {h2("Don't", T)}<div style="display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px">{"".join(tiles)}</div>'''
 
@@ -389,7 +396,7 @@ def palette_pages(T):
     pages, cur, rows = [], [], 0
     for g in groups:
         sw = g["swatches"]; r = -(-len(sw) // 4)
-        if rows + r + .5 > 7.6 and cur:
+        if rows + r + .5 > 6.6 and cur:
             pages.append(cur); cur, rows = [], 0
         cur.append(g); rows += r + .5
     if cur: pages.append(cur)
@@ -397,12 +404,12 @@ def palette_pages(T):
     for i, gs in enumerate(pages):
         body = ""
         for g in gs:
-            tiles = "".join(f'<div style="min-width:0"><div style="height:62px;background:{s["hex"]};color:{text_on(s["hex"])};border-radius:{0 if T["id"]=="majeurs" else 6}px;border:1px solid #0002;padding:7px 8px;box-sizing:border-box;font-size:9.5px;line-height:1.35;display:flex;flex-direction:column;justify-content:flex-end"><b style="font-size:10.5px">{e(s["name"])}</b>{s["hex"].upper()}<br>RGB {", ".join(map(str, rgb(s["hex"])))}</div><div style="font-size:10px;line-height:1.35;color:#444;margin-top:5px">{e(s["role"])}</div></div>' for s in g["swatches"])
+            tiles = "".join(f'<div style="min-width:0"><div style="height:74px;background:{s["hex"]};color:{text_on(s["hex"])};border-radius:{0 if T["id"]=="majeurs" else 6}px;border:1px solid #0002;padding:7px 8px;box-sizing:border-box;font-size:9.5px;line-height:1.35;display:flex;flex-direction:column;justify-content:flex-end"><b style="font-size:10.5px">{e(s["name"])}</b>{s["hex"].upper()}<br>RGB {", ".join(map(str, rgb(s["hex"])))}<br>CMYK {cmyk(s["hex"])}</div><div style="font-size:10px;line-height:1.35;color:#444;margin-top:5px">{e(s["role"])}</div></div>' for s in g["swatches"])
             body += f'<h2 style="margin:18px 0 9px;font-size:13px;letter-spacing:.04em;text-transform:uppercase;color:{T["ink"]}">{e(g["title"])}</h2><div style="display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px">{tiles}</div>'
-        sub = "HEX values are for screens and video; RGB values are given for editing software. Never match a colour by eye." if i == 0 else "Continued."
+        sub = "HEX is for screens and video, RGB for editing software, CMYK for print. CMYK values are starting points converted from the screen colours: always proof before a print run. Never match a colour by eye." if i == 0 else "Continued."
         extra = ""
         if i == len(pages) - 1:
-            extra = small("&#9671; Print values (CMYK or Pantone) have not been defined yet. See &ldquo;Not yet defined&rdquo; on the last page.", 14)
+            extra = small("Print is CMYK. Get a printed proof and have the marketing team lead approve it before a run.", 14)
         out.append(("Colour palette", title("Colour palette" + (f" ({i+1} of {len(pages)})" if len(pages) > 1 else ""), sub, T) + body + extra, False))
     return out
 
@@ -414,7 +421,7 @@ def pairings_page(T):
         r = contrast(allsw[fg], allsw[bg])
         v = ("AAA", OK, "Good for all text") if r >= 7 else ("AA", OK, "Good for body text") if r >= 4.5 else ("Large only", WARN, "Large text, field edges, icons") if r >= 3 else ("Fails", BAD, "Do not use for text")
         tiles.append(f'<div><div style="height:78px;background:{allsw[bg]};color:{allsw[fg]};border:1px solid #0002;border-radius:{0 if T["id"]=="majeurs" else 6}px;padding:10px 12px;box-sizing:border-box;display:flex;flex-direction:column;justify-content:center;gap:2px"><span style="font-size:26px;font-weight:700;line-height:1">Aa</span><span style="font-size:10.5px;line-height:1.3">{e(fg)} on {e(bg)}</span></div><div style="font-size:11px;margin-top:6px"><b style="color:{v[1]}">{v[0]}</b> {r:.1f}:1<br><span style="color:#555">{v[2]}</span></div></div>')
-    gaps = {"majeurs": "<b>Two pairings on the live site are below the standard:</b> white on the WhatsApp green button (2.0:1) and white on the gold hover state of black buttons (3.0:1). Recommendation for the brand owner: black text on the WhatsApp green (10.6:1) and a darker hover colour. Until decided, do not use these pairings in new work.",
+    gaps = {"majeurs": "<b>Two pairings on the live site are below the standard:</b> white on the WhatsApp green button (2.0:1) and white on the gold hover state of black buttons (3.0:1). Recommendation for the marketing team lead: black text on the WhatsApp green (10.6:1) and a darker hover colour. Until decided, do not use these pairings in new work.",
             "mande": "<b>Two things on the live product are below the standard:</b> the thin field border (1.2:1 on white; 3:1 is recommended for the edge of a form field) and slate text on the grey ground (4.4:1). Recommendation: a darker field border such as Slate (4.8:1), and Ink text whenever the background is grey.",
             "internal": "<b>Rule:</b> use the &ldquo;control edge&rdquo; colour (3.9:1) for the edges of fields and quiet buttons. The thin line colour (1.2:1) is for dividers only. Check both light and dark themes."}[T["id"]]
     prop = {"majeurs": [("White", 60, "#fff"), ("Sand", 25, "#e2dddb"), ("Black", 12, "#000"), ("Gold", 3, "#b2902f")],
@@ -459,11 +466,11 @@ def dd_type(T):
     k = T["id"]
     F = {"majeurs": "Arial,sans-serif", "mande": "Inter,Arial,sans-serif", "internal": "Arial,sans-serif"}[k]
     spec = {"majeurs": ([("Display", "Nordique Pro Regular", "64 / 70", "Hero statements"), ("Heading 1", "Nordique Pro Regular", "56 / 64", "Page titles"), ("Heading 2", "Nordique Pro Regular", "40 / 48", "Section titles"), ("Heading 3", "Nordique Pro Regular", "32 / 40", ""), ("Heading 4", "Nordique Pro Regular", "24 / 31", ""), ("Lead", "Helvetica Neue", "18", "Intro paragraphs"), ("Body", "Helvetica Neue Light", "16", "Light on white"), ("Small", "Helvetica Neue", "14", "Captions, notes"), ("Eyebrow", "Helvetica Neue", "14, capitals, +2 px", "Muted gold label"), ("Button", "Helvetica Neue Bold", "14, capitals, +1 px", "")],
-                           "Two typefaces: Nordique Pro (headings, Regular only) and Helvetica Neue (everything else). Both are commercially licensed and supplied by the design lead; they are not in the shared files. Helvetica or Arial is the stand-in. The naira sign does not exist in either typeface, so prices show it in Arial."),
+                           "Two typefaces: Nordique Pro (headings, Regular only) and Helvetica Neue (everything else). Both are commercially licensed and supplied by the marketing team lead; they are not in the shared files. Helvetica or Arial is the stand-in. The naira sign does not exist in either typeface, so prices show it in Arial."),
             "mande": ([("Heading", "Inter Semibold", "20 to 24", "Page and card titles"), ("Body", "Inter Regular", "14 / 21", "Default text"), ("Button", "Inter Medium", "14", "Sentence case"), ("Table header", "Inter Semibold", "12, capitals", "The one place for capitals"), ("Big number", "Inter Semibold", "24", "Overview figures"), ("Text wordmark", "Inter ExtraBold", "letter-spaced", "Sidebar and phone bar only")],
                       "One typeface: Inter, open source and free to download and use (fonts.google.com/specimen/Inter). Weights: Regular, Medium, Semibold, Bold. The naira sign is included."),
             "internal": ([("Page title", "Helvetica Now Display Bold", "28 / 32, -0.01 em", "One per screen"), ("Big total", "Helvetica Now Display Bold", "24 / 29", "Overview figures"), ("Section title", "Helvetica Now Display Bold", "20 / 25", ""), ("Small title", "Helvetica Now Text Bold", "16 / 21", ""), ("Body", "Helvetica Now Text Regular", "14", "Default"), ("Button", "Helvetica Now Text Bold", "14, sentence case", "No letter-spacing")],
-                         "Two typefaces from the Helvetica Now family: Display (Medium, Bold) and Text (Regular, Medium, Bold). Commercially licensed and supplied by the design lead; not in the shared files. Helvetica or Arial is the stand-in.")}[k]
+                         "Two typefaces from the Helvetica Now family: Display (Medium, Bold) and Text (Regular, Medium, Bold). Commercially licensed and supplied by the marketing team lead; not in the shared files. Helvetica or Arial is the stand-in.")}[k]
     rows = [(f"<b>{a}</b>", b, c, d) for a, b, c, d in spec[0]]
     tb = table(rows, ["Style", "Typeface", "Size / leading (px)", "Notes"], ["20%", "32%", "24%", "24%"], T, 11)
     if k == "majeurs":
@@ -504,6 +511,49 @@ def dd_shape(T):
              (f'<div style="width:250px;font:11px Arial,sans-serif"><div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:8px"><b style="font-size:15px">Quotes</b>{in_btn("New quote")}</div>{in_card("Content", 250)}</div>', "Main action top-right of the page.", f'<div style="width:250px;font:11px Arial,sans-serif;display:flex;flex-direction:column;gap:6px"><div style="display:flex;justify-content:space-between"><b style="font-size:15px">Quotes</b>{in_btn("Export","secondary")}</div>{in_card("Content", 250)}<div>{in_btn("New quote")}</div></div>', "scatter main actions through the page."),
              (f'<div style="display:flex;gap:10px;align-items:flex-end">{in_card("<b>Light</b><div style='color:#514c47;margin-top:4px'>Card</div>", 100)}{in_card("<b>Dark</b><div style='color:#d8d4d0;margin-top:4px'>Card</div>", 100, 10, True)}</div>', "Design every screen in light and dark.", f'<div style="background:#14110e;border-radius:10px;padding:10px"><div style="width:100px;box-sizing:border-box;background:#14110e;border:1px solid #393530;border-radius:10px;padding:12px;font:12px Arial,sans-serif;color:#211d1a"><b>Quote</b><div style="margin-top:4px">MJ-1042</div></div></div>', "ship a screen that only works in one theme.")]
     return ("Shape and layout", title("Shape and layout: do and don't", "Corners, depth, spacing and page structure.", T) + '<div style="margin-top:20px"></div>' + pairs_grid(P, T, 2, 112), False)
+
+def dd_borders(T):
+    k = T["id"]
+    if k == "majeurs":
+        P = [(f'<div style="font:11px Arial,sans-serif;width:220px"><div style="padding:9px 0;border-bottom:1px solid #e2dddb">Dining chairs</div><div style="padding:9px 0;border-bottom:1px solid #e2dddb">Side tables</div><div style="padding:9px 0">Storage</div></div>', "Use a 1 px sand line (#E2DDDB) between rows and sections.",
+              f'<div style="font:11px Arial,sans-serif;width:220px;border:3px solid #000"><div style="padding:8px;border-bottom:3px solid #000">Dining chairs</div><div style="padding:8px;border-bottom:3px solid #000">Side tables</div><div style="padding:8px">Storage</div></div>', "frame everything in heavy black lines."),
+             (f'<div style="display:flex;gap:10px">{mj_btn("Learn more","outline")}{mj_btn("Add to cart")}</div>', "Use a 1 px black outline for the secondary button.",
+              f'<div style="display:flex;gap:10px"><span style="display:inline-flex;align-items:center;height:36px;padding:0 18px;font:700 12px Arial,sans-serif;letter-spacing:1px;text-transform:uppercase;border:4px solid #000;border-radius:18px;background:#fff">Learn more</span>{mj_btn("Add to cart")}</div>', "make outline buttons thick or rounded."),
+             (f'<div style="padding:5px;border-radius:0;outline:2px solid #b2902f;outline-offset:3px">{mj_btn("Add to cart")}</div>', "Use the gold outline only as the keyboard focus ring, offset from the element.",
+              f'<div style="display:flex;gap:10px">{mj_btn("Add to cart","gold")}<span style="display:inline-flex;align-items:center;height:36px;padding:0 14px;font:700 12px Arial,sans-serif;border:2px solid #b2902f">Sale</span></div>', "leave a gold border on anything as decoration."),
+             (prod("#f1eeed", 140, 70, "Product, no border"), "Let product photos sit on the sand backdrop with no border.",
+              f'<div style="border:4px solid #000;padding:6px;background:#fff">{prod("#f1eeed", 132, 60, "Product")}</div>', "put a border or frame around a product photo."),
+             (f'<div style="display:flex;gap:10px">{mj_card("<b style='font-size:11px'>Card</b>", w=100)}{mj_card("<b style='font-size:11px'>Card</b>", w=100)}</div>', "Keep every bordered shape square-cornered.",
+              f'<div style="display:flex;gap:10px">{mj_card("<b style='font-size:11px'>Card</b>", rounded=True, w=100)}{mj_card("<b style='font-size:11px'>Card</b>", rounded=True, w=100)}</div>', "round the corners of a bordered box."),
+             (f'<div style="width:200px;height:56px;background:#fff;display:flex;align-items:center;justify-content:center">{img("mj_black", 120)}</div>', "Leave the logo clean: the clear space is its only frame.",
+              f'<div style="border:3px solid #000;border-radius:50%;padding:12px 8px">{img("mj_black", 110)}</div>', "ring or box the logo.")]
+    elif k == "mande":
+        P = [(md_card("<b>Quote QT-1042</b><div style='color:#64748b;margin-top:4px'>Due Friday</div>", 14, 180), "Use a 1 px Line border (#E2E8F0) around cards and panels.",
+              f'<div style="width:180px;box-sizing:border-box;background:#fff;border:3px solid #08783e;border-left-width:8px;border-radius:14px;padding:12px;font:12px Inter,Arial,sans-serif"><b>Quote QT-1042</b><div style="color:#64748b;margin-top:4px">Due Friday</div></div>', "add thick coloured edges or coloured left stripes to cards."),
+             (md_field(w=200), "Give form fields a Slate edge (#64748B, 4.8:1).",
+              md_field(edge="#e2e8f0", w=200), "use the pale Line colour as a field edge (1.2:1)."),
+             (f'<div style="display:flex;flex-direction:column;gap:6px">{md_field(w=200)}</div>'.replace('border:1px solid #64748b', 'border:1px solid #08783e;box-shadow:0 0 0 3px #08783e55'), "Show focus with the soft green ring, separate from the border.",
+              md_field(edge="#64748b", w=200).replace('border:1px solid #64748b', 'outline:none;border:1px solid #64748b'), "remove the focus ring, or swap it for a thicker border."),
+             (f'<div style="width:180px;box-sizing:border-box;background:#e8f5ee;border:1px solid #08783e;border-radius:10px;padding:10px 12px;font:12px Inter,Arial,sans-serif"><b>Selected</b></div>', "Mark selection with a green tint and a 1 px green border.",
+              f'<div style="width:180px;box-sizing:border-box;background:#fff;border:4px solid #0ea255;border-radius:10px;padding:10px 12px;font:12px Inter,Arial,sans-serif"><b>Selected</b></div>', "mark selection with a thick saturated green border."),
+             (f'<div style="width:220px;font:11px Inter,Arial,sans-serif"><div style="display:grid;grid-template-columns:1fr 1fr;padding:7px 4px;border-bottom:1px solid #e2e8f0"><span>QT-1042</span><span>Open</span></div><div style="display:grid;grid-template-columns:1fr 1fr;padding:7px 4px;border-bottom:1px solid #e2e8f0"><span>QT-1043</span><span>Paid</span></div></div>', "Separate table rows with 1 px dividers.",
+              f'<div style="width:220px;font:11px Inter,Arial,sans-serif;border:1px solid #64748b;border-collapse:collapse"><div style="display:grid;grid-template-columns:1fr 1fr"><span style="padding:7px 4px;border:1px solid #64748b">QT-1042</span><span style="padding:7px 4px;border:1px solid #64748b">Open</span></div><div style="display:grid;grid-template-columns:1fr 1fr"><span style="padding:7px 4px;border:1px solid #64748b">QT-1043</span><span style="padding:7px 4px;border:1px solid #64748b">Paid</span></div></div>', "box every table cell."),
+             (f'<div style="width:200px;height:56px;background:#fff;display:flex;align-items:center;justify-content:center">{img("md_black", 120)}</div>', "Leave the logo clean: the clear space is its only frame.",
+              f'<div style="border:3px solid #08783e;border-radius:50%;padding:12px 8px">{img("md_black", 110)}</div>', "ring or box the logo.")]
+    else:
+        P = [(in_card("<b>Quote MJ-1042</b><div style='color:#514c47;margin-top:4px'>Adeyemi</div>", 180), "Use a 1 px Line border (#E8E6E3) on cards and dividers.",
+              f'<div style="width:180px;box-sizing:border-box;background:#fefdfd;border:3px solid #6e4022;border-radius:10px;padding:12px;font:12px Arial,sans-serif"><b>Quote MJ-1042</b><div style="color:#514c47;margin-top:4px">Adeyemi</div></div>', "use thick or coloured borders on cards."),
+             (in_field(w=200), "Use the Control edge (#857F79, 3.9:1) on fields and quiet buttons.",
+              in_field(edge="#e8e6e3", w=200), "use the Line colour as a field edge (1.2:1)."),
+             (f'<div style="padding:5px;border-radius:8px;outline:2px solid #6e4022;outline-offset:2px">{in_btn("Save")}</div>', "Show focus with a 2 px ring, offset from the element.",
+              f'<div style="display:flex;gap:10px">{in_btn("Save","gold")}<span style="display:inline-flex;align-items:center;height:36px;padding:0 14px;font:700 12px Arial,sans-serif;border:2px solid #b5933e;border-radius:6px">Draft</span></div>', "use brand gold as a border or highlight."),
+             (f'<div style="width:230px;font:11px Arial,sans-serif;border:1px solid #e8e6e3;border-radius:10px;overflow:hidden"><div style="display:grid;grid-template-columns:1fr 1fr;padding:7px 10px;border-bottom:1px solid #e8e6e3"><span>MJ-1042</span><span>Approved</span></div><div style="display:grid;grid-template-columns:1fr 1fr;padding:7px 10px"><span>MJ-1043</span><span>Draft</span></div></div>', "Separate table rows with horizontal dividers.",
+              f'<div style="width:230px;font:11px Arial,sans-serif"><div style="display:grid;grid-template-columns:1fr 1fr"><span style="padding:7px 10px;border:1px solid #857f79">MJ-1042</span><span style="padding:7px 10px;border:1px solid #857f79">Approved</span></div><div style="display:grid;grid-template-columns:1fr 1fr"><span style="padding:7px 10px;border:1px solid #857f79">MJ-1043</span><span style="padding:7px 10px;border:1px solid #857f79">Draft</span></div></div>', "draw a box around every table cell."),
+             (f'<div style="display:flex;gap:10px">{in_card("<b>Light</b>", 90)}{in_card("<b>Dark</b>", 90, 10, True)}</div>', "Use the dark-theme border (#393530) in dark mode.",
+              f'<div style="background:#14110e;padding:10px;border-radius:10px"><div style="width:100px;box-sizing:border-box;background:#14110e;border:1px solid #e8e6e3;border-radius:10px;padding:12px;font:12px Arial,sans-serif;color:#faf9f8"><b>Dark</b></div></div>', "reuse light-theme borders on dark backgrounds."),
+             (f'<div style="width:200px;height:56px;background:#faf9f8;display:flex;align-items:center;justify-content:center">{img("in_word_b", 120)}</div>', "Leave the logo clean: the clear space is its only frame.",
+              f'<div style="border:3px solid #6e4022;border-radius:50%;padding:12px 8px">{img("in_word_b", 110)}</div>', "ring or box the logo.")]
+    return ("Borders", title("Borders: do and don't", "Where lines belong, and one firm rule: never a border or ring around the logo.", T) + '<div style="margin-top:20px"></div>' + pairs_grid(P, T, 2, 80), False)
 
 def dd_buttons(T):
     k = T["id"]
@@ -557,9 +607,9 @@ def motion_video(T):
     bars = "".join(f'<div style="display:grid;grid-template-columns:200px 1fr 90px;gap:10px;align-items:center;font-size:11.5px;margin-bottom:5px"><span>{a}</span><div style="height:12px;background:#0001;border-radius:6px"><div style="width:{b/0.8*100:.0f}%;height:12px;background:{T["accent"] if k!="internal" else "#6e4022"};border-radius:6px"></div></div><span style="color:#444">{c}</span></div>' for a, b, c in rows)
     curve = ""
     if k == "majeurs":
-        curve = '<div style="display:flex;gap:16px;align-items:center;margin-top:8px"><svg width="110" height="110" viewBox="0 0 110 110" role="img" aria-label="Ease-out curve"><rect x="5" y="5" width="100" height="100" fill="none" stroke="#0003"/><path d="M5 105 C27 105 41 5 105 5" fill="none" stroke="#000" stroke-width="2.5"/></svg><div style="font-size:11.5px;line-height:1.5;color:#333"><b>One easing everywhere:</b> a smooth ease-out (fast start, soft landing), cubic-bezier .22, 1, .36, 1. In video software, use &ldquo;Ease Out&rdquo; or &ldquo;Easy Ease Out&rdquo;.</div></div>'
+        curve = '<div style="display:flex;gap:16px;align-items:center;margin-top:8px"><svg width="110" height="110" viewBox="0 0 110 110" role="img" aria-label="Ease in, ease out curve"><rect x="5" y="5" width="100" height="100" fill="none" stroke="#0003"/><path d="M5 105 C47 105 63 5 105 5" fill="none" stroke="#000" stroke-width="2.5"/></svg><div style="font-size:11.5px;line-height:1.5;color:#333"><b>One easing everywhere:</b> ease in, ease out: a gentle start, quickest in the middle, a soft landing (in code, ease-in-out). In video software use &ldquo;Easy Ease&rdquo; or &ldquo;Ease In and Out&rdquo;.</div></div>'
     else:
-        curve = small("Use a quick ease-out for every move in video and animation: fast start, soft landing. Simple fades and slides; no bounce, spin or looping motion.", 8)
+        curve = small("Use ease in, ease out for every move in video and animation: a gentle start, a soft landing (&ldquo;Easy Ease&rdquo; in most video software). Simple fades and slides; no bounce, spin or looping motion.", 8)
     # video mock-ups
     if k == "majeurs":
         endcard = f'<div style="aspect-ratio:16/9;background:#000;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:12px">{img("mj_white", 150)}<div style="font:300 11px Arial,sans-serif;color:#fff">We build for scale.</div></div>'
@@ -595,11 +645,11 @@ def checklist(T):
          "mande": ["One green main action per screen; red only for state.", "Corners follow the sizes on the shape page.", "Everything is Inter, in sentence case (table headers excepted).", "No slate text on grey, no orange or light-green text on white.", "Form fields have a visible edge and a visible focus ring.", "Money shows &#8358; with separators and is right-aligned in tables.", "Empty and error screens say what to do next.", "The right logo for the ground, with clear space, marks unaltered.", "The tagline reads We build for scale."],
          "internal": ["Exactly one brown main button on the screen.", "Every status has its word as well as its colour.", "Fields and quiet buttons have a clearly visible edge.", "The design works in both light and dark, using the paired colours.", "Gold and charcoal appear only in the logo.", "Records are in a table, summaries in cards; corners 6 and 10 px.", "Destructive actions use the red outline and confirm with the item named.", "Copy is short, uses the fixed status words, and &#8358; with separators.", "The tagline reads We build for scale."]}[k]
     items = "".join(f'<div style="display:flex;gap:10px;padding:8px 0;border-bottom:1px solid #0002;font-size:12px;line-height:1.45"><span style="width:14px;height:14px;border:1.5px solid #222;border-radius:3px;flex:none;margin-top:1px"></span><span>{t}</span></div>' for t in L)
-    nd = ["Print colours (CMYK or Pantone) for every colour in this guide.", "The minimum logo size for print, in millimetres.", "A photography and illustration style guide (lighting, angles, models, locations).", "Approved partner and co-branding lockups.", {"majeurs": "Web licences for Nordique Pro and Helvetica Neue, and who holds the font files.", "mande": "A proper favicon file (.ico) generated from the current SVG.", "internal": "Web licences for Helvetica Now, and the fixed list of workflow status words and colours."}[k]]
+    nd = ["Print is CMYK. Use the CMYK values in this guide as starting points, and always get a printed proof approved by the marketing team lead.", "No partner or co-branding logo lockups are approved for now. Do not create them.", "Never put a border, ring, outline, frame, circle or badge around any logo.", "All motion eases in and out (ease-in-out, &ldquo;Easy Ease&rdquo;).", {"majeurs": "Still open: web licences for Nordique Pro and Helvetica Neue, and who holds the font files.", "mande": "Nothing else is outstanding for Mande; ask the marketing team lead if a case is not covered.", "internal": "Still open: web licences for Helvetica Now, and the fixed list of workflow status words and colours."}[k]]
     ndl = "".join(f'<li style="margin-bottom:5px">{t}</li>' for t in nd)
-    first = ["Read this guide once, end to end.", "Get the logo files and fonts from the design lead.", "Build one practice layout using only the palette and type styles here.", "Run it against the checklist, then ask for a review before anything goes out."]
+    first = ["Read this guide once, end to end.", "Get the logo files and fonts from the marketing team lead.", "Build one practice layout using only the palette and type styles here.", "Run it against the checklist, then ask for a review before anything goes out."]
     fl = "".join(f'<li style="margin-bottom:5px">{t}</li>' for t in first)
-    return ("Checklist", title("Pre-flight checklist", "Run every piece of work through this list before it is shared.", T) + f'<div style="margin-top:14px">{items}</div>' + h2("Not yet defined", T, 22) + p("The brand owner still needs to decide or supply:", T, 11.5) + f'<ul style="margin:0 0 0 18px;padding:0;font-size:11.5px;line-height:1.5">{ndl}</ul>' + h2("Your first week", T, 18) + f'<ol style="margin:0 0 0 18px;padding:0;font-size:11.5px;line-height:1.5">{fl}</ol>', False)
+    return ("Checklist", title("Pre-flight checklist", "Run every piece of work through this list before it is shared.", T) + f'<div style="margin-top:14px">{items}</div>' + h2("Ground rules and open items", T, 22) + p("These apply to everything made for this brand:", T, 11.5) + f'<ul style="margin:0 0 0 18px;padding:0;font-size:11.5px;line-height:1.5">{ndl}</ul>' + h2("Your first week", T, 18) + f'<ol style="margin:0 0 0 18px;padding:0;font-size:11.5px;line-height:1.5">{fl}</ol>', False)
 
 # =====================================================================
 def build(T):
@@ -610,6 +660,7 @@ def build(T):
     pages.append(dd_colour(T))
     pages += dd_type(T)
     pages.append(dd_shape(T))
+    pages.append(dd_borders(T))
     pages.append(dd_buttons(T))
     pages.append(dd_voice(T))
     pages.append(motion_video(T))

@@ -26,13 +26,13 @@ function DialogPanel({ onClose, title, description, children, footer, className 
       className="mjs-overlay"
       onClick={onClose}
       initial={{ opacity: 0 }}
-      animate={{ opacity: 1, transition: { duration: 0.18, ease: "easeOut" } }}
-      exit={{ opacity: 0, transition: { duration: 0.15, ease: "easeIn" } }}
+      animate={{ opacity: 1, transition: { duration: 0.18, ease: "easeInOut" } }}
+      exit={{ opacity: 0, transition: { duration: 0.15, ease: "easeInOut" } }}
     >
       <motion.div
         initial={reduce ? false : { opacity: 0, scale: 0.96, y: 8 }}
-        animate={{ opacity: 1, scale: 1, y: 0, transition: { duration: 0.2, ease: "easeOut" } }}
-        exit={{ opacity: 0, scale: 0.98, y: 4, transition: { duration: 0.15, ease: "easeIn" } }}
+        animate={{ opacity: 1, scale: 1, y: 0, transition: { duration: 0.2, ease: "easeInOut" } }}
+        exit={{ opacity: 0, scale: 0.98, y: 4, transition: { duration: 0.15, ease: "easeInOut" } }}
         ref={ref}
         role="dialog"
         aria-modal="true"

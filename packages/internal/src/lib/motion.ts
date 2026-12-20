@@ -3,9 +3,9 @@ import { useReducedMotion } from "framer-motion";
 
 const INSTANT = { duration: 0 } as const;
 const SPRING = { type: "spring", stiffness: 380, damping: 32 } as const;
-const FADE = { duration: 0.18, ease: [0, 0, 0.2, 1] } as const;
-const OUT = { duration: 0.22, ease: [0, 0, 0.2, 1] } as const;
-const QUICK = { duration: 0.15, ease: [0, 0, 0.2, 1] } as const;
+const FADE = { duration: 0.18, ease: "easeInOut" } as const;
+const OUT = { duration: 0.22, ease: "easeInOut" } as const;
+const QUICK = { duration: 0.15, ease: "easeInOut" } as const;
 
 /** Shared transitions. Every one collapses to an instant change when the user prefers reduced motion. */
 export function useMotion() {

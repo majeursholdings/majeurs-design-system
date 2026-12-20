@@ -4,7 +4,7 @@
 
 This guide is for everyone who makes things that carry the Majeurs customer website and shop: the brand team, graphic designers, video editors and the web design team. It tells you how Majeurs looks, sounds and moves, with a clear list of what to do and what to avoid.
 
-> **How to read this guide.** Facts such as colours, typefaces, sizes and the logo come from the live Majeurs website. Anything marked ◇ is a proposed rule written for this guide, for the brand owner to confirm. Colours and logo diagrams are shown on the docs site (docs.majeursholdings.com/majeurs/brand).
+> **How to read this guide.** Facts such as colours, typefaces, sizes and the logo come from the live Majeurs website. Anything marked ◇ is a proposed rule written for this guide, for the marketing team lead to confirm. Colours and logo diagrams are shown on the docs site (docs.majeursholdings.com/majeurs/brand).
 
 ## 1. The brand at a glance
 
@@ -58,10 +58,11 @@ The website uses the logo about 104 px wide on mobile and 130 to 151 px wide on 
 | Scale it evenly, keeping the proportions. | Stretch, squash, rotate or outline it. |
 | Use the supplied files. | Retype the name, redraw it or recolour it gold. |
 | Leave the full clear space around it. | Crowd it with menu items, badges or text. |
+| Let the clear space protect the logo. | Put a border, ring, outline, frame, circle or badge around it. |
 
 ## 3. Colour
 
-Colours are given as HEX (for screens and video) and RGB. ◇ Print values (CMYK or Pantone) have not been defined yet, see section 12.
+Colours are given as HEX (for screens and video), RGB and CMYK (for print). Print is CMYK: the palette lists CMYK starting values converted from the screen colours. Get a printed proof from the printer and have the marketing team lead approve it before a print run.
 
 ### The palette
 
@@ -75,7 +76,7 @@ Text must be easy to read. The ratios below are the standard accessibility measu
 
 <!-- figure:pairings -->
 
-**Two pairings on the live site are below the standard:** white text on the WhatsApp green button (2.0:1) and white text on the gold hover state of black buttons (3.0:1). Recommendation for the brand owner: use black text on the WhatsApp green (10.6:1) and a darker brown-gold for the hover state. Until decided, do not use these pairings in new work.
+**Two pairings on the live site are below the standard:** white text on the WhatsApp green button (2.0:1) and white text on the gold hover state of black buttons (3.0:1). Recommendation for the marketing team lead: use black text on the WhatsApp green (10.6:1) and a darker brown-gold for the hover state. Until decided, do not use these pairings in new work.
 
 | Do | Don't |
 | --- | --- |
@@ -94,7 +95,7 @@ Majeurs uses two typefaces.
 | **Nordique Pro** | Regular | Headings, hero and dialog titles. |
 | **Helvetica Neue** | Light, Regular (Bold in buttons) | Everything else. |
 
-The fonts are commercially licensed, so they are supplied by the design lead and are not on this site or in the public files. If a font is missing, Helvetica or Arial is the stand-in. The naira sign (₦) does not exist in either typeface, so prices show it in Arial. That is expected.
+The fonts are commercially licensed, so they are supplied by the marketing team lead and are not on this site or in the public files. If a font is missing, Helvetica or Arial is the stand-in. The naira sign (₦) does not exist in either typeface, so prices show it in Arial. That is expected.
 
 ### Style sheet (desktop, in px)
 
@@ -121,7 +122,7 @@ On tablets headings drop to about 32 px, and on phones to 24 px.
 | Keep body copy at 16 px, light weight, on white. | Go below 14 px for reading text, or use light grey. |
 | Let the font fall back to Helvetica or Arial. | Swap in a different display typeface. |
 
-## 5. Shape, layout and photography
+## 5. Shape, layout and product images
 
 - **Corners are square.** Buttons, cards, boxes and dialogs have no rounding. Only avatars and small dots are round. Tables use a gentle 10 px corner.
 - **Flat, not shadowed.** Hierarchy comes from sand bands, thin sand lines and whitespace. Shadows appear only on layers that float above the page (menus, dialogs, drawers).
@@ -134,6 +135,19 @@ On tablets headings drop to about 32 px, and on phones to 24 px.
 | Keep every corner square. | Round corners "to soften" the look. |
 | Show products on the sand backdrop. | Put a product on a coloured or patterned backdrop. |
 | Use whitespace before adding a divider. | Fill every gap with decoration. |
+
+### Borders
+
+Borders in Majeurs are thin, square and quiet. Separation comes from sand bands and whitespace first, lines second.
+
+| Do | Don't |
+| --- | --- |
+| Use a 1 px sand line (`#E2DDDB`) between rows and sections. | Frame cards in heavy black or coloured lines. |
+| Use a 1 px black outline for the secondary (outline) button. | Make outline buttons thick or rounded. |
+| Use the gold outline only as the keyboard focus ring, offset from the element. | Leave a gold border on anything as decoration. |
+| Let product photos sit on the sand backdrop with no border. | Put a border or frame around a product photo. |
+| Keep every bordered shape square-cornered. | Round the corners of a bordered box. |
+
 
 ## 6. Buttons and screens in use
 
@@ -149,7 +163,7 @@ Buttons are square with a thin border, bold capitals and 1 px letter-spacing. Th
 
 ## 7. Motion (website, video and animation)
 
-Majeurs moves gently and quickly. Use one easing everywhere: a smooth **ease-out** (fast start, soft landing; the website uses cubic-bezier 0.22, 1, 0.36, 1).
+Majeurs moves gently and quickly. Use one easing everywhere: a smooth **ease in, ease out** (a gentle start, quickest in the middle, a soft landing; in code `ease-in-out`, cubic-bezier 0.42, 0, 0.58, 1).
 
 | Moment | Duration |
 | --- | --- |
@@ -194,7 +208,7 @@ These are proposed starting points, not yet confirmed rules.
 - **Logo on footage:** use a solid black or white band, or keep the logo in a calm area at sufficient size. Never place the logo over busy detail.
 - **Colour:** use the HEX/RGB values above in video and social. Do not eyeball colours.
 - **Titles:** Nordique Pro Regular for headlines, Helvetica Neue for supporting lines.
-- **Motion:** ease-out, about 0.3 s per move; cuts and simple fades over decorative transitions.
+- **Motion:** ease in, ease out ("Easy Ease" in most video software), about 0.3 s per move; cuts and simple fades over decorative transitions.
 
 ## 10. Accessibility for designers
 
@@ -216,14 +230,14 @@ These are proposed starting points, not yet confirmed rules.
 - [ ] The logo is the right colour for its background, with full clear space.
 - [ ] The tagline reads **We build for scale.**
 
-## 12. Not yet defined
+## 12. Open items and ground rules
 
-The brand owner still needs to decide or supply:
+- **Partners and co-branding:** no partner or co-branding logo lockups are approved for now. Do not create them; ask the marketing team lead.
+- **Questions, files and approvals:** the marketing team lead holds the logo files and fonts and approves new colours, logos and typefaces.
+- **Print:** values are CMYK starting points converted from screen colours; always proof before a run.
 
-- Print colours (CMYK, Pantone) for every colour above.
-- The minimum logo size for print, in millimetres.
-- A photography and illustration style guide (lighting, angles, models, locations).
-- Approved partner and co-branding lockups.
+Still to decide or supply:
+
 - Web licences for the typefaces, and who holds the font files.
 
 ## 13. For developers

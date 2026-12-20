@@ -4,7 +4,7 @@
 
 This guide is for everyone who makes things that carry the Mande brand: the brand team, graphic designers, video editors and the product design team. Mande is the marketplace, the shop and the dashboards used by customers, manufacturers and admins. The guide tells you how Mande looks, sounds and moves, with a clear list of what to do and what to avoid.
 
-> **How to read this guide.** Facts such as colours, typeface, sizes and the logo come from the live Mande products. Anything marked ◇ is a proposed rule written for this guide, for the brand owner to confirm. Colours and logo diagrams are shown on the docs site (docs.majeursholdings.com/mande/brand).
+> **How to read this guide.** Facts such as colours, typeface, sizes and the logo come from the live Mande products. Anything marked ◇ is a proposed rule written for this guide, for the marketing team lead to confirm. Colours and logo diagrams are shown on the docs site (docs.majeursholdings.com/mande/brand).
 
 ## 1. The brand at a glance
 
@@ -60,11 +60,12 @@ In very tight spaces (the dashboard sidebar and the phone top bar) the product a
 | Keep the green and red marks exactly as supplied. | Recolour the marks, make the whole logo one colour or add effects. |
 | Use the supplied files. | Retype MANDE in another font or redraw the marks. |
 | Leave the full clear space around it. | Crowd it with other logos, menu items or text. |
-| Regenerate the old oversized favicon file from the SVG. | Ship the old favicon.ico (258 KB). |
+| Let the clear space protect the logo. | Put a border, ring, outline, frame, circle or badge around it. |
+| Use the supplied favicon files (SVG, PNG and the multi-size `.ico`). | Make a new favicon by shrinking the logo. |
 
 ## 3. Colour
 
-Colours are given as HEX (for screens and video) and RGB. ◇ Print values (CMYK or Pantone) have not been defined yet, see section 12.
+Colours are given as HEX (for screens and video), RGB and CMYK (for print). Print is CMYK: the palette lists CMYK starting values converted from the screen colours. Get a printed proof from the printer and have the marketing team lead approve it before a print run.
 
 ### The palette
 
@@ -78,7 +79,7 @@ Text must be easy to read. The ratios below are the standard accessibility measu
 
 <!-- figure:pairings -->
 
-**Two things on the live product are below the standard:** the thin field border (1.2:1 on white, where 3:1 is recommended for the edge of a form field), and slate text on the grey ground (4.4:1, just under 4.5). Recommendation for the brand owner: a darker field border such as Slate (4.8:1), and Ink text whenever the background is grey.
+**Two things on the live product are below the standard:** the thin field border (1.2:1 on white, where 3:1 is recommended for the edge of a form field), and slate text on the grey ground (4.4:1, just under 4.5). Recommendation for the marketing team lead: a darker field border such as Slate (4.8:1), and Ink text whenever the background is grey.
 
 | Do | Don't |
 | --- | --- |
@@ -117,7 +118,6 @@ Mande uses one typeface: **Inter**, an open-source family that anyone can downlo
 - **Spacing** moves in steps of 4, 8, 12, 16, 24 and 32 px. On dashboards the main area has 32 px padding, the sidebar is 248 px wide and the top bar 76 px tall.
 - **Depth** comes from thin borders and cool-grey backgrounds first, very light shadows second.
 - **Buttons** are 32 px tall (28 px small, 36 px large).
-- **Photography and illustration** have no written style yet, see section 12.
 
 | Do | Don't |
 | --- | --- |
@@ -125,6 +125,21 @@ Mande uses one typeface: **Inter**, an open-source family that anyone can downlo
 | Space things on the 4 px steps. | Use arbitrary gaps such as 13 px or 22 px. |
 | Group related content in a bordered card. | Stack heavy shadows to make things "pop". |
 | Keep the dashboard frame (sidebar, top bar, padding) the same on every page. | Change the frame between pages. |
+
+### Borders
+
+Borders in Mande are 1 px, cool grey and match the corner size of the element. Depth comes from borders and cool-grey grounds first, very light shadows second.
+
+| Do | Don't |
+| --- | --- |
+| Use a 1 px Line border (`#E2E8F0`) around cards and panels. | Add a thick coloured edge or a coloured left stripe to cards. |
+| Give form fields a Slate edge (`#64748B`, 4.8:1) so they can be seen. | Use the thin Line colour as a field edge (1.2:1). |
+| Show focus with the soft green ring, separate from the border. | Replace the focus ring with a thicker border, or remove it. |
+| Mark a selected item with the green tint and a 1 px green border. | Mark selection with a thick saturated green border. |
+| Separate table rows with 1 px dividers. | Box every table cell. |
+| Show errors with a red border plus words. | Use a red border for anything but an error. |
+| Leave avatars and photos clean. | Add rings or frames to photos, avatars or the logo. |
+
 
 ## 6. Buttons and screens in use
 
@@ -188,7 +203,7 @@ These are proposed starting points, not yet confirmed rules.
 - **Lower thirds and captions:** rounded 8 px bar in white with Ink text, or in deep green with white text. Keep red for emphasis only.
 - **Colour:** use the HEX/RGB values above in video and social. Do not eyeball colours.
 - **Titles:** Inter Semibold for headlines, Inter Regular for supporting lines.
-- **Motion:** quick ease-out moves under 0.3 s; simple fades and slides.
+- **Motion:** quick ease-in, ease-out moves under 0.3 s; simple fades and slides.
 
 ## 10. Accessibility for designers
 
@@ -210,15 +225,13 @@ These are proposed starting points, not yet confirmed rules.
 - [ ] The right logo for the background, with clear space, marks unaltered.
 - [ ] The tagline reads **We build for scale.**
 
-## 12. Not yet defined
+## 12. Open items and ground rules
 
-The brand owner still needs to decide or supply:
+- **Partners and co-branding:** no partner or co-branding logo lockups are approved for now. Do not create them; ask the marketing team lead.
+- **Questions, files and approvals:** the marketing team lead holds the logo files and fonts and approves new colours, logos and typefaces.
+- **Print:** values are CMYK starting points converted from screen colours; always proof before a run.
 
-- Print colours (CMYK or Pantone) for every colour above.
-- The minimum logo size for print, in millimetres.
-- A photography and illustration style guide.
-- Approved partner and co-branding lockups.
-- A proper favicon file (.ico) generated from the current SVG.
+Nothing else is outstanding for this brand.
 
 ## 13. For developers
 

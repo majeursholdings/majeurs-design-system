@@ -25,7 +25,7 @@ See the **Platforms** card for all three side by side, and the Button, Table and
 - **Two fonts.** Nordique Pro (`display`) for headings, Helvetica Neue (`sans`) for everything else. Both ship in `fonts/`.
 - **Flat.** No shadows are defined in the system. Hierarchy comes from sand bands, 1px sand borders and whitespace.
 - **Layout.** Boxed at `container-site` (1440px) with 10px mobile and 20px desktop gutters. Breakpoints follow Elementor: tablet 768px, desktop 1025px.
-- **Motion.** One easing, `cubic-bezier(0.22, 1, 0.36, 1)`; colour transitions 300 to 350ms, image zoom 700ms.
+- **Motion.** One easing, ease in and out (`ease-in-out`); colour transitions 300 to 350ms, image zoom 700ms.
 
 ## Component inventory
 
@@ -138,7 +138,7 @@ Rules of thumb: customer-facing surfaces never use the internal brown; the inter
 All are in the **Favicons** asset group.
 
 - **Majeurs:** `favicon.ico` (16/32/48), `icon.png` 200px, `apple-icon.png` 180px. Black M on white.
-- **Mande:** SVG source (`#0ea255` green, `#c83b38` red), 84px PNG, and the shop's 16px `favicon.ico`. The `mande-frontend` `favicon.ico` is 258 KB, which is far too heavy for a favicon; regenerate it from the SVG.
+- **Mande:** SVG source (`#0ea255` green, `#c83b38` red), 84px PNG, the shop's 16px `favicon.ico`, and the multi-size `mande-favicon.ico` from `mande-frontend`.
 - **Internal tool:** 32px `favicon.ico`, plus `logo-icon.svg` and black/white PNG marks.
 
 ## Fonts

@@ -12,7 +12,7 @@ export function useMotionPrefs() {
   return {
     reduce,
     spring: reduce ? INSTANT : SPRING,
-    fade: (reduce ? INSTANT : { duration: 0.18, ease: "easeOut" }) as Transition,
-    fast: (reduce ? INSTANT : { duration: 0.15, ease: "easeOut" }) as Transition,
+    fade: (reduce ? INSTANT : { duration: 0.18, ease: "easeInOut" }) as Transition,
+    fast: (reduce ? INSTANT : { duration: 0.15, ease: "easeInOut" }) as Transition,
   };
 }

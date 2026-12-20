@@ -4,7 +4,7 @@
 
 This guide is for everyone who designs or produces material for the Majeurs Sales and Production workflow tool: the brand team, graphic designers, video editors (training and onboarding videos) and the product design team. The tool is used only by staff, for quotes, clients, job cards, inventory, purchasing and pricing, on desktop and on phones. The guide tells you how it looks, sounds and moves, with a clear list of what to do and what to avoid.
 
-> **How to read this guide.** Facts such as colours, typefaces, sizes and the logo come from the live tool. Anything marked ◇ is a proposed rule written for this guide, for the brand owner to confirm. Colours and logo diagrams are shown on the docs site (docs.majeursholdings.com/internal/brand).
+> **How to read this guide.** Facts such as colours, typefaces, sizes and the logo come from the live tool. Anything marked ◇ is a proposed rule written for this guide, for the marketing team lead to confirm. Colours and logo diagrams are shown on the docs site (docs.majeursholdings.com/internal/brand).
 
 ## 1. The brand at a glance
 
@@ -61,10 +61,11 @@ The tool uses the mark about 36 px wide in the collapsed sidebar and the wordmar
 | Let the wordmark take the text colour so it works in the dark theme. | Fix the wordmark to black or white regardless of the theme. |
 | Use the white mark on very dark backgrounds. | Put the charcoal-and-grey mark on a dark brown fill. |
 | Use the supplied files. | Recolour the mark, add gold fills or any effects. |
+| Let the clear space protect the logo. | Put a border, ring, outline, frame, circle or badge around it. |
 
 ## 3. Colour
 
-Colours are given as HEX (for screens and video) and RGB. ◇ Print values (CMYK or Pantone) have not been defined yet, see section 12.
+Colours are given as HEX (for screens and video), RGB and CMYK (for print). Print is CMYK: the palette lists CMYK starting values converted from the screen colours. Get a printed proof from the printer and have the marketing team lead approve it before a print run.
 
 Every colour in the tool has a light-theme and a dark-theme value. Always use the matching pair, never invert a colour by hand.
 
@@ -110,7 +111,7 @@ The tool uses two typefaces from the Helvetica Now family.
 | **Helvetica Now Display** | Medium, Bold | Page titles, section titles, totals, dialog titles. |
 | **Helvetica Now Text** | Regular, Medium, Bold | Body, labels, forms, buttons. |
 
-The fonts are commercially licensed, so they are supplied by the design lead and are not on this site or in the public files. If a font is missing, Helvetica or Arial is the stand-in.
+The fonts are commercially licensed, so they are supplied by the marketing team lead and are not on this site or in the public files. If a font is missing, Helvetica or Arial is the stand-in.
 
 ### Style sheet (in px)
 
@@ -137,7 +138,7 @@ The fonts are commercially licensed, so they are supplied by the design lead and
 - **Spacing:** 24 px between blocks on a page; 20 px inside cards; 20 × 24 px inside side panels.
 - **Density:** prefer tables and lists for records, and cards for summaries. Keep row heights compact and consistent.
 - **Phones:** the same design works on phones. Navigation moves into a slide-in panel and tables scroll or collapse into rows.
-- **Imagery:** the tool is almost entirely interface; there is no photography or illustration style yet, see section 12.
+- **Imagery:** the tool is almost entirely interface; it uses very little photography or illustration.
 
 | Do | Don't |
 | --- | --- |
@@ -145,6 +146,20 @@ The fonts are commercially licensed, so they are supplied by the design lead and
 | Use tables for records and cards for summaries. | Turn every list into large cards. |
 | Keep one page frame: header, content stack, 24 px gaps. | Change the frame between pages. |
 | Put the main action top-right of the page or in the dialog footer. | Scatter main actions through the page. |
+
+### Borders
+
+Borders in the tool are hairlines. They organise dense screens without adding noise, and they change colour in the dark theme.
+
+| Do | Don't |
+| --- | --- |
+| Use a 1 px Line border (`#E8E6E3`; dark theme `#393530`) on cards, tables and dividers. | Use thick or coloured borders on cards. |
+| Use the Control edge (`#857F79`, 3.9:1) on fields and secondary buttons. | Use the Line colour for a field edge (1.2:1). |
+| Separate table rows with horizontal dividers. | Draw a box around every table cell. |
+| Show focus with a 2 px ring, offset from the element. | Use brand gold as a border or highlight. |
+| Use the dark-theme border colours in dark mode. | Reuse light-theme borders on dark backgrounds. |
+| Leave logos, avatars and photos clean. | Add rings or frames around them. |
+
 
 ## 6. Buttons and screens in use
 
@@ -219,7 +234,7 @@ These are proposed starting points, not yet confirmed rules.
 - **Callouts on screen recordings:** a brown outline or brown number badge. Never gold.
 - **Lower thirds and captions:** Dark card colour with white text, or Card colour with Text colour.
 - **Colour:** use the HEX/RGB values above. Do not eyeball colours.
-- **Motion:** quick ease-out moves under 0.3 s.
+- **Motion:** quick ease-in, ease-out moves under 0.3 s.
 
 ## 10. Accessibility for designers
 
@@ -242,13 +257,14 @@ These are proposed starting points, not yet confirmed rules.
 - [ ] Copy is short, uses the fixed status words, and ₦ with separators.
 - [ ] The tagline reads **We build for scale.**
 
-## 12. Not yet defined
+## 12. Open items and ground rules
 
-The brand owner still needs to decide or supply:
+- **Partners and co-branding:** no partner or co-branding logo lockups are approved for now. Do not create them; ask the marketing team lead.
+- **Questions, files and approvals:** the marketing team lead holds the logo files and fonts and approves new colours, logos and typefaces.
+- **Print:** values are CMYK starting points converted from screen colours; always proof before a run.
 
-- Print colours (CMYK or Pantone) for every colour above.
-- The minimum logo size for print, in millimetres.
-- A photography, illustration and icon style guide.
+Still to decide or supply:
+
 - A fixed list of workflow status words and their colours (the list in section 8 is a proposal).
 - Web licences for Helvetica Now, and who holds the font files.
 

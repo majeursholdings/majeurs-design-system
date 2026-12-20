@@ -70,7 +70,7 @@ Assets are in `packages/tokens/assets/favicons`: `mande-logo-black.svg`, `mande-
 - Use the black logo on light backgrounds and the white logo on dark green (the shop header).
 - The `Logo` component inlines the SVG (`<Logo variant="white" />`) or renders the letter-spaced text wordmark (`<Logo format="text" />`, used by the sidebar, mobile topbar and shop header).
 - Do not recolour the green and red marks or add effects.
-- The `mande-frontend` `favicon.ico` is 258 KB; regenerate it from the SVG.
+- `mande-favicon.ico` (from `mande-frontend`) is the multi-size icon; it is large (258 KB) because it carries a 256 px image.
 
 ## Components (36)
 
@@ -201,6 +201,6 @@ or scope it to a subtree: `<div data-theme="mande">...</div>`. Components read `
 3. **Input height.** The legacy preview rendered Mande inputs at 44px; the product source (`ui/input.tsx`) is 32px. This system follows the source.
 4. **Switch colour.** On is red (`secondary-700`), not green. Kept from the source.
 5. **Status colours.** `StatusBadge` uses Tailwind amber, blue and indigo for those tones, outside the brand palette.
-6. **Heavy favicon.** `mande-frontend/favicon.ico` is 258 KB.
+6. **Large favicon.** `mande-favicon.ico` is 258 KB because it carries a 256 px image; the SVG is the lighter choice for browsers.
 7. **Hard-coded palette in earlier previews.** The Tailwind scales were hard-coded; they are now variables in `base.css`.
 8. **Fonts.** Inter is loaded from Google Fonts in the products; this package does not ship it.

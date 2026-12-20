@@ -30,8 +30,8 @@ function SheetPanel({ onClose, title, side, children, className }: Omit<SheetPro
       className={["mjs-overlay", "mjs-overlay--sheet", `mjs-overlay--${side}`].join(" ")}
       onClick={onClose}
       initial={{ opacity: 0 }}
-      animate={{ opacity: 1, transition: { duration: 0.2, ease: "easeOut" } }}
-      exit={{ opacity: 0, transition: { duration: 0.2, ease: "easeIn" } }}
+      animate={{ opacity: 1, transition: { duration: 0.2, ease: "easeInOut" } }}
+      exit={{ opacity: 0, transition: { duration: 0.2, ease: "easeInOut" } }}
     >
       <motion.aside
         ref={ref}
@@ -43,7 +43,7 @@ function SheetPanel({ onClose, title, side, children, className }: Omit<SheetPro
         onClick={(e) => e.stopPropagation()}
         initial={reduce ? false : from(side)}
         animate={{ ...rest, transition: { type: "spring", stiffness: 380, damping: 32 } }}
-        exit={{ ...from(side), transition: { duration: 0.22, ease: "easeIn" } }}
+        exit={{ ...from(side), transition: { duration: 0.22, ease: "easeInOut" } }}
       >
         <div className="mjs-sheet__head">
           <h3 id={`${uid}-t`}>{title}</h3>

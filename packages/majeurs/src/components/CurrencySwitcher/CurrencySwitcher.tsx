@@ -44,13 +44,13 @@ export function CurrencySwitcher({ currency = "NGN", options = DEFAULTS, default
           {cur.flag}
         </span>
         <span className="mjs-cur__code">{cur.code}</span>
-        <motion.svg className="mjs-cur__chev" initial={false} animate={{ rotate: open ? 180 : 0 }} transition={{ duration: 0.15, ease: "easeOut" }} width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+        <motion.svg className="mjs-cur__chev" initial={false} animate={{ rotate: open ? 180 : 0 }} transition={{ duration: 0.15, ease: "easeInOut" }} width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
           <path d="m6 9 6 6 6-6" />
         </motion.svg>
       </button>
       <AnimatePresence>
       {open ? (
-        <motion.ul key="list" id={uid} className="mjs-cur__list" style={{ transformOrigin: "top right" }} initial={{ opacity: 0, scale: 0.97, y: -4 }} animate={{ opacity: 1, scale: 1, y: 0, transition: { duration: 0.15, ease: "easeOut" } }} exit={{ opacity: 0, scale: 0.97, y: -4, transition: { duration: 0.1, ease: "easeIn" } }}>
+        <motion.ul key="list" id={uid} className="mjs-cur__list" style={{ transformOrigin: "top right" }} initial={{ opacity: 0, scale: 0.97, y: -4 }} animate={{ opacity: 1, scale: 1, y: 0, transition: { duration: 0.15, ease: "easeInOut" } }} exit={{ opacity: 0, scale: 0.97, y: -4, transition: { duration: 0.1, ease: "easeInOut" } }}>
           {options.map((c) => (
             <li key={c.code}>
               <a

@@ -10,7 +10,7 @@ Majeurs Holdings has three brands that people see, each with its own full guide.
 | **Mande** | The marketplace, the shop and the manufacturer, admin and super-admin dashboards. |
 | **Internal tool** | The staff-only Sales and Production workflow tool. |
 
-> **How to read the rules.** Colours, sizes, typefaces, corner radii and motion are taken from the live products. Rules marked ◇ are proposals written for these guides (clear space, proportions, example copy) and are for the brand owner to confirm.
+> **How to read the rules.** Colours, sizes, typefaces, corner radii and motion are taken from the live products. Rules marked ◇ are proposals written for these guides (clear space, proportions, example copy) and are for the marketing team lead to confirm.
 
 ## 1. One company, three personalities
 
@@ -36,7 +36,7 @@ The three brands are deliberately different, because they serve different people
 | Something a shopper sees: home page, catalogue, product, cart, checkout, blog, a campaign or video for the Majeurs shop | **Majeurs** |
 | A marketplace, shop or dashboard for customers, manufacturers or admins, and their videos and social posts | **Mande** |
 | A screen, guide or training video for staff who run quotes, jobs, inventory, purchasing or pricing | **Internal tool** |
-| Something that fits none of these | Ask the brand owner before inventing a fourth look. |
+| Something that fits none of these | Ask the marketing team lead before inventing a fourth look. |
 
 ## 3. Rules that apply to all three
 
@@ -44,9 +44,9 @@ The three brands are deliberately different, because they serve different people
 2. **Never mix brands in one piece of work.** A screen, poster or video belongs to one brand. Do not borrow a button, colour or corner style from another.
 3. **Use the exact colours.** Copy the HEX or RGB values from each guide. Never match a colour by eye or sample it from a screenshot.
 4. **Naira first.** Money is written with ₦ and thousands separators (₦2,450,000), never NGN or N.
-5. **Accessibility floor.** Text meets a 4.5:1 contrast ratio (3:1 for very large text). Focus is always visible. Colour never carries meaning alone. Animation has a still alternative.
+5. **Accessibility floor.** Text meets a 4.5:1 contrast ratio (3:1 for very large text). Focus is always visible. Colour never carries meaning alone. Animation eases in and out and has a still alternative.
 6. **One main action.** Each section (Majeurs) or screen (Mande, Internal tool) has one main button.
-7. **Respect the font licences.** Nordique Pro, Helvetica Neue and Helvetica Now are commercially licensed and are supplied by the design lead; they are not on this site. Inter (Mande) is open source.
+7. **Respect the font licences.** Nordique Pro, Helvetica Neue and Helvetica Now are commercially licensed and are supplied by the marketing team lead; they are not on this site. Inter (Mande) is open source.
 8. **Logos are used as supplied.** The right colour for the background, with clear space; never stretched, recoloured, rotated or given effects.
 
 ## 4. Shared do and don't
@@ -64,7 +64,7 @@ The three brands are deliberately different, because they serve different people
 
 ## 5. Known gaps to resolve
 
-These come from measuring the live products. Each brand guide explains them; the brand owner decides.
+These come from measuring the live products. Each brand guide explains them; the marketing team lead decides.
 
 | Brand | Finding | Suggested decision |
 | --- | --- | --- |
@@ -72,15 +72,17 @@ These come from measuring the live products. Each brand guide explains them; the
 | Mande | The thin field border (`#e2e8f0`) is 1.2:1 against white; 3:1 is recommended for the edge of a form field. Slate text on the grey ground is 4.4:1. | A field border of at least 3:1 (for example `#64748b`); Ink text on grey grounds. |
 | All | Web licences for Helvetica Neue and Helvetica Now are unconfirmed; Nordique Pro is licensed up to 10,000 page views a month. | Confirm licences before the fonts go on a public site. |
 
-## 6. Not yet defined for any brand
+## 6. Ground rules for all three
 
-- Print colours (CMYK or Pantone) and print minimum logo sizes.
-- Photography and illustration style.
-- Co-branding and partner lockups.
+- Print is CMYK. The guides list CMYK starting values converted from the screen colours; always get a printed proof and the marketing team lead's approval before a run.
+- No partner or co-branding logo lockups are approved for now. Do not create them.
+- Never put a border, ring, outline, frame, circle or badge around any logo. Clear space protects it.
+- All motion eases in and out (ease-in-out, "Easy Ease" in most video software).
+- Questions, logo files and fonts: the marketing team lead.
 
 ## 7. Governance
 
-- ◇ A brand owner approves new colours, new logo versions and new typefaces; everyone else uses what exists.
+- ◇ A marketing team lead approves new colours, new logo versions and new typefaces; everyone else uses what exists.
 - Each guide is versioned with the design system (v1.0).
 
 ## 8. For developers
