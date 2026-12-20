@@ -75,7 +75,6 @@ These come from measuring the live products. Each brand guide explains them; the
 ## 6. Ground rules for all three
 
 - Print is CMYK. The guides list CMYK starting values converted from the screen colours; always get a printed proof and the marketing team lead's approval before a run.
-- No partner or co-branding logo lockups are approved for now. Do not create them.
 - Never put a border, ring, outline, frame, circle or badge around any logo. Clear space protects it.
 - All motion eases in and out (ease-in-out, "Easy Ease" in most video software).
 - Questions, logo files and fonts: the marketing team lead.

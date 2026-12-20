@@ -259,7 +259,6 @@ These are proposed starting points, not yet confirmed rules.
 
 ## 12. Open items and ground rules
 
-- **Partners and co-branding:** no partner or co-branding logo lockups are approved for now. Do not create them; ask the marketing team lead.
 - **Questions, files and approvals:** the marketing team lead holds the logo files and fonts and approves new colours, logos and typefaces.
 - **Print:** values are CMYK starting points converted from screen colours; always proof before a run.
 
