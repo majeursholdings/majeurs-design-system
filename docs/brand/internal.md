@@ -2,7 +2,7 @@
 
 **We build for scale.**
 
-This guide is for everyone who designs or produces material for the Majeurs Sales and Production workflow tool: the brand team, graphic designers, video editors (training and onboarding videos) and the product design team. The tool is used only by staff, for quotes, clients, job cards, inventory, purchasing and pricing, on desktop and on phones. The guide tells you how it looks, sounds and moves, with a clear list of what to do and what to avoid.
+This guide is for everyone who designs or produces material for the Majeurs Quote automation tool: the brand team, graphic designers, video editors (training and onboarding videos) and the product design team. The tool is used only by staff, for quotes, clients, job cards, inventory, purchasing and pricing, on desktop and on phones. The guide tells you how it looks, sounds and moves, with a clear list of what to do and what to avoid.
 
 > **How to read this guide.** Facts such as colours, typefaces, sizes and the logo come from the live tool. Anything marked ◇ is a proposed rule written for this guide, for the marketing team lead to confirm. Colours and logo diagrams are shown on the docs site (docs.majeursholdings.com/internal/brand).
 

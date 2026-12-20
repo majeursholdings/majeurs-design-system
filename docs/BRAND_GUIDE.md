@@ -8,7 +8,7 @@ Majeurs Holdings has three brands that people see, each with its own full guide.
 | --- | --- |
 | **Majeurs** | The customer website and shop. |
 | **Mande** | The marketplace, the shop and the manufacturer, admin and super-admin dashboards. |
-| **Internal tool** | The staff-only Sales and Production workflow tool. |
+| **Internal tool** | The staff-only Quote automation tool. |
 
 > **How to read the rules.** Colours, sizes, typefaces, corner radii and motion are taken from the live products. Rules marked ◇ are proposals written for these guides (clear space, proportions, example copy) and are for the marketing team lead to confirm.
 
