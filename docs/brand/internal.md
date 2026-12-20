@@ -277,11 +277,6 @@ These are proposed starting points, not yet confirmed rules.
 - **Questions, files and approvals:** the marketing team lead holds the logo files and fonts and approves new colours, logos and typefaces.
 - **Print:** values are CMYK starting points converted from screen colours; always proof before a run.
 
-Still to decide or supply:
-
-- A fixed list of workflow status words and their colours (the list in section 8 is a proposal).
-- Web licences for Helvetica Now, and who holds the font files.
-
 ## 13. For developers
 
 Build instructions, installation and the component library are in the Internal tool system document (`docs/internal.md`) and at docs.majeursholdings.com/internal.
