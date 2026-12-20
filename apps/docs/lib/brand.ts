@@ -46,7 +46,7 @@ const CONFIG: Record<string, Config> = {
       sizes: [{ px: 101, label: "Smallest allowed" }, { px: 120, label: "Sidebar and header" }, { px: 180, label: "Large" }, { px: 260, label: "Hero and print" }] }],
     backgrounds: [
       { name: "White", hex: "#ffffff", use: "light" }, { name: "Mist", hex: "#f0f4f2", use: "light" },
-      { name: "Mande green", hex: "#08783e", use: "dark" }, { name: "Deep green", hex: "#0c4d2b", use: "dark" }, { name: "Mist dark", hex: "#1d2522", use: "dark" },
+      { name: "Deep green", hex: "#0c4d2b", use: "dark" }, { name: "Mist dark", hex: "#1d2522", use: "dark" }, { name: "Ink", hex: "#171717", use: "dark" },
     ],
     downloads: [
       { label: "Logo, black lettering (for light backgrounds)", file: "/brand/mande/logo-black.svg", kind: "SVG" },

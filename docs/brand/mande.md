@@ -56,7 +56,7 @@ In very tight spaces (the dashboard sidebar and the phone top bar) the product a
 
 | Do | Don't |
 | --- | --- |
-| Use black lettering on white or mist, white lettering on the greens or dark grounds. | Put the black logo on dark green, or the white logo on light grey. |
+| Use black lettering on white or mist, white lettering on deep green or dark grounds (not on the bright Mande green, where the marks lose contrast). | Put the black logo on dark green, or the white logo on light grey. |
 | Keep the green and red marks exactly as supplied. | Recolour the marks, make the whole logo one colour or add effects. |
 | Use the supplied files. | Retype MANDE in another font or redraw the marks. |
 | Leave the full clear space around it. | Crowd it with other logos, menu items or text. |
@@ -185,7 +185,7 @@ These are proposed starting points, not yet confirmed rules.
 
 - **End card:** white or green background, logo centred with full clear space, the tagline "We build for scale." in Inter Medium beneath.
 - **On green or dark footage:** use the white-lettering logo. Keep the logo in a calm area, or on a solid band, at sufficient size.
-- **Lower thirds and captions:** rounded 8 px bar in white with Ink text, or in Mande green with white text. Keep red for emphasis only.
+- **Lower thirds and captions:** rounded 8 px bar in white with Ink text, or in deep green with white text. Keep red for emphasis only.
 - **Colour:** use the HEX/RGB values above in video and social. Do not eyeball colours.
 - **Titles:** Inter Semibold for headlines, Inter Regular for supporting lines.
 - **Motion:** quick ease-out moves under 0.3 s; simple fades and slides.
