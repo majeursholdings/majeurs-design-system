@@ -250,10 +250,6 @@ These are proposed starting points, not yet confirmed rules.
 - **Questions, files and approvals:** the marketing team lead holds the logo files and fonts and approves new colours, logos and typefaces.
 - **Print:** values are CMYK starting points converted from screen colours; always proof before a run.
 
-Still to decide or supply:
-
-- Web licences for the typefaces, and who holds the font files.
-
 ## 13. For developers
 
 Build instructions, installation and the component library are in the Majeurs system document (`docs/majeurs.md`) and at docs.majeursholdings.com/majeurs.
