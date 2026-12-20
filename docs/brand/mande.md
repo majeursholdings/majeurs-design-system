@@ -1,146 +1,163 @@
-# Mande brand guide (customer platform)
+# Mande brand guide
 
 **We build for scale.**
 
-This guide covers Mande: the marketplace, the shop and the manufacturer, admin and super-admin dashboards. It describes how the brand looks, sounds and behaves, with rules you can check a design against. It is standalone. Tokens, components and install steps are in the Mande system document (`docs/mande.md`); this guide is about using them well.
+This guide is for everyone who makes things that carry the Mande brand: the brand team, graphic designers, video editors and the product design team. Mande is the marketplace, the shop and the dashboards used by customers, manufacturers and admins. The guide tells you how Mande looks, sounds and moves, with a clear list of what to do and what to avoid.
 
-> **How to read the rules.** Everything stated as a fact (hex values, sizes, fonts, radii, motion) is read from the shipped tokens and components. Rules marked ◇ are guidance written for this guide (clear space, colour proportions, copy examples) and are for the brand owner to confirm.
+> **How to read this guide.** Facts such as colours, typeface, sizes and the logo come from the live Mande products. Anything marked ◇ is a proposed rule written for this guide, for the brand owner to confirm. Colours and logo diagrams are shown on the docs site (docs.majeursholdings.com/mande/brand).
 
 ## 1. The brand at a glance
 
 | | |
 | --- | --- |
 | Personality | Clear, capable, calm. A tool people rely on to run their work. |
-| Look | White and cool-grey surfaces, one confident green, a deep red for state. Rounded and light. |
+| Look | White and cool-grey surfaces, one confident green, a deep red for state. Soft rounded corners. |
 | Sound | Plain, helpful and direct. Sentence case. |
 | Tagline | **We build for scale.** |
-| Surfaces | Public website, shop (header, footer, product cards), manufacturer, admin and super-admin dashboards. |
+| Where it appears | The public website, the shop, and the manufacturer, admin and super-admin dashboards. |
 
 Three ideas hold the brand together:
 
-1. **Green leads, red answers.** Green is the action: buttons, links, focus. Red marks state: the active tab, the selected row, an "on" switch, an unread dot.
-2. **Rounded and calm.** Corners are soft (8 to 18px) and surfaces are quiet: 1px borders, cool-grey grounds, very light shadows.
+1. **Green leads, red answers.** Green is the action: buttons, links, focus. Red shows state: the active tab, the selected row, a switch that is on, an unread dot.
+2. **Rounded and calm.** Corners are soft, surfaces are quiet: thin borders, cool-grey grounds, very light shadows.
 3. **Sentence case.** Buttons, labels and headings are written the way you would say them.
 
 ## 2. Logo
 
-- The logo comes in two single-colour versions: black for light backgrounds and white for dark green (the shop header). The favicon carries the green and red marks.
-- The `Logo` component inlines the SVG (`<Logo variant="white" />`) or renders the letter-spaced text wordmark (`<Logo format="text" />`) in the sidebar, mobile top bar and shop header.
-- Favicon mark colours: green `#0ea255` and red `#c83b38`. They belong to the favicon only; do not use them as UI colours.
-- ◇ Clear space: keep free space around the logo equal to the height of the mark. ◇ Do not use it smaller than 24px tall.
-- Favicons: `mande-favicon.svg`, `mande-favicon-84.png`, and `mande-shop-favicon-16.png` for the shop.
+The Mande logo has two parts: a **green and red mark** and the **MANDE lettering**. The lettering comes in black (for light backgrounds) and off-white (for dark backgrounds). The green and red marks never change.
+
+### Download the logo files
+
+<!-- figure:downloads -->
+
+### Which logo on which background
+
+Use the **black-lettering** logo on light backgrounds and the **white-lettering** logo on dark backgrounds. These are the approved backgrounds.
+
+<!-- figure:logo-backgrounds -->
+
+### Clear space
+
+<!-- figure:logo-clearspace -->
+
+◇ The clear-space rule is a proposal; the other logo rules are taken from how the logo is used in the product.
+
+### Size
+
+<!-- figure:logo-sizes -->
+
+The product uses the logo about 120 px wide in the sidebar and shop header. ◇ Never use it smaller than 101 px wide (24 px tall) on screen.
+
+In very tight spaces (the dashboard sidebar and the phone top bar) the product also uses a plain **MANDE** text wordmark in letter-spaced Inter ExtraBold. Use it only there, not as a replacement for the logo in marketing.
+
+### Logo mistakes to avoid
+
+<!-- figure:logo-misuse -->
 
 | Do | Don't |
 | --- | --- |
-| Use the black logo on white or mist, the white logo on dark green. | Put the black logo on dark green or the white logo on light grey. |
-| Keep the logo single-colour and the favicon marks green and red exactly as supplied. | Recolour the logo or favicon, or add effects. |
-| Use the text wordmark in tight spaces (sidebar, mobile). | Typeset the name yourself in another font. |
-| Regenerate the `.ico` from the SVG. | Ship the old oversized `favicon.ico`. |
+| Use black lettering on white or mist, white lettering on the greens or dark grounds. | Put the black logo on dark green, or the white logo on light grey. |
+| Keep the green and red marks exactly as supplied. | Recolour the marks, make the whole logo one colour or add effects. |
+| Use the supplied files. | Retype MANDE in another font or redraw the marks. |
+| Leave the full clear space around it. | Crowd it with other logos, menu items or text. |
+| Regenerate the old oversized favicon file from the SVG. | Ship the old favicon.ico (258 KB). |
 
 ## 3. Colour
 
-### Palette
+Colours are given as HEX (for screens and video) and RGB. ◇ Print values (CMYK or Pantone) have not been defined yet, see section 12.
 
-| Role | Token | Value | Use |
-| --- | --- | --- | --- |
-| Primary | `primary` | `#08783e` | Primary buttons, selected date, focus ring, links. |
-| Primary hover | `primary-hover` | `#08783e` at 80% | Hover fill. |
-| Tint | `accent` / green 50 | `#ebf8f0` | Soft green behind selected or active items. |
-| Green scale | 500 / 700 / 900 | `#34a96c` / `#08783e` / `#0c4d2b` | Illustration and depth; 700 is the brand green. |
-| Secondary | `secondary` | `#8c3232` | Secondary button, "on" state, active tab underline, unread dot. |
-| Error | `destructive` | `#dc2626` | Errors, invalid fields. |
-| Warning | warning 600 | `#d97706` | Warning badges and icons. |
-| Text | `foreground` | `#171717` | Body text. |
-| Secondary text | `muted-foreground` | `#64748b` | Supporting text, placeholders. |
-| Surface | `background` / `surface` | `#ffffff` | Page and cards. |
-| Ground | `muted` | `#f4f5f6` | Table header, hover, skeleton. |
-| Mist | mist 100 / 950 | `#f0f4f2` / `#1d2522` | Cool-grey ground and deep ink. |
-| Line | `border` | `#e2e8f0` | 1px borders. |
-| Favicon only | logo green / red | `#0ea255` / `#c83b38` | The favicon marks. |
+### The palette
 
-◇ Proportions on a typical screen: white and grey about 80%, green about 12%, red about 3%, other 5%.
+<!-- figure:palette -->
 
-### Contrast (measured)
+◇ **Proportions** on a typical screen: white and grey about 80%, green about 12%, red about 3%, other about 5%.
 
-| Pair | Ratio | Verdict |
-| --- | --- | --- |
-| Text `#171717` on white | 17.9 | Use freely. |
-| White on red `#8c3232` | 8.0 | Secondary buttons. |
-| White on green `#08783e` | 5.6 | Primary buttons. |
-| Green on tint `#ebf8f0` | 5.1 | Selected items. |
-| Muted text on white | 4.8 | Supporting text (AA). |
-| White on error red | 4.8 | Error buttons and badges. |
-| **Muted text on `#f4f5f6`** | **4.4** | **Just under AA for body text; use the foreground colour on grey grounds.** |
-| **Warning orange on white** | **3.2** | **Fails for text; use as an icon or badge fill with dark text.** |
-| **Light green `#34a96c` on white** | **3.0** | **Fails for text; illustration only.** |
-| **Border `#e2e8f0` on white** | **1.2** | **Decorative divider only; fields need a stronger edge (see below).** |
+### Readable colour pairings
 
-◇ Field edges: input borders carry meaning (this is a field), so WCAG asks for 3:1 against the surface. The shipped field border is 1.2:1. Recommendation for the brand owner: a field border of at least 3:1 (for example `#64748b`, 4.8:1), keeping the lighter border for cards and dividers.
+Text must be easy to read. The ratios below are the standard accessibility measure (WCAG): **4.5:1 or more** is good for normal text, **3:1** is the minimum for very large text. Anything lower is for decoration only.
+
+<!-- figure:pairings -->
+
+**Two things on the live product are below the standard:** the thin field border (1.2:1 on white, where 3:1 is recommended for the edge of a form field), and slate text on the grey ground (4.4:1, just under 4.5). Recommendation for the brand owner: a darker field border such as Slate (4.8:1), and Ink text whenever the background is grey.
 
 | Do | Don't |
 | --- | --- |
-| Make the main action green; one primary per view. | Make the main action red, or use two green buttons side by side. |
-| Use red only to mark state: active, on, unread. | Use red as decoration or for error (errors use the error red). |
-| Use the green tint for selected rows and active items. | Fill large areas with saturated green. |
-| Put text on the foreground, muted or white-on-green pairings above. | Put muted text on a grey ground, or orange text on white. |
-| Use the favicon green and red only in the favicon. | Reuse the favicon green or red as button colours. |
-| Stay inside the Mande palette. | Introduce new accent colours (blue links, purple tags). |
+| Make the main action green, one per screen. | Make the main action red, or put two green buttons side by side. |
+| Use red only to show state: active, on, unread. | Use red as decoration, or for errors (errors have their own red). |
+| Use the green tint behind selected rows and active items. | Fill large areas with saturated green. |
+| Put Ink or white text on the pairings above. | Put slate text on grey, or orange or light-green text on white. |
+| Keep the logo green and red for the logo and favicon. | Reuse them as button or chart colours. |
+| Stay inside the Mande palette. | Introduce new accent colours such as blue links or purple tags. |
 
 ## 4. Typography
 
-| Use | Family | Weights |
-| --- | --- | --- |
-| Everything | **Inter** | 400, 500, 600, 700 (800 for the wordmark) |
+Mande uses one typeface: **Inter**, an open-source family that anyone can download and use freely. Weights used: Regular, Medium, Semibold and Bold; ExtraBold for the MANDE text wordmark only. The naira sign (₦) is included.
 
-Body 14/1.5; buttons 14/500; table headers 12/600 uppercase; headings 20 to 24/600; stat numbers 24/600. Money is set in naira (`₦`); Inter covers the sign.
+### Style sheet (in px)
 
-Inter is not shipped with the tokens. The host app loads it (for example with `next/font/google`) and maps it to `--font-mande-sans`; without it the stack falls back to the system UI font. Inter is licensed under the SIL Open Font License, so it can be self-hosted.
-
-| Do | Don't |
-| --- | --- |
-| Use sentence case for buttons, labels and headings. | Uppercase buttons or headings (table headers are the one exception). |
-| Use 600 for headings and 500 for buttons. | Use 800 outside the wordmark, or mix in a second font. |
-| Keep body copy at 14px or larger. | Set body text below 12px. |
-| Right-align money and numbers in tables. | Left-align figures, or drop the ₦. |
-
-## 5. Shape, spacing and layout
-
-- **Radii:** 8px buttons, fields and calendar days; 10px toolbars, tables, popovers; 12px dialogs; 14px job and product cards; 18px overview and error cards; full for avatars and badges.
-- **Spacing steps:** 4, 8, 12, 16, 24, 32px. Dashboard main area pads 32px; sidebar is 248px; top bar is 76px.
-- **Depth:** 1px borders and mist grounds first, very light shadows second.
-- **Heights:** buttons are 32px (small 28px, large 36px).
+| Style | Weight | Size / line spacing | Notes |
+| --- | --- | --- | --- |
+| Heading | Semibold | 20 to 24 | Page and card titles. |
+| Body | Regular | 14 / 21 | Default text. |
+| Button | Medium | 14 | Sentence case. |
+| Table header | Semibold | 12, capitals | The one place capitals are used. |
+| Big number | Semibold | 24 | Figures on overview cards. |
+| Text wordmark | ExtraBold | letter-spaced | MANDE in the sidebar and phone top bar. |
 
 | Do | Don't |
 | --- | --- |
-| Use the radius that matches the element (8 for controls, 10 for panels, 14 to 18 for cards). | Use one big radius everywhere, or square corners. |
-| Space on the 4px scale. | Use arbitrary gaps such as 13px or 22px. |
+| Write buttons, labels and headings in sentence case. | Use capitals for buttons or headings (table headers are the exception). |
+| Use Semibold for headings and Medium for buttons. | Use ExtraBold outside the wordmark, or mix in a second typeface. |
+| Keep reading text at 14 px or larger. | Set body text below 12 px. |
+| Right-align money and figures in tables, with ₦ and separators. | Left-align figures or drop the ₦. |
+
+## 5. Shape, layout and imagery
+
+- **Corners are soft, and the softness depends on the size of the thing.** Buttons and fields 8 px; tables, toolbars and popovers 10 px; dialogs 12 px; job and product cards 14 px; large overview cards 18 px; avatars and badges fully round.
+- **Spacing** moves in steps of 4, 8, 12, 16, 24 and 32 px. On dashboards the main area has 32 px padding, the sidebar is 248 px wide and the top bar 76 px tall.
+- **Depth** comes from thin borders and cool-grey backgrounds first, very light shadows second.
+- **Buttons** are 32 px tall (28 px small, 36 px large).
+- **Photography and illustration** have no written style yet, see section 12.
+
+| Do | Don't |
+| --- | --- |
+| Match the corner size to the element: 8 for controls, 10 for panels, 14 to 18 for cards. | Use one big corner everywhere, or square corners. |
+| Space things on the 4 px steps. | Use arbitrary gaps such as 13 px or 22 px. |
 | Group related content in a bordered card. | Stack heavy shadows to make things "pop". |
-| Keep dashboard pages consistent: sidebar, top bar, 32px padding. | Change the dashboard frame between pages. |
+| Keep the dashboard frame (sidebar, top bar, padding) the same on every page. | Change the frame between pages. |
 
-## 6. Buttons and controls
+## 6. Buttons and screens in use
 
-32px tall, 8px radius, 14px/500, sentence case, 10px side padding, 6px icon gap. Variants: **primary** (green), **secondary** (red), **outline** (white with border), **ghost** (transparent). Disabled is 50% opacity. Focus is a 3px green ring at 50% (a 2px red-tinted ring on dashboard navigation).
+Buttons are 32 px tall with 8 px corners, in sentence case. The main button is green; the red button is the secondary; there is also an outline button (white with a border) and a quiet text-only button. A disabled button is shown at half strength. Keyboard focus is a soft green ring.
+
+<!-- figure:in-use -->
 
 | Do | Don't |
 | --- | --- |
 | Label buttons with a verb: Save changes, Add product. | Use "OK", "Submit" or "Click here". |
-| Use outline or ghost for the less important action. | Style the cancel action as primary. |
+| Use outline or text-only for the less important action. | Style the cancel action as the main button. |
 | Keep the focus ring visible. | Remove outlines for looks. |
-| Use red `secondary` for state, not the default action. | Use the secondary button as a general second CTA. |
+| Use the red button only for state-related secondary actions. | Use the red button as a general second call to action. |
 
-## 7. Motion
+## 7. Motion (product, video and animation)
 
-Light and quick: fades and small slides, springs for sheets and dialogs, a sliding underline for tabs. Transitions and pulses switch off under `prefers-reduced-motion`.
+Mande moves lightly: fades and small slides, a springy entrance for side panels and dialogs, and a sliding underline for tabs. Everything is short.
+
+| Moment | Duration |
+| --- | --- |
+| Hover, colour change | 0.15 to 0.2 s ◇ |
+| Menus, popovers, panels, dialogs | under 0.3 s |
+| Tab underline sliding | about 0.25 s ◇ |
 
 | Do | Don't |
 | --- | --- |
-| Animate open, close and selection change. | Animate on load or loop decoratively. |
-| Keep it short (under 300ms for UI). | Delay a close or block input during motion. |
-| Respect reduced motion. | Ignore the user's setting. |
+| Animate open, close and selection change. | Animate on load, or loop decoratively. |
+| Keep it under 0.3 s for interface. | Delay a close or block input during motion. |
+| Provide a still version for people who prefer reduced motion. | Ignore the viewer's reduced-motion setting. |
 
 ## 8. Voice and tone
 
-**Plain, helpful, direct.** Mande is used to get work done, so say what is happening and what to do next. ◇ Address the person as "you"; refer to the platform as "Mande".
+**Plain, helpful, direct.** Mande is used to get work done, so say what is happening and what to do next. ◇ Say "you" for the person and "Mande" for the platform.
 
 | Instead of | Write ◇ |
 | --- | --- |
@@ -150,47 +167,59 @@ Light and quick: fades and small slides, springs for sheets and dialogs, a slidi
 | "No data" | "No jobs yet. Create your first job to get started." |
 | "Congratulations!!!" | "Job created." |
 
-Rules:
-
-- **Sentence case** everywhere; no exclamation marks in system messages.
-- **Empty states** say what the area is for and give the next action.
+- **Sentence case** everywhere, and no exclamation marks in system messages.
+- **Empty screens** say what the area is for and give the next action.
 - **Errors** say what happened and how to fix it, without blame.
-- **Money** uses ₦ with separators: ₦2,450,000.
-- The tagline is **We build for scale.**
+- **Money** shows ₦ with separators: ₦2,450,000.
+- The tagline is **We build for scale.** with the full stop.
 
 | Do | Don't |
 | --- | --- |
 | Name the object: "Delete this job". | Use vague pronouns: "Delete this?". |
 | Confirm success briefly: "Job created." | Celebrate routine actions. |
-| Say why something is disabled. | Leave a disabled control unexplained. |
+| Say why something is disabled. | Leave a disabled button unexplained. |
 
-## 9. Accessibility
+## 9. Using the brand in video, social and print ◇
 
-- Text meets 4.5:1 (3:1 for large text); use the contrast table.
-- Focus is always visible: 3px green ring at 50% on controls, 2px red-tinted ring on dashboard navigation.
-- Real `button`, `a`, labelled fields; dialogs and sheets trap focus, close on Escape and restore focus; tabs, menus and the calendar are keyboard operable.
-- Colour never carries meaning alone: status badges and errors also carry text or an icon.
-- Motion respects `prefers-reduced-motion`.
+These are proposed starting points, not yet confirmed rules.
 
-## 10. Quick checklist
+- **End card:** white or green background, logo centred with full clear space, the tagline "We build for scale." in Inter Medium beneath.
+- **On green or dark footage:** use the white-lettering logo. Keep the logo in a calm area, or on a solid band, at sufficient size.
+- **Lower thirds and captions:** rounded 8 px bar in white with Ink text, or in Mande green with white text. Keep red for emphasis only.
+- **Colour:** use the HEX/RGB values above in video and social. Do not eyeball colours.
+- **Titles:** Inter Semibold for headlines, Inter Regular for supporting lines.
+- **Motion:** quick ease-out moves under 0.3 s; simple fades and slides.
 
-Before a Mande screen ships, check that:
+## 10. Accessibility for designers
 
-- [ ] One green primary action per view; red is used only for state.
-- [ ] Corners follow the radius scale (8 / 10 / 12 / 14 / 18).
-- [ ] Everything is Inter, sentence case (table headers excepted).
-- [ ] No muted text on grey, no orange or light-green text on white.
-- [ ] Fields have a visible edge and a visible focus ring.
+- Text and background must meet the ratios in section 3.
+- Never rely on colour alone. A status needs a word or an icon, not just a colour.
+- Always keep a visible focus state (a green ring on fields and buttons).
+- Provide captions on video and alternative text for important images.
+- Offer reduced motion where animation is used.
+
+## 11. Pre-flight checklist
+
+- [ ] One green main action per screen; red only for state.
+- [ ] Corners follow the sizes in section 5.
+- [ ] Everything is Inter, in sentence case (table headers excepted).
+- [ ] No slate text on grey, no orange or light-green text on white.
+- [ ] Form fields have a visible edge and a visible focus ring.
 - [ ] Money shows ₦ with separators and is right-aligned in tables.
-- [ ] Empty and error states say what to do next.
-- [ ] The right logo variant is on the right background, unaltered.
+- [ ] Empty and error screens say what to do next.
+- [ ] The right logo for the background, with clear space, marks unaltered.
+- [ ] The tagline reads **We build for scale.**
 
-## 11. Assets
+## 12. Not yet defined
 
-| Asset | File |
-| --- | --- |
-| Logo, black | `mande-logo-black.svg` |
-| Logo, white | `mande-logo-white.svg` |
-| Favicon | `mande-favicon.svg`, `mande-favicon-84.png` |
-| Shop favicon | `mande-shop-favicon-16.png` |
-| Tokens | `tokens/mande.css` (`npx majeurs-ds init mande`) |
+The brand owner still needs to decide or supply:
+
+- Print colours (CMYK or Pantone) for every colour above.
+- The minimum logo size for print, in millimetres.
+- A photography and illustration style guide.
+- Approved partner and co-branding lockups.
+- A proper favicon file (.ico) generated from the current SVG.
+
+## 13. For developers
+
+Build instructions, installation and the component library are in the Mande system document (`docs/mande.md`) and at docs.majeursholdings.com/mande.

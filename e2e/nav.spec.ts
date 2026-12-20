@@ -93,7 +93,7 @@ for (const s of SYSTEMS) {
     await page.goto(`/${s.id}/brand`);
     const f = GUIDE_FACTS[s.id];
     await expect(page.getByRole("heading", { level: 1 })).toHaveText(f.h1);
-    for (const t of f.mustHave) await expect(page.locator(".doc")).toContainText(t);
+    for (const t of f.mustHave) await expect(page.locator(".doc")).toContainText(t, { ignoreCase: true });
     await expect(page.locator(".doc table").filter({ hasText: "Do" }).filter({ hasText: "Don't" }).first()).toBeVisible();
     expect(await page.locator(".doc table").filter({ hasText: "Don't" }).count()).toBeGreaterThanOrEqual(5);
     await expect(page.locator(".doc")).toContainText("We build for scale.");
@@ -110,16 +110,66 @@ for (const s of SYSTEMS) {
 test("combined brand guide links to all three guides and compares them", async ({ page }) => {
   await page.goto("/brand");
   for (const s of SYSTEMS) await expect(page.locator(`a[href="/${s.id}/brand"]`).first()).toBeVisible();
-  await expect(page.locator(".doc")).toContainText("Choosing the right system");
+  await expect(page.locator(".doc")).toContainText("Choosing the right brand");
   await expect(page.locator(".doc")).toContainText("Known gaps");
   await page.locator('a[href="/mande/brand"]').first().click();
   await expect(page.getByRole("heading", { level: 1 })).toHaveText("Mande brand guide");
 });
 
-test("brand guide code samples keep their angle brackets, and hex values get swatches", async ({ page }) => {
-  await page.goto("/mande/brand");
-  await expect(page.locator(".doc code", { hasText: '<Logo variant="white" />' })).toBeVisible();
-  const chips = page.locator(".doc code.hex i.chip");
-  expect(await chips.count()).toBeGreaterThan(10);
-  expect(await chips.first().evaluate((el) => getComputedStyle(el).backgroundColor)).not.toBe("rgba(0, 0, 0, 0)");
+// The guides are written for designers: no developer vocabulary outside the final "For developers" pointer.
+const DEV_TERMS = ["npx ", "npm ", "token", "CSS", "prefix", "mjs-", "mjm-", "mji-", "<Logo", "props", "variant=", "component"];
+for (const path of ["/majeurs/brand", "/mande/brand", "/internal/brand", "/brand"]) {
+  test(`${path}: written for designers, not developers`, async ({ page }) => {
+    await page.goto(path);
+    const html = await page.locator(".doc").innerHTML();
+    const text = await page.locator(".doc").innerText();
+    // drop the "For developers" section and the figures' own markup
+    const body = text.split(/\n\s*(?:\d+\.\s*)?For developers/)[0];
+    for (const t of DEV_TERMS) expect(body, `${path} mentions "${t}"`).not.toContain(t);
+    expect(html).not.toContain("<Logo");
+  });
+}
+
+for (const s of SYSTEMS) {
+  test(`${s.id}: brand guide shows real logo artwork, clear space, sizes, misuse and colour figures`, async ({ page }) => {
+    await page.goto(`/${s.id}/brand`);
+    // every image in a figure actually loads
+    await page.waitForLoadState("networkidle");
+    const broken = await page.locator(".doc img").evaluateAll((imgs) => (imgs as HTMLImageElement[]).filter((i) => !i.complete || i.naturalWidth === 0).map((i) => i.getAttribute("src")));
+    expect(broken, "broken images").toEqual([]);
+    expect(await page.locator(".bf-tile:not(.bf-bad)").count()).toBeGreaterThanOrEqual(4); // approved backgrounds
+    await expect(page.locator(".bf-clear svg").first()).toBeVisible(); // clear-space diagram
+    expect(await page.locator(".bf-size").count()).toBeGreaterThanOrEqual(3); // sizes at actual size
+    expect(await page.locator(".bf-bad").count()).toBe(8); // misuse examples
+    expect(await page.locator(".bf-swwrap").count()).toBeGreaterThanOrEqual(10); // palette swatches
+    await expect(page.locator(".bf-sw").first()).toContainText(/HEX #[0-9A-F]{6}/);
+    await expect(page.locator(".bf-sw").first()).toContainText(/RGB \d+, \d+, \d+/);
+    expect(await page.locator(".bf-pair").count()).toBeGreaterThanOrEqual(8); // computed contrast pairings
+    await expect(page.locator(".bf-pair figcaption").first()).toContainText(/\d+\.\d:1/);
+    // downloadable logo files
+    const links = await page.locator(".bf-dl a").evaluateAll((as) => as.map((a) => (a as HTMLAnchorElement).getAttribute("href")));
+    expect(links.length).toBeGreaterThanOrEqual(5);
+    for (const href of links) expect((await page.request.get(href!)).status(), href!).toBe(200);
+    // buttons in use, live
+    await expect(page.locator("iframe.bf-frame")).toHaveAttribute("src", new RegExp(`/demo/${s.id}/`));
+    // no font files among brand downloads
+    for (const href of links) expect(href).not.toMatch(/\.(woff2?|otf|ttf)$/i);
+  });
+}
+
+test("computed contrast matches known WCAG values", async ({ page }) => {
+  await page.goto("/majeurs/brand");
+  const row = (label: string) => page.locator(".bf-pair", { hasText: label }).first().locator("figcaption");
+  await expect(row("Black on White")).toContainText("21.0:1");
+  await expect(row("White on WhatsApp green")).toContainText("Fails");
+});
+
+test("logo SVGs are served and contain no fonts", async ({ request }) => {
+  for (const f of ["majeurs/logo-black.svg", "majeurs/logo-white.svg", "mande/logo-black.svg", "mande/logo-white.svg", "internal/mark.svg", "internal/wordmark-black.svg"]) {
+    const r = await request.get(`/brand/${f}`);
+    expect(r.status(), f).toBe(200);
+    const body = await r.text();
+    expect(body).toContain("<svg");
+    expect(body).not.toMatch(/@font-face|font-family/);
+  }
 });

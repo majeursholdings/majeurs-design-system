@@ -1,0 +1,113 @@
+{
+  "majeurs": {
+    "title": "Majeurs",
+    "palettes": [
+      { "title": "Brand colours", "swatches": [
+        { "name": "Black", "hex": "#000000", "role": "Buttons, headings, footer block. The main brand colour." },
+        { "name": "White", "hex": "#ffffff", "role": "Page background; text on black." },
+        { "name": "Ink", "hex": "#1f252c", "role": "Body text." },
+        { "name": "Charcoal", "hex": "#4d4d4d", "role": "Secondary text and captions." },
+        { "name": "Sand", "hex": "#e2dddb", "role": "Section bands, borders, dividers, product image backdrop (at 50%)." },
+        { "name": "Linen", "hex": "#f4f1ea", "role": "Striped rows in long tables." },
+        { "name": "Cream", "hex": "#f7e9c5", "role": "Highlight panels and selected text." },
+        { "name": "Gold", "hex": "#b2902f", "role": "Accent: reacts on hover, focus and link hover. Never a resting fill." },
+        { "name": "Gold muted", "hex": "#7a6a3f", "role": "Small labels above headings (eyebrows)." },
+        { "name": "Bronze", "hex": "#695006", "role": "Text links." },
+        { "name": "Brown", "hex": "#53390b", "role": "Trade programme band and brown buttons." },
+        { "name": "Night", "hex": "#16181b", "role": "Footer bottom bar." }
+      ]},
+      { "title": "Functional colours", "swatches": [
+        { "name": "WhatsApp green", "hex": "#25d366", "role": "The Buy on WhatsApp button only." },
+        { "name": "Alert red", "hex": "#d9534f", "role": "Errors and the cart badge." },
+        { "name": "Grey", "hex": "#aaaaaa", "role": "Disabled elements and footer links on dark. Never for text on white." }
+      ]}
+    ],
+    "pairings": [
+      ["Black", "White"], ["White", "Black"], ["Ink", "White"], ["Charcoal", "White"], ["Bronze", "White"], ["Gold muted", "White"],
+      ["White", "Brown"], ["Sand", "Night"], ["Gold", "Black"], ["Black", "WhatsApp green"],
+      ["Gold", "White"], ["Grey", "White"], ["White", "WhatsApp green"], ["White", "Alert red"]
+    ]
+  },
+  "mande": {
+    "title": "Mande",
+    "palettes": [
+      { "title": "Brand colours", "swatches": [
+        { "name": "Mande green", "hex": "#08783e", "role": "Main action colour: primary buttons, links, selected date, focus." },
+        { "name": "Deep green", "hex": "#0c4d2b", "role": "Depth and dark green surfaces." },
+        { "name": "Mid green", "hex": "#34a96c", "role": "Illustration and charts. Not for text." },
+        { "name": "Green tint", "hex": "#ebf8f0", "role": "Soft background behind selected or active items." },
+        { "name": "Mande red", "hex": "#8c3232", "role": "State colour: secondary button, active tab, switch on, unread dot." }
+      ]},
+      { "title": "Neutrals", "swatches": [
+        { "name": "Ink", "hex": "#171717", "role": "Body text." },
+        { "name": "Slate", "hex": "#64748b", "role": "Supporting text and placeholders." },
+        { "name": "White", "hex": "#ffffff", "role": "Page and cards." },
+        { "name": "Grey ground", "hex": "#f4f5f6", "role": "Table header, hover, loading placeholders." },
+        { "name": "Mist", "hex": "#f0f4f2", "role": "Cool grey ground behind dashboards." },
+        { "name": "Mist dark", "hex": "#1d2522", "role": "Deep ink on mist grounds." },
+        { "name": "Line", "hex": "#e2e8f0", "role": "1px borders and dividers." }
+      ]},
+      { "title": "Status and logo", "swatches": [
+        { "name": "Error red", "hex": "#dc2626", "role": "Errors and invalid fields." },
+        { "name": "Warning orange", "hex": "#d97706", "role": "Warning badges and icons." },
+        { "name": "Logo green", "hex": "#0ea255", "role": "The green mark in the logo and favicon only." },
+        { "name": "Logo red", "hex": "#c83b38", "role": "The red mark in the logo and favicon only." },
+        { "name": "Logo black", "hex": "#0a0b0a", "role": "Lettering in the black logo." },
+        { "name": "Logo off-white", "hex": "#f2f2f7", "role": "Lettering in the white logo." }
+      ]}
+    ],
+    "pairings": [
+      ["Ink", "White"], ["White", "Mande red"], ["White", "Mande green"], ["Mande green", "Green tint"], ["Slate", "White"], ["White", "Error red"],
+      ["Slate", "Grey ground"], ["Warning orange", "White"], ["Mid green", "White"], ["Line", "White"]
+    ]
+  },
+  "internal": {
+    "title": "Internal tool",
+    "palettes": [
+      { "title": "Light theme", "swatches": [
+        { "name": "Brown", "hex": "#6e4022", "role": "The one primary button per screen; links and accent text." },
+        { "name": "Brown deep", "hex": "#502a10", "role": "Primary button on hover." },
+        { "name": "Page", "hex": "#faf9f8", "role": "Warm off-white page background." },
+        { "name": "Card", "hex": "#fefdfd", "role": "Cards, fields and table bodies." },
+        { "name": "Text", "hex": "#211d1a", "role": "Body text and headings." },
+        { "name": "Text secondary", "hex": "#514c47", "role": "Supporting text." },
+        { "name": "Text tertiary", "hex": "#69645d", "role": "Placeholders and captions." },
+        { "name": "Soft fill", "hex": "#f4f2f1", "role": "Table header band, quiet hover." },
+        { "name": "Line", "hex": "#e8e6e3", "role": "Hairline dividers." },
+        { "name": "Control edge", "hex": "#857f79", "role": "Edge of fields and secondary buttons." },
+        { "name": "Selected tint", "hex": "#ffefe6", "role": "Background behind active items." },
+        { "name": "Focus", "hex": "#a97150", "role": "Focus outline." }
+      ]},
+      { "title": "Status colours (light)", "swatches": [
+        { "name": "Success text", "hex": "#005e28", "role": "Delivered, paid, complete (on Success tint)." },
+        { "name": "Success tint", "hex": "#e4f9e8", "role": "Success background." },
+        { "name": "Warning text", "hex": "#674600", "role": "In progress, awaiting (on Warning tint)." },
+        { "name": "Warning tint", "hex": "#fff1db", "role": "Warning background." },
+        { "name": "Danger text", "hex": "#8f141b", "role": "Cancelled, failed, errors (on Danger tint)." },
+        { "name": "Danger tint", "hex": "#ffeeed", "role": "Danger background." },
+        { "name": "Info text", "hex": "#004f8a", "role": "Shipped, notes (on Info tint)." },
+        { "name": "Info tint", "hex": "#eaf4ff", "role": "Info background." }
+      ]},
+      { "title": "Dark theme", "swatches": [
+        { "name": "Dark page", "hex": "#14110e", "role": "Near-black page background." },
+        { "name": "Dark card", "hex": "#211d1a", "role": "Cards, fields and table bodies." },
+        { "name": "Dark text", "hex": "#faf9f8", "role": "Body text and headings." },
+        { "name": "Dark text secondary", "hex": "#d8d4d0", "role": "Supporting text." },
+        { "name": "Dark text tertiary", "hex": "#aea8a2", "role": "Placeholders and captions." },
+        { "name": "Dark line", "hex": "#393530", "role": "Dividers and soft fills." },
+        { "name": "Light brown", "hex": "#d19c7d", "role": "Primary button and accents on dark." },
+        { "name": "Light brown hover", "hex": "#f1ccb7", "role": "Primary button on hover." }
+      ]},
+      { "title": "Logo artwork only", "swatches": [
+        { "name": "Charcoal", "hex": "#373435", "role": "Brand charcoal. Artwork only." },
+        { "name": "Gold", "hex": "#b5933e", "role": "Brand gold. Artwork only, never a fill or text colour." }
+      ]}
+    ],
+    "pairings": [
+      ["Text", "Page"], ["White", "Brown"], ["Text secondary", "Page"], ["Text tertiary", "Card"], ["Brown", "Selected tint"], ["Control edge", "Card"],
+      ["Success text", "Success tint"], ["Warning text", "Warning tint"], ["Danger text", "Danger tint"], ["Info text", "Info tint"],
+      ["Dark text", "Dark page"], ["Dark page", "Light brown"], ["Dark text tertiary", "Dark card"],
+      ["Line", "Card"], ["Gold", "White"]
+    ]
+  }
+}

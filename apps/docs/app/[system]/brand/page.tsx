@@ -1,5 +1,6 @@
 import { notFound } from "next/navigation";
-import { META, SYSTEM_IDS, readDoc, renderDoc, type SystemId } from "@/lib/registry";
+import { META, SYSTEM_IDS, readDoc, type SystemId } from "@/lib/registry";
+import { renderBrandDoc } from "@/lib/brand";
 
 export function generateStaticParams() { return SYSTEM_IDS.map((system) => ({ system })); }
 
@@ -19,7 +20,7 @@ export default async function BrandPage({ params }: { params: Promise<{ system: 
     <div className="wrap">
       <p className="muted">{m.surface}</p>
       <h1>{m.title} brand guide</h1>
-      <div className="doc" dangerouslySetInnerHTML={{ __html: renderDoc(md) }} />
+      <div className="doc" dangerouslySetInnerHTML={{ __html: renderBrandDoc(md, system) }} />
     </div>
   );
 }
