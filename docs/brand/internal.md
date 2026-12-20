@@ -63,6 +63,21 @@ The tool uses the mark about 36 px wide in the collapsed sidebar and the wordmar
 | Use the supplied files. | Recolour the mark, add gold fills or any effects. |
 | Let the clear space protect the logo. | Put a border, ring, outline, frame, circle or badge around it. |
 
+### Partner and co-branding logos
+
+A lockup is our logo next to another company's logo. Only approved lockup files are used; designers never assemble one. The marketing team lead supplies them, and checks the partner's own guidelines first.
+
+| Do | Don't |
+| --- | --- |
+| Put our logo first, then a thin divider, then the partner. | Swap the order, or change it from piece to piece. |
+| Leave 2x on each side of the divider, where x is the clear-space unit. | Crowd the logos with no gap or divider. |
+| Use a 1 px divider in the logo colour, about 1.4 times the logo height. | Box, ring or frame the pair. |
+| Match the visual height of both logos. | Make one logo much bigger, or misalign them. |
+| Use black on light grounds and white on dark, with the partner's one-colour version. | Recolour the partner logo in our brand colours. |
+| Place the lockup in a footer or a "with" line. | Let a partner logo replace ours or enter our clear space. |
+
+<!-- figure:partner-lockup -->
+
 ## 3. Colour
 
 Colours are given as HEX (for screens and video), RGB and CMYK (for print). Print is CMYK: the palette lists CMYK starting values converted from the screen colours. Get a printed proof from the printer and have the marketing team lead approve it before a print run.

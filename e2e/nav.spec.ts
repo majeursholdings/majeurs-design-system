@@ -140,7 +140,7 @@ for (const s of SYSTEMS) {
     expect(await page.locator(".bf-tile:not(.bf-bad)").count()).toBeGreaterThanOrEqual(4); // approved backgrounds
     await expect(page.locator(".bf-clear svg").first()).toBeVisible(); // clear-space diagram
     expect(await page.locator(".bf-size").count()).toBeGreaterThanOrEqual(3); // sizes at actual size
-    expect(await page.locator(".bf-bad").count()).toBe(10); // misuse examples
+    expect(await page.locator(".bf-bad").count()).toBe(15); // 10 logo misuse + 5 partner lockup examples
     expect(await page.locator(".bf-swwrap").count()).toBeGreaterThanOrEqual(10); // palette swatches
     await expect(page.locator(".bf-sw").first()).toContainText(/HEX #[0-9A-F]{6}/);
     await expect(page.locator(".bf-sw").first()).toContainText(/RGB \d+, \d+, \d+/);

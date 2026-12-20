@@ -31,6 +31,9 @@ pre{background:#14130f;color:#eee;padding:16px;overflow:auto;border-radius:8px;f
 .bf-ok{color:#0a6b35;font-weight:600}
 .bf-bad .bf-stage{border-color:#dc262655}
 .bf-x{display:inline-grid;place-items:center;width:18px;height:18px;border-radius:50%;background:#dc2626;color:#fff;font-size:11px;font-weight:700;margin-right:4px}
+.bf-lock{display:flex;align-items:center}
+.bf-partner{font-family:Georgia,"Times New Roman",serif;font-weight:700;letter-spacing:2px;white-space:nowrap}
+.bf-sep{display:block;width:1px;flex:none}
 .bf-fake{font-family:Georgia,"Times New Roman",serif;font-style:italic;font-weight:700;letter-spacing:.02em;color:#000}
 .bf-swatches{display:grid;grid-template-columns:repeat(auto-fill,minmax(170px,1fr));gap:16px 12px}
 .bf-swwrap{margin:0}

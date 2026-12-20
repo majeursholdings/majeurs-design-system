@@ -76,6 +76,7 @@ These come from measuring the live products. Each brand guide explains them; the
 
 - Print is CMYK. The guides list CMYK starting values converted from the screen colours; always get a printed proof and the marketing team lead's approval before a run.
 - Never put a border, ring, outline, frame, circle or badge around any logo. Clear space protects it.
+- Partner logos only appear as approved lockup files supplied by the marketing team lead. Never assemble one yourself.
 - All motion eases in and out (ease-in-out, "Easy Ease" in most video software).
 - Questions, logo files and fonts: the marketing team lead.
 

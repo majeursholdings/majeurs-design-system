@@ -391,6 +391,43 @@ def logo_misuse(T):
 {h2("Do", T, 20)}<div style="display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px">{gt}</div>
 {h2("Don't", T)}<div style="display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px">{"".join(tiles)}</div>'''
 
+def partner_page(T):
+    k = T["id"]
+    lgb = {"majeurs": "mj_black", "mande": "md_black", "internal": "in_word_b"}[k]
+    lgw = {"majeurs": "mj_white", "mande": "md_white", "internal": "in_word_w"}[k]
+    dark = {"majeurs": "#000", "mande": "#0c4d2b", "internal": "#14110e"}[k]
+    W = 112
+    def pn(c="#000", size=17, ls=2, extra=""):
+        return f'<span style="font:700 {size}px Georgia,serif;letter-spacing:{ls}px;color:{c};white-space:nowrap;{extra}">PARTNER</span>'
+    def sep(c="#000", h=36): return f'<span style="display:block;width:1px;height:{h}px;background:{c};flex:none"></span>'
+    def row(inner, gap=24): return f'<div style="display:flex;align-items:center;gap:{gap}px">{inner}</div>'
+    good = [
+      (row(f'{img(lgb, W)}{sep()}{pn()}'), "#fff", "Ours first, a thin divider, then the partner. Gap of 2x each side of the divider; equal visual height."),
+      (row(f'{img(lgw, W)}{sep("#fff")}{pn("#fff")}'), dark, "On dark grounds both logos switch to white (or the partner's own white version)."),
+    ]
+    gt = "".join(f'<div>{stage(v, bg, 96)}<div style="display:flex;gap:7px;align-items:flex-start;margin-top:7px;font-size:11px;line-height:1.4">{badge(True)}<span><b style="color:{OK}">Do</b> {tx}</span></div></div>' for v, bg, tx in good)
+    def t(label, inner):
+        return f'<div>{stage(inner, "#fff", 84)}<div style="display:flex;gap:7px;align-items:flex-start;margin-top:7px;font-size:11px;line-height:1.4">{badge(False)}<span><b style="color:{BAD}">Don\'t</b> {label}</span></div></div>'
+    tiles = [
+      t("make one logo much bigger than the other.", row(f'{img(lgb, 70)}{sep(h=44)}{pn(size=30)}', 18)),
+      t("crowd them: no gap and no divider.", row(f'{img(lgb, W)}{pn()}', 4)),
+      t("box, ring or frame the pair.", f'<div style="border:2px solid #000;border-radius:8px;padding:12px 16px">{row(f"{img(lgb, 90)}{sep(h=30)}{pn(size=15)}", 16)}</div>'),
+      t("put the partner first, or swap the order.", row(f'{pn()}{sep()}{img(lgb, W)}')),
+      t("recolour the partner logo to our brand colour.", row(f'{img(lgb, W)}{sep()}{pn(T["accent"] if k != "majeurs" else "#b2902f")}')),
+      t("misalign them or build your own version.", f'<div style="display:flex;align-items:flex-start;gap:24px">{img(lgb, W)}<span style="display:block;width:1px;height:36px;background:#000;margin-top:14px"></span><span style="margin-top:22px">{pn(size=14)}</span></div>'),
+    ]
+    rules = ["Only use a lockup file approved by the marketing team lead. Designers never assemble one.",
+             "Order: our logo first, partner second. The same order on every piece.",
+             "Gap: 2x on each side of the divider, where x is the clear-space unit from the logo page. Divider: a 1 px line in the logo colour, about 1.4 times the logo height.",
+             "Size: equal visual height. If the partner logo is square or round, make it slightly smaller so the weight matches.",
+             "Colour: black on light grounds, white on dark. Use the partner's one-colour version; never tint it with our colours.",
+             "Placement: a footer or a &ldquo;with&rdquo; line. A partner logo never replaces ours or sits inside our clear space.",
+             "Check the partner's own guidelines, and get approval before anything is released."]
+    rl = "".join(f'<li style="margin-bottom:4px">{x}</li>' for x in rules)
+    return ("Partner logos", title("Partner and co-branding logos", "Our logo next to another company's. The partner shown here is a placeholder.", T) + f'''{h2("Do", T, 16)}<div style="display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px">{gt}</div>
+{h2("Don't", T, 18)}<div style="display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px 14px">{"".join(tiles)}</div>
+{h2("The rules", T, 16)}<ul style="margin:0 0 0 18px;padding:0;font-size:11.5px;line-height:1.45;color:#222">{rl}</ul>''', False)
+
 def palette_pages(T):
     groups = DATA[T["id"]]["palettes"]
     pages, cur, rows = [], [], 0
@@ -645,7 +682,7 @@ def checklist(T):
          "mande": ["One green main action per screen; red only for state.", "Corners follow the sizes on the shape page.", "Everything is Inter, in sentence case (table headers excepted).", "No slate text on grey, no orange or light-green text on white.", "Form fields have a visible edge and a visible focus ring.", "Money shows &#8358; with separators and is right-aligned in tables.", "Empty and error screens say what to do next.", "The right logo for the ground, with clear space, marks unaltered.", "The tagline reads We build for scale."],
          "internal": ["Exactly one brown main button on the screen.", "Every status has its word as well as its colour.", "Fields and quiet buttons have a clearly visible edge.", "The design works in both light and dark, using the paired colours.", "Gold and charcoal appear only in the logo.", "Records are in a table, summaries in cards; corners 6 and 10 px.", "Destructive actions use the red outline and confirm with the item named.", "Copy is short, uses the fixed status words, and &#8358; with separators.", "The tagline reads We build for scale."]}[k]
     items = "".join(f'<div style="display:flex;gap:10px;padding:8px 0;border-bottom:1px solid #0002;font-size:12px;line-height:1.45"><span style="width:14px;height:14px;border:1.5px solid #222;border-radius:3px;flex:none;margin-top:1px"></span><span>{t}</span></div>' for t in L)
-    nd = ["Print is CMYK. Use the CMYK values in this guide as starting points, and always get a printed proof approved by the marketing team lead.", "Never put a border, ring, outline, frame, circle or badge around any logo.", "All motion eases in and out (ease-in-out, &ldquo;Easy Ease&rdquo;).", {"majeurs": None, "mande": "Nothing else is outstanding for Mande; ask the marketing team lead if a case is not covered.", "internal": None}[k]]
+    nd = ["Print is CMYK. Use the CMYK values in this guide as starting points, and always get a printed proof approved by the marketing team lead.", "Partner logos only appear as approved lockup files (see the partner page). Never assemble one yourself.", "Never put a border, ring, outline, frame, circle or badge around any logo.", "All motion eases in and out (ease-in-out, &ldquo;Easy Ease&rdquo;).", {"majeurs": None, "mande": "Nothing else is outstanding for Mande; ask the marketing team lead if a case is not covered.", "internal": None}[k]]
     ndl = "".join(f'<li style="margin-bottom:5px">{t}</li>' for t in nd if t)
     first = ["Read this guide once, end to end.", "Get the logo files and fonts from the marketing team lead.", "Build one practice layout using only the palette and type styles here.", "Run it against the checklist, then ask for a review before anything goes out."]
     fl = "".join(f'<li style="margin-bottom:5px">{t}</li>' for t in first)
@@ -654,7 +691,7 @@ def checklist(T):
 # =====================================================================
 def build(T):
     k = T["id"]
-    pages = [("Cover", cover(T), True), ("Welcome", welcome(T), False), ("Logo", logo_main(T), False), ("Logo on backgrounds", logo_bg(T), False), ("Clear space and size", logo_space(T), False), ("Logo do and don't", logo_misuse(T), False)]
+    pages = [("Cover", cover(T), True), ("Welcome", welcome(T), False), ("Logo", logo_main(T), False), ("Logo on backgrounds", logo_bg(T), False), ("Clear space and size", logo_space(T), False), ("Logo do and don't", logo_misuse(T), False), partner_page(T)]
     pages += palette_pages(T)
     pages.append(pairings_page(T))
     pages.append(dd_colour(T))

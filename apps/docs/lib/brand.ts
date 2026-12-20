@@ -120,6 +120,29 @@ function logoSizes(system: string) {
   }).join("")}</div>`;
 }
 
+function partnerLockup(system: string) {
+  const c = CONFIG[system]; const f = c.families[system === "internal" ? 1 : 0];
+  const w = 120;
+  const dark = system === "majeurs" ? "#000" : system === "mande" ? "#0c4d2b" : "#14110e";
+  const accent = system === "majeurs" ? "#b2902f" : system === "mande" ? "#08783e" : "#6e4022";
+  const logo = (src = f.light, ww = w) => `<img src="${src}" alt="" width="${ww}"/>`;
+  const pn = (color = "#000", size = 17) => `<span class="bf-partner" style="color:${color};font-size:${size}px">PARTNER</span>`;
+  const sep = (color = "#000", h = 36) => `<span class="bf-sep" style="background:${color};height:${h}px"></span>`;
+  const row = (inner: string, gap = 22) => `<div class="bf-lock" style="gap:${gap}px">${inner}</div>`;
+  const ok = (label: string, stage: string, inner: string) => `<figure class="bf-tile"><div class="bf-stage" style="${stage}">${inner}</div><figcaption><span class="bf-ok">Do.</span> ${esc(label)}</figcaption></figure>`;
+  const bad = (label: string, inner: string) => `<figure class="bf-tile bf-bad"><div class="bf-stage" style="background:#fff">${inner}</div><figcaption><span class="bf-x">✕</span> ${esc(label)}</figcaption></figure>`;
+  const tiles = [
+    ok("Ours first, a thin divider, then the partner. Equal visual height.", "background:#fff", row(`${logo()}${sep()}${pn()}`)),
+    ok("On dark grounds both logos switch to white.", `background:${dark}`, row(`${logo(f.dark)}${sep("#fff")}${pn("#fff")}`)),
+    bad("Don't make one logo much bigger than the other", row(`${logo(f.light, 70)}${sep("#000", 44)}${pn("#000", 30)}`, 16)),
+    bad("Don't crowd them: no gap and no divider", row(`${logo()}${pn()}`, 4)),
+    bad("Don't box, ring or frame the pair", `<div style="border:2px solid #000;border-radius:8px;padding:12px 16px">${row(`${logo(f.light, 90)}${sep("#000", 30)}${pn("#000", 15)}`, 14)}</div>`),
+    bad("Don't put the partner first or swap the order", row(`${pn()}${sep()}${logo()}`)),
+    bad("Don't recolour the partner logo in our colours", row(`${logo()}${sep()}${pn(accent)}`)),
+  ].join("");
+  return `<div class="bf"><div class="bf-grid">${tiles}</div></div>`;
+}
+
 function logoMisuse(system: string) {
   const c = CONFIG[system]; const f = c.families[system === "internal" ? 1 : 0];
   const w = f.w >= f.h * 3 ? 170 : 80;
@@ -166,7 +189,7 @@ function inUse(system: string) {
 
 const FIGURES: Record<string, (s: string) => string> = {
   palette, pairings, downloads, "in-use": inUse,
-  "logo-backgrounds": logoBackgrounds, "logo-clearspace": clearSpace, "logo-sizes": logoSizes, "logo-misuse": logoMisuse,
+  "logo-backgrounds": logoBackgrounds, "logo-clearspace": clearSpace, "logo-sizes": logoSizes, "logo-misuse": logoMisuse, "partner-lockup": partnerLockup,
 };
 
 // Renders a brand guide: markdown with <!-- figure:name --> placeholders that become diagrams.
